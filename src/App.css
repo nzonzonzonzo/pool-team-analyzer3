@@ -618,7 +618,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .tool-features li::before {
-  content: "✓";
+  content: "\2713";
   color: var(--success);
   font-weight: bold;
   position: absolute;
