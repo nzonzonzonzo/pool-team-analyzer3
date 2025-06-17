@@ -165,7 +165,6 @@ function optimizeMatchLineup(match, players, availability, currentDistribution, 
   // Try progressive fairness levels
   const fairnessLevels = [1, 2, 3, 4, 5]; // Max game differences to try
   let bestResult = null;
-  let fairnessLevel = null;
   
   for (const maxSpread of fairnessLevels) {
     const fairLineups = generateProgressiveFairLineups(
@@ -178,7 +177,6 @@ function optimizeMatchLineup(match, players, availability, currentDistribution, 
     );
     
     if (fairLineups.length > 0) {
-      fairnessLevel = maxSpread;
       
       // Calculate win probability for each fair lineup
       const rankedLineups = fairLineups.map((lineup) => {
