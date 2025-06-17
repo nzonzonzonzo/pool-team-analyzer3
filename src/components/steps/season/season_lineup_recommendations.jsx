@@ -417,10 +417,6 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
                <tbody>
                 {/* Played Games First */}
                 {optimizationResults.gameHistory.playedGameDetails.map((played, index) => {
-                  // Filter to only show players from the selected team (home team)
-                  const homeTeamPlayers = played.players.filter(playerName => 
-                    teamPlayers.some(teamPlayer => teamPlayer.name === playerName)
-                  );
                   
                   // Calculate the game result
                   const gameResult = calculateGameResult(played.match);
@@ -568,7 +564,7 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
                     
                     {/* Second row: Games count and Handicap */}
                     <div className="flex items-center justify-between text-xs text-neutral-500">
-                      <span>{playerDates.length} games</span>
+                      <span>{playerDates.length-1} games</span>
                       <span>HCP: {player.handicap}</span>
                     </div>
                   </div>

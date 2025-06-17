@@ -10,8 +10,7 @@ import time
 import os
 from datetime import datetime
 
-# Your auth cookie
-AUTH_COOKIE = 'T8UID=6%2Byh3LJ9Of98yfRIAXwnPw%3D%3D'
+
 
 # Headers with authentication
 HEADERS = {

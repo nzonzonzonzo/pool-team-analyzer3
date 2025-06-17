@@ -135,12 +135,12 @@ if (formAnalysis.hasValidData) {
 /*  console.log('Logistic Smoothing Details:');
   console.log(`  Total data confidence: ${(calculateLogisticConfidence(homePlayerMatches + awayPlayerMatches) * 100).toFixed(1)}%`);
   console.log('Probability Components:');*/
-  components.forEach(comp => {
+/*  components.forEach(comp => {
     const value = comp.name === 'Experience/Trends' ? 
       `${comp.value > 0 ? '+' : ''}${(comp.value * 100).toFixed(1)}%` :
       `${(comp.value * 100).toFixed(1)}%`;
-   /* console.log(`  ${comp.name}: ${value} (weight: ${(comp.weight * 100).toFixed(1)}%)${comp.matches ? ` [${comp.matches} matches]` : ''}${comp.details ? ` ${comp.details}` : ''}`);*/
-  });
+    console.log(`  ${comp.name}: ${value} (weight: ${(comp.weight * 100).toFixed(1)}%)${comp.matches ? ` [${comp.matches} matches]` : ''}${comp.details ? ` ${comp.details}` : ''}`);
+  });*/
  /* console.log(`Final Probability: ${(probability * 100).toFixed(1)}%`);
   console.log(`=== End Enhanced Calculation ===\n`);
   */
