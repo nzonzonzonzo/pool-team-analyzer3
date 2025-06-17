@@ -366,7 +366,7 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
       </div>
       
       {/* Main Grid - Two Column Layout */}
-      <div className="grid grid-cols-1 md:grid-cols-2-lg gap-6 mb-8">
+      <div className="grid grid-cols-1 md-grid-cols-2-lg gap-6 mb-8">
         
         {/* Left Column: Schedule Table - CONTAINER RESPONSIVE */}
         <div className="p-4 border rounded-lg table-container" style={{ backgroundColor: 'var(--card-bg)'}}>
