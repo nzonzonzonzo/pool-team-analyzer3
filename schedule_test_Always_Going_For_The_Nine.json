@@ -1,0 +1,121 @@
+{
+  "team": "Always Going For The Nine",
+  "schedule": [
+    {
+      "date": "Wednesday, May 28th",
+      "time": "6:00pm",
+      "opponent": "BYE",
+      "is_bye": true,
+      "is_division_match": false,
+      "raw_date": "Wednesday, May 28th"
+    },
+    {
+      "date": "Wednesday, June 4th",
+      "time": "7:45pm",
+      "opponent": "Es - Cue - Me",
+      "is_bye": false,
+      "is_division_match": true,
+      "raw_date": "Wednesday, June 4th"
+    },
+    {
+      "date": "Wednesday, June 11th",
+      "time": "6:00pm",
+      "opponent": "Ballz 2 The Wall",
+      "is_bye": false,
+      "is_division_match": false,
+      "raw_date": "Wednesday, June 11th"
+    },
+    {
+      "date": "Wednesday, June 18th",
+      "time": "6:00pm",
+      "opponent": "Chalk -N- Bourbon",
+      "is_bye": false,
+      "is_division_match": false,
+      "raw_date": "Wednesday, June 18th"
+    },
+    {
+      "date": "Wednesday, June 25th",
+      "time": "6:00pm",
+      "opponent": "Snookers And Blow",
+      "is_bye": false,
+      "is_division_match": true,
+      "raw_date": "Wednesday, June 25th"
+    },
+    {
+      "date": "Wednesday, July 2nd",
+      "time": "6:00pm",
+      "opponent": "Doom",
+      "is_bye": false,
+      "is_division_match": true,
+      "raw_date": "Wednesday, July 2nd"
+    },
+    {
+      "date": "Wednesday, July 9th",
+      "time": "6:00pm",
+      "opponent": "Silent Predators",
+      "is_bye": false,
+      "is_division_match": true,
+      "raw_date": "Wednesday, July 9th"
+    },
+    {
+      "date": "Wednesday, July 16th",
+      "time": "6:00pm",
+      "opponent": "I'm Chalkin' Over Here",
+      "is_bye": false,
+      "is_division_match": false,
+      "raw_date": "Wednesday, July 16th"
+    },
+    {
+      "date": "Wednesday, July 23rd",
+      "time": "6:00pm",
+      "opponent": "Ball In Hand",
+      "is_bye": false,
+      "is_division_match": false,
+      "raw_date": "Wednesday, July 23rd"
+    },
+    {
+      "date": "Wednesday, July 30th",
+      "time": "6:00pm",
+      "opponent": "BYE",
+      "is_bye": true,
+      "is_division_match": false,
+      "raw_date": "Wednesday, July 30th"
+    },
+    {
+      "date": "Wednesday, August 6th",
+      "time": "6:00pm",
+      "opponent": "BYE",
+      "is_bye": true,
+      "is_division_match": false,
+      "raw_date": "Wednesday, August 6th"
+    },
+    {
+      "date": "Wednesday, August 13th",
+      "time": "6:00pm",
+      "opponent": "Catzilla",
+      "is_bye": false,
+      "is_division_match": false,
+      "raw_date": "Wednesday, August 13th"
+    },
+    {
+      "date": "Wednesday, August 20th",
+      "time": "6:00pm",
+      "opponent": "Alpha Sheep",
+      "is_bye": false,
+      "is_division_match": false,
+      "raw_date": "Wednesday, August 20th"
+    },
+    {
+      "date": "Wednesday, August 27th",
+      "time": "6:00pm",
+      "opponent": "Instinct Void",
+      "is_bye": false,
+      "is_division_match": false,
+      "raw_date": "Wednesday, August 27th"
+    }
+  ],
+  "total_matches": 11,
+  "division_matches": 4,
+  "bye_weeks": 3,
+  "extracted_at": "2025-06-13T12:41:02.325412"
+}
