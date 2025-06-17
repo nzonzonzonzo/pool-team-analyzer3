@@ -564,7 +564,7 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
                     
                     {/* Second row: Games count and Handicap */}
                     <div className="flex items-center justify-between text-xs text-neutral-500">
-                      <span>{playerDates.length-1} games</span>
+                      <span>{playerDates.length} games</span>
                       <span>HCP: {player.handicap}</span>
                     </div>
                   </div>
