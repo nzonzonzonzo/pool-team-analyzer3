@@ -22,17 +22,17 @@ const SeasonTeamSelection = () => {
       <h1 className="app-title">Season Scheduler</h1>
       
       {/* Header Info */}
-      <div className="text-center mb-8">
-        <p className="text-lg text-neutral-600 mb-2">
-          {scheduleData?.season?.name} {scheduleData?.season?.year} Season Management
-        </p>
-        <div className="text-sm text-neutral-500">
+      <div className="text-xs text-gray-500 mb-4 flex justify-between items-center" style={{ maxWidth: '52rem', margin: 'auto', padding: '5px 5px'}}>
+        <span>
           {teams.length} teams • Last updated: {scheduleData?.extracted_at ? new Date(scheduleData.extracted_at).toLocaleDateString() : 'Unknown'}
-        </div>
+        </span>
+        <span>
+          {scheduleData?.season?.name} {scheduleData?.season?.year} Season Management
+        </span>
       </div>
 
       {/* Team Selection Card */}
-      <div className="p-6 border rounded-lg mb-6 mx-auto" style={{ maxWidth: '45rem', backgroundColor: 'var(--card-bg)' }}>
+      <div className="p-6 border rounded-lg mb-6 mx-auto" style={{ maxWidth: '50rem', backgroundColor: 'var(--card-bg)' }}>
         <h2 className="text-xl font-semibold mb-4">Step 1: Select Your Team</h2>
         <div className="mb-4">
           <label className="block text-neutral-600 mb-2">
@@ -70,26 +70,26 @@ const SeasonTeamSelection = () => {
               </div>
               
               <div className="mt-4 pt-4 border-t" style={{ borderColor: 'rgba(138, 180, 248, 0.3)' }}>
-                <div className="grid grid-cols-3 gap-4 text-center">
-                  <div>
+                {/*<div className="grid grid-cols-3 gap-4 text-center">*/}
+                  {/*<div>
                     <div className="text-lg font-bold text-primary">
                       {teamPlayers.length}
                     </div>
                     <div className="text-xs text-primary">Players</div>
-                  </div>
+                  </div>*/}
                   <div>
                     <div className="text-lg font-bold text-secondary">
                       {Math.round(teamPlayers.reduce((sum, p) => sum + parseFloat(p.winPercentage), 0) / teamPlayers.length)}%
                     </div>
                     <div className="text-xs text-secondary">Avg Win Rate</div>
                   </div>
-                  <div>
+                  {/*<div>
                     <div className="text-lg font-bold text-neutral-600">
                       {Math.round(teamPlayers.reduce((sum, p) => sum + p.handicap, 0) / teamPlayers.length)}
                     </div>
                     <div className="text-xs text-neutral-700">Avg Handicap</div>
-                  </div>
-                </div>
+                  </div>*/}
+                {/*</div>*/}
               </div>
             </div>
           </div>
@@ -97,7 +97,7 @@ const SeasonTeamSelection = () => {
       </div>
 
       {/* Season Overview */}
-      {selectedTeam && (
+{/*      {selectedTeam && (
         <div className="p-6 border rounded-lg mb-8" style={{ backgroundColor: 'var(--card-bg)' }}>
           <h3 className="font-medium mb-4 text-neutral-800">Season Overview</h3>
           {(() => {
@@ -134,7 +134,7 @@ const SeasonTeamSelection = () => {
             );
           })()}
         </div>
-      )}
+      )}*/}
 
       {/* Navigation */}
       <div className="flex justify-center space-x-4">

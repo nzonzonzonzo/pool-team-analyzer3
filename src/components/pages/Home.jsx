@@ -42,8 +42,8 @@ const Home = () => {
                 <li>Performance-based recommendations</li>
                 <li>Conflict resolution</li>
               </ul>
-              <Link to="/season-scheduler" className="tool-button coming-soon">
-                Coming Soon
+              <Link to="/season-scheduler" className="tool-button">
+                Launch Scheduler →
               </Link>
             </div>
           </div>

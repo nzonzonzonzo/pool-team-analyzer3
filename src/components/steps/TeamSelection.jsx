@@ -288,7 +288,8 @@ const TeamSelection = (/*{ showInfoPopup, setShowInfoPopup }*/) => {
 
   return (
     <div className="container mx-auto p-4">
-      
+         
+      <h1 className="app-title">Game Night Matchups</h1>
       <div className="text-xs text-gray-500 mb-4 flex justify-between items-center">
         <span>Found {teams.length} teams and {teamStats.length} players</span>
         {teamStats.some(p => p.totalHistoricalMatches > 0) && (
@@ -298,7 +299,7 @@ const TeamSelection = (/*{ showInfoPopup, setShowInfoPopup }*/) => {
         )}
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+      <div className="grid grid-cols-1 md-grid-cols-2 gap-6 mb-8">
         {renderTeamSection('home', selectedHomeTeam, homeTeamAllPlayers, homeTeamPlayers, actions.setHomeTeam)}
         {renderTeamSection('away', selectedAwayTeam, awayTeamAllPlayers, awayTeamPlayers, actions.setAwayTeam)}
       </div>

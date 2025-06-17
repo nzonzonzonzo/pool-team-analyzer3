@@ -341,15 +341,15 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
       <h1 className="app-title">Season Scheduler</h1>
       
       {/* Header Info */}
-      <div className="text-center mb-6">
-        <p className="text-lg text-neutral-600 mb-2">
+      <div className="text-xs text-gray-500 mb-4 flex justify-between items-center">
+{/*        <span>
           Optimized Season Schedule for {selectedTeam}
-        </p>
-        <div className="text-sm text-neutral-500">
+        </span>*/}
+        <span>
           {optimizationResults.summary.totalMatches} total matches • 
           {optimizationResults.summary.playedMatches} played • 
           {optimizationResults.recommendations.length} remaining
-        </div>
+        </span>
       </div>
 
       {/* Overall Season Win Likelihood - Full Width */}
@@ -500,10 +500,10 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
                       </td>
                       <td className="table-cell-padding font-medium text-neutral-600 table-desktop-only table-cell-text">{rec.match.opponent}</td>
                       <td className="table-cell-padding text-neutral-500 table-cell-text-small">
-                        {rec.status === 'optimized' ? (
-                          <div className="truncate md:overflow-visible" title={rec.recommendedLineup.map(p => formatName(p.name)).join(', ')}>
-                            {rec.recommendedLineup.map(p => formatName(p.name)).join(', ')}
-                          </div>
+                        {(rec.status === 'optimized' || rec.status === 'fairness_relaxed') && rec.recommendedLineup ? (
+                          rec.recommendedLineup.map(p => formatName(p.name)).join(', ')
+                        ) : rec.status === 'insufficient_players' ? (
+                          <span className="text-warning">⚠️ Not enough players available</span>
                         ) : (
                           <span className="text-warning">⚠️ {rec.status}</span>
                         )}
