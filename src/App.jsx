@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { applyTheme } from "./utils/theme";
 import Header from './components/shared/Header';
-import Footer from './components/shared/Footer';
+/*import Footer from './components/shared/Footer';*/
 import Home from './components/pages/Home';
 import Analyzer from './components/pages/Analyzer';
 import SeasonScheduler from './components/pages/SeasonScheduler';
