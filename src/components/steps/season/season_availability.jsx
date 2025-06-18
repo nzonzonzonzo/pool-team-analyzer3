@@ -134,33 +134,33 @@ const SeasonAvailability = () => {
 
   return (
     <div className="container mx-auto p-4">
-      <h1 className="app-title">Season Scheduler</h1>
+      <div className="app-title">Season Scheduler</div>
       
       {/* Header Info */}
-      <div className="text-center mb-6">
-        <p className="text-lg text-neutral-600 mb-2">
-          Step 2: Manage Player Availability
-        </p>
-        <div className="text-sm text-neutral-500">
-          {selectedTeam} • {nonByeMatches.length} matches to manage
-        </div>
+      <div className="flex justify-between mb-6">
+        <span className="text-sm text-neutral-500">
+          {selectedTeam}
+        </span>
+        <span className="text-sm text-neutral-500">
+          {nonByeMatches.length} matches to manage
+        </span>
       </div>
 
       {/* Schedule Management */}
       <div className="p-6 border rounded-lg mb-6" style={{ backgroundColor: 'var(--card-bg)' }}>
         {/* Header */}
-        <div className="mb-6">
-          <h2 className="text-xl font-semibold text-neutral-900 mb-2">{selectedTeam} - Player Availability</h2>
-          <div className="flex justify-between items-center">
-            <p className="text-neutral-600">
-              Set availability for each match to optimize your lineup strategy
-            </p>
-            <div className="text-right">
-              <div className="text-sm text-neutral-500">Team Roster</div>
-              <div className="text-lg font-semibold text-neutral-800">{teamPlayers.length} players</div>
-            </div>
+
+          <div className="flex justify-between items-center mb-6">
+            <span>
+              <div className="text-lg font-semibold text-neutral-900">Player Availability</div>
+              <div className="text-neutral-600">Set availability for each match</div>
+            </span>
+            <span>
+              <div className="text-neutral-500">Team Roster</div>
+              <div className="text-neutral-600">{teamPlayers.length} players</div>
+            </span>
           </div>
-        </div>
+
 
         {/* Desktop View - Table */}
         <div className="desktop-only">
@@ -282,7 +282,7 @@ const SeasonAvailability = () => {
         </div>
 
         {/* Mobile View - Cards */}
-        <div className="mobile-only">
+        <div className="mobile-only overflow-y-auto" style={{maxHeight:'45rem'}}>
           <div className="space-y-4">
             {nonByeMatches.map((match, index) => {
               const availablePlayers = helpers.getAvailablePlayersForDate(match.date);
@@ -292,7 +292,7 @@ const SeasonAvailability = () => {
               return (
                 <div key={index} className={`p-4 border rounded-lg ${isPlayed ? 'opacity-75' : ''}`} style={{ backgroundColor: 'var(--card-bg)' }}>
                   {/* Match Header */}
-                  <div className="text-center mb-4">
+                  <div className="text-center mb-4"  style={{borderTop:'0.5px solid var(--neutral-400)', padding:'10px 0px'}}>
                     <div className="flex justify-between items-center mb-1">
                       <div className="font-semibold text-lg text-neutral-800">
                         {formatDate(match.date)}
@@ -355,9 +355,9 @@ const SeasonAvailability = () => {
                           <div className="font-medium text-sm truncate text-neutral-800" title={player.name}>
                             {formatName(player.name)}
                           </div>
-                          <div className="text-xs text-neutral-600">
+{/*                          <div className="text-xs text-neutral-600">
                             HCP: {player.handicap}
-                          </div>
+                          </div>*/}
                         </button>
                       );
                     })}
@@ -400,7 +400,7 @@ const SeasonAvailability = () => {
           className="px-6 py-2 bg-blue-600 text-white rounded hover:bg-blue-700"
           onClick={actions.handleAvailabilityComplete}
         >
-          Continue to Lineup Recommendations
+         Recommended Lineup
         </button>
       </div>
     </div>

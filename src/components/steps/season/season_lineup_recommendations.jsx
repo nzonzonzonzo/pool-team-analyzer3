@@ -346,8 +346,10 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
           Optimized Season Schedule for {selectedTeam}
         </span>*/}
         <span>
-          {optimizationResults.summary.totalMatches} total matches • 
-          {optimizationResults.summary.playedMatches} played • 
+          {optimizationResults.summary.totalMatches} total matches
+          </span>
+          <span> 
+          {optimizationResults.summary.playedMatches} played &thinsp;• &thinsp; 
           {optimizationResults.recommendations.length} remaining
         </span>
       </div>

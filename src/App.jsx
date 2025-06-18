@@ -46,7 +46,7 @@ function App() {
             <Route path="/InfoPopup" element={<About />} />
           </Routes>
         </main>
-        <Footer />
+{/*        <Footer />*/}
       </div>
     </Router>
   );

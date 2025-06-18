@@ -24,20 +24,18 @@ const SeasonTeamSelection = () => {
       {/* Header Info */}
       <div className="text-xs text-gray-500 mb-4 flex justify-between items-center" style={{ maxWidth: '52rem', margin: 'auto', padding: '5px 5px'}}>
         <span>
-          {teams.length} teams • Last updated: {scheduleData?.extracted_at ? new Date(scheduleData.extracted_at).toLocaleDateString() : 'Unknown'}
+          {teams.length} teams
         </span>
         <span>
-          {scheduleData?.season?.name} {scheduleData?.season?.year} Season Management
+          {scheduleData?.season?.name} {scheduleData?.season?.year}
         </span>
       </div>
 
       {/* Team Selection Card */}
       <div className="p-6 border rounded-lg mb-6 mx-auto" style={{ maxWidth: '50rem', backgroundColor: 'var(--card-bg)' }}>
-        <h2 className="text-xl font-semibold mb-4">Step 1: Select Your Team</h2>
+        <h2 className="text-xl font-semibold mb-4">Select Your Team</h2>
         <div className="mb-4">
-          <label className="block text-neutral-600 mb-2">
-            Choose your team to manage this season:
-          </label>
+
           <SearchableDropdown
             options={teams}
             value={selectedTeam}
@@ -150,7 +148,7 @@ const SeasonTeamSelection = () => {
           disabled={!selectedTeam || teamPlayers.length === 0}
           onClick={actions.handleTeamSelection}
         >
-          Continue to Availability Management
+          Manage Availability
         </button>
       </div>
     </div>
