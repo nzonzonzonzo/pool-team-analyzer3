@@ -451,11 +451,21 @@
   },
   {
     "team": "Always Going For The Nine",
-    "name": "Olivia Truong",
-    "handicap": 5,
-    "wins": 6,
-    "losses": 4,
-    "total": 10,
+    "name": "Mark Kachelries",
+    "handicap": 6,
+    "wins": 5,
+    "losses": 2,
+    "total": 7,
+    "winPercentage": "71.4%",
+    "division": null
+  },
+  {
+    "team": "Always Going For The Nine",
+    "name": "Jeljes Perez",
+    "handicap": 7,
+    "wins": 12,
+    "losses": 8,
+    "total": 20,
     "winPercentage": "60.0%",
     "division": null
   },
@@ -471,32 +481,22 @@
   },
   {
     "team": "Always Going For The Nine",
-    "name": "Jeljes Perez",
-    "handicap": 7,
-    "wins": 5,
-    "losses": 4,
-    "total": 9,
-    "winPercentage": "55.6%",
+    "name": "Olivia Truong",
+    "handicap": 5,
+    "wins": 11,
+    "losses": 10,
+    "total": 21,
+    "winPercentage": "52.4%",
     "division": null
   },
   {
     "team": "Always Going For The Nine",
     "name": "Stan Mulfeld",
     "handicap": 4,
-    "wins": 7,
-    "losses": 9,
-    "total": 16,
-    "winPercentage": "43.8%",
-    "division": null
-  },
-  {
-    "team": "Always Going For The Nine",
-    "name": "Mark Kachelries",
-    "handicap": 6,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
+    "wins": 10,
+    "losses": 14,
+    "total": 24,
+    "winPercentage": "41.7%",
     "division": null
   },
   {
@@ -563,20 +563,20 @@
     "team": "Es - Cue - Me",
     "name": "Sylvia Wang",
     "handicap": 6,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
+    "wins": 2,
+    "losses": 3,
+    "total": 5,
+    "winPercentage": "40.0%",
     "division": null
   },
   {
     "team": "Es - Cue - Me",
     "name": "Kwan Lee",
     "handicap": 6,
-    "wins": 18,
+    "wins": 23,
     "losses": 10,
-    "total": 28,
-    "winPercentage": "64.3%",
+    "total": 33,
+    "winPercentage": "69.7%",
     "division": null
   },
   {
@@ -621,22 +621,22 @@
   },
   {
     "team": "Es - Cue - Me",
-    "name": "Ace Cuchapin",
-    "handicap": 7,
-    "wins": 7,
-    "losses": 11,
-    "total": 18,
-    "winPercentage": "38.9%",
+    "name": "Maks Shutel",
+    "handicap": 8,
+    "wins": 4,
+    "losses": 7,
+    "total": 11,
+    "winPercentage": "36.4%",
     "division": null
   },
   {
     "team": "Es - Cue - Me",
-    "name": "Maks Shutel",
-    "handicap": 8,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
+    "name": "Ace Cuchapin",
+    "handicap": 7,
+    "wins": 8,
+    "losses": 18,
+    "total": 26,
+    "winPercentage": "30.8%",
     "division": null
   },
   {
@@ -651,22 +651,32 @@
   },
   {
     "team": "I'd Hit That",
+    "name": "Glenn Warnecke",
+    "handicap": 5,
+    "wins": 9,
+    "losses": 5,
+    "total": 14,
+    "winPercentage": "64.3%",
+    "division": null
+  },
+  {
+    "team": "I'd Hit That",
     "name": "Mark Barranco",
     "handicap": 7,
-    "wins": 6,
-    "losses": 3,
-    "total": 9,
-    "winPercentage": "66.7%",
+    "wins": 10,
+    "losses": 9,
+    "total": 19,
+    "winPercentage": "52.6%",
     "division": null
   },
   {
     "team": "I'd Hit That",
     "name": "Jason Skipper",
     "handicap": 6,
-    "wins": 6,
-    "losses": 5,
-    "total": 11,
-    "winPercentage": "54.5%",
+    "wins": 10,
+    "losses": 10,
+    "total": 20,
+    "winPercentage": "50.0%",
     "division": null
   },
   {
@@ -691,22 +701,12 @@
   },
   {
     "team": "I'd Hit That",
-    "name": "Glenn Warnecke",
-    "handicap": 5,
+    "name": "Nicole Barrantes",
+    "handicap": 4,
     "wins": 2,
     "losses": 4,
     "total": 6,
     "winPercentage": "33.3%",
-    "division": null
-  },
-  {
-    "team": "I'd Hit That",
-    "name": "Nicole Barrantes",
-    "handicap": 4,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
     "division": null
   },
   {
@@ -743,40 +743,40 @@
     "team": "Silent Predators",
     "name": "Wayne Chow",
     "handicap": 6,
-    "wins": 6,
-    "losses": 4,
-    "total": 10,
-    "winPercentage": "60.0%",
-    "division": null
-  },
-  {
-    "team": "Silent Predators",
-    "name": "John Iuzzini",
-    "handicap": 4,
-    "wins": 4,
-    "losses": 3,
-    "total": 7,
-    "winPercentage": "57.1%",
-    "division": null
-  },
-  {
-    "team": "Silent Predators",
-    "name": "Corinne Chen",
-    "handicap": 6,
-    "wins": 9,
-    "losses": 11,
-    "total": 20,
-    "winPercentage": "45.0%",
+    "wins": 13,
+    "losses": 6,
+    "total": 19,
+    "winPercentage": "68.4%",
     "division": null
   },
   {
     "team": "Silent Predators",
     "name": "Mason Barger",
     "handicap": 6,
-    "wins": 6,
-    "losses": 10,
-    "total": 16,
-    "winPercentage": "37.5%",
+    "wins": 11,
+    "losses": 13,
+    "total": 24,
+    "winPercentage": "45.8%",
+    "division": null
+  },
+  {
+    "team": "Silent Predators",
+    "name": "Corinne Chen",
+    "handicap": 6,
+    "wins": 14,
+    "losses": 18,
+    "total": 32,
+    "winPercentage": "43.8%",
+    "division": null
+  },
+  {
+    "team": "Silent Predators",
+    "name": "John Iuzzini",
+    "handicap": 4,
+    "wins": 5,
+    "losses": 8,
+    "total": 13,
+    "winPercentage": "38.5%",
     "division": null
   },
   {
@@ -803,10 +803,20 @@
     "team": "Snookers And Blow",
     "name": "Andrew Martin",
     "handicap": 7,
-    "wins": 4,
-    "losses": 6,
-    "total": 10,
-    "winPercentage": "40.0%",
+    "wins": 11,
+    "losses": 10,
+    "total": 21,
+    "winPercentage": "52.4%",
+    "division": null
+  },
+  {
+    "team": "Snookers And Blow",
+    "name": "Idrees Khan",
+    "handicap": 5,
+    "wins": 7,
+    "losses": 1,
+    "total": 8,
+    "winPercentage": "87.5%",
     "division": null
   },
   {
@@ -823,9 +833,9 @@
     "team": "Snookers And Blow",
     "name": "Pranjal Singh",
     "handicap": 3,
-    "wins": 3,
-    "losses": 2,
-    "total": 5,
+    "wins": 6,
+    "losses": 4,
+    "total": 10,
     "winPercentage": "60.0%",
     "division": null
   },
@@ -864,19 +874,9 @@
     "name": "Hyunji Boo",
     "handicap": 3,
     "wins": 2,
-    "losses": 5,
-    "total": 7,
-    "winPercentage": "28.6%",
-    "division": null
-  },
-  {
-    "team": "Snookers And Blow",
-    "name": "Idrees Khan",
-    "handicap": 5,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
+    "losses": 10,
+    "total": 12,
+    "winPercentage": "16.7%",
     "division": null
   },
   {
@@ -2153,10 +2153,10 @@
     "team": "Ball In Hand",
     "name": "Manuel Hajaistron",
     "handicap": 7,
-    "wins": 4,
-    "losses": 7,
-    "total": 11,
-    "winPercentage": "36.4%",
+    "wins": 5,
+    "losses": 14,
+    "total": 19,
+    "winPercentage": "26.3%",
     "division": null
   },
   {
@@ -2193,19 +2193,29 @@
     "team": "Ball In Hand",
     "name": "Eric Park",
     "handicap": 6,
-    "wins": 4,
-    "losses": 7,
-    "total": 11,
-    "winPercentage": "36.4%",
+    "wins": 8,
+    "losses": 13,
+    "total": 21,
+    "winPercentage": "38.1%",
+    "division": null
+  },
+  {
+    "team": "Ball In Hand",
+    "name": "Dupinder Singh",
+    "handicap": 7,
+    "wins": 3,
+    "losses": 6,
+    "total": 9,
+    "winPercentage": "33.3%",
     "division": null
   },
   {
     "team": "Ball In Hand",
     "name": "Paul Lee",
     "handicap": 7,
-    "wins": 3,
-    "losses": 7,
-    "total": 10,
+    "wins": 6,
+    "losses": 14,
+    "total": 20,
     "winPercentage": "30.0%",
     "division": null
   },
@@ -2220,43 +2230,43 @@
     "division": null
   },
   {
-    "team": "Ball In Hand",
-    "name": "Dupinder Singh",
-    "handicap": 7,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
-    "division": null
-  },
-  {
     "team": "Ballz 2 The Wall",
     "name": "Tony Pecora",
     "handicap": 6,
-    "wins": 8,
-    "losses": 8,
-    "total": 16,
-    "winPercentage": "50.0%",
-    "division": null
-  },
-  {
-    "team": "Ballz 2 The Wall",
-    "name": "Jerry Teicht",
-    "handicap": 6,
-    "wins": 8,
-    "losses": 6,
-    "total": 14,
-    "winPercentage": "57.1%",
+    "wins": 10,
+    "losses": 15,
+    "total": 25,
+    "winPercentage": "40.0%",
     "division": null
   },
   {
     "team": "Ballz 2 The Wall",
     "name": "Robert Gibbons",
     "handicap": 4,
-    "wins": 3,
-    "losses": 4,
-    "total": 7,
-    "winPercentage": "42.9%",
+    "wins": 8,
+    "losses": 5,
+    "total": 13,
+    "winPercentage": "61.5%",
+    "division": null
+  },
+  {
+    "team": "Ballz 2 The Wall",
+    "name": "Jerry Teicht",
+    "handicap": 6,
+    "wins": 11,
+    "losses": 11,
+    "total": 22,
+    "winPercentage": "50.0%",
+    "division": null
+  },
+  {
+    "team": "Ballz 2 The Wall",
+    "name": "Parker Rappaport",
+    "handicap": 5,
+    "wins": 10,
+    "losses": 10,
+    "total": 20,
+    "winPercentage": "50.0%",
     "division": null
   },
   {
@@ -2270,43 +2280,23 @@
     "division": null
   },
   {
-    "team": "Ballz 2 The Wall",
-    "name": "Parker Rappaport",
-    "handicap": 5,
-    "wins": 3,
-    "losses": 5,
-    "total": 8,
-    "winPercentage": "37.5%",
-    "division": null
-  },
-  {
     "team": "Breaking Badly",
     "name": "Armando Ramos",
     "handicap": 7,
-    "wins": 6,
-    "losses": 5,
-    "total": 11,
-    "winPercentage": "54.5%",
+    "wins": 14,
+    "losses": 13,
+    "total": 27,
+    "winPercentage": "51.9%",
     "division": null
   },
   {
     "team": "Breaking Badly",
     "name": "Phil Lawson",
     "handicap": 4,
-    "wins": 5,
-    "losses": 1,
-    "total": 6,
+    "wins": 10,
+    "losses": 2,
+    "total": 12,
     "winPercentage": "83.3%",
-    "division": null
-  },
-  {
-    "team": "Breaking Badly",
-    "name": "Mike Manney",
-    "handicap": 6,
-    "wins": 7,
-    "losses": 3,
-    "total": 10,
-    "winPercentage": "70.0%",
     "division": null
   },
   {
@@ -2323,10 +2313,20 @@
     "team": "Breaking Badly",
     "name": "John Guzman",
     "handicap": 8,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
+    "wins": 5,
+    "losses": 4,
+    "total": 9,
+    "winPercentage": "55.6%",
+    "division": null
+  },
+  {
+    "team": "Breaking Badly",
+    "name": "Mike Manney",
+    "handicap": 6,
+    "wins": 10,
+    "losses": 10,
+    "total": 20,
+    "winPercentage": "50.0%",
     "division": null
   },
   {
@@ -2351,16 +2351,6 @@
   },
   {
     "team": "Chalk -N- Bourbon",
-    "name": "Amaury Lozano",
-    "handicap": 5,
-    "wins": 8,
-    "losses": 5,
-    "total": 13,
-    "winPercentage": "61.5%",
-    "division": null
-  },
-  {
-    "team": "Chalk -N- Bourbon",
     "name": "Jonathan Lindsay",
     "handicap": 5,
     "wins": 4,
@@ -2371,22 +2361,42 @@
   },
   {
     "team": "Chalk -N- Bourbon",
-    "name": "Craig Kamenitz",
-    "handicap": 4,
-    "wins": 12,
-    "losses": 10,
-    "total": 22,
-    "winPercentage": "54.5%",
+    "name": "Jamie Piszak",
+    "handicap": 5,
+    "wins": 10,
+    "losses": 9,
+    "total": 19,
+    "winPercentage": "52.6%",
     "division": null
   },
   {
     "team": "Chalk -N- Bourbon",
-    "name": "Jamie Piszak",
+    "name": "Amaury Lozano",
     "handicap": 5,
-    "wins": 5,
-    "losses": 6,
-    "total": 11,
-    "winPercentage": "45.5%",
+    "wins": 12,
+    "losses": 12,
+    "total": 24,
+    "winPercentage": "50.0%",
+    "division": null
+  },
+  {
+    "team": "Chalk -N- Bourbon",
+    "name": "Craig Kamenitz",
+    "handicap": 4,
+    "wins": 14,
+    "losses": 15,
+    "total": 29,
+    "winPercentage": "48.3%",
+    "division": null
+  },
+  {
+    "team": "Chalk -N- Bourbon",
+    "name": "Vasileios Lytras",
+    "handicap": 7,
+    "wins": 8,
+    "losses": 12,
+    "total": 20,
+    "winPercentage": "40.0%",
     "division": null
   },
   {
@@ -2400,23 +2410,13 @@
     "division": null
   },
   {
-    "team": "Chalk -N- Bourbon",
-    "name": "Vasileios Lytras",
-    "handicap": 7,
-    "wins": 2,
-    "losses": 7,
-    "total": 9,
-    "winPercentage": "22.2%",
-    "division": null
-  },
-  {
     "team": "Hot Pockets",
     "name": "Tim Burns",
     "handicap": 7,
-    "wins": 7,
-    "losses": 4,
-    "total": 11,
-    "winPercentage": "63.6%",
+    "wins": 14,
+    "losses": 10,
+    "total": 24,
+    "winPercentage": "58.3%",
     "division": null
   },
   {
@@ -2433,10 +2433,20 @@
     "team": "Hot Pockets",
     "name": "Joey Shurtleff",
     "handicap": 6,
-    "wins": 10,
-    "losses": 11,
-    "total": 21,
-    "winPercentage": "47.6%",
+    "wins": 18,
+    "losses": 16,
+    "total": 34,
+    "winPercentage": "52.9%",
+    "division": null
+  },
+  {
+    "team": "Hot Pockets",
+    "name": "David Crandall",
+    "handicap": 4,
+    "wins": 4,
+    "losses": 5,
+    "total": 9,
+    "winPercentage": "44.4%",
     "division": null
   },
   {
@@ -2463,20 +2473,10 @@
     "team": "Hot Pockets",
     "name": "Emma Kajinic",
     "handicap": 3,
-    "wins": 2,
-    "losses": 7,
-    "total": 9,
-    "winPercentage": "22.2%",
-    "division": null
-  },
-  {
-    "team": "Hot Pockets",
-    "name": "David Crandall",
-    "handicap": 4,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
+    "wins": 3,
+    "losses": 12,
+    "total": 15,
+    "winPercentage": "20.0%",
     "division": null
   },
   {
@@ -2573,20 +2573,30 @@
     "team": "\"Because 7 8 9\"",
     "name": "Zakaria Chakrani",
     "handicap": 4,
-    "wins": 5,
-    "losses": 0,
-    "total": 5,
-    "winPercentage": "100.0%",
+    "wins": 9,
+    "losses": 3,
+    "total": 12,
+    "winPercentage": "75.0%",
     "division": null
   },
   {
     "team": "\"Because 7 8 9\"",
     "name": "Josh Reyes",
     "handicap": 5,
-    "wins": 8,
+    "wins": 11,
+    "losses": 5,
+    "total": 16,
+    "winPercentage": "68.8%",
+    "division": null
+  },
+  {
+    "team": "\"Because 7 8 9\"",
+    "name": "Stephanie Ying",
+    "handicap": 3,
+    "wins": 2,
     "losses": 3,
-    "total": 11,
-    "winPercentage": "72.7%",
+    "total": 5,
+    "winPercentage": "40.0%",
     "division": null
   },
   {
@@ -2597,6 +2607,16 @@
     "losses": 5,
     "total": 7,
     "winPercentage": "28.6%",
+    "division": null
+  },
+  {
+    "team": "\"Because 7 8 9\"",
+    "name": "Dzenela Becic",
+    "handicap": 2,
+    "wins": 1,
+    "losses": 5,
+    "total": 6,
+    "winPercentage": "16.7%",
     "division": null
   },
   {
@@ -2620,33 +2640,13 @@
     "division": null
   },
   {
-    "team": "\"Because 7 8 9\"",
-    "name": "Dzenela Becic",
-    "handicap": 2,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
-    "division": null
-  },
-  {
-    "team": "\"Because 7 8 9\"",
-    "name": "Stephanie Ying",
-    "handicap": 3,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
-    "division": null
-  },
-  {
     "team": "Ball Busters",
     "name": "Don Close",
     "handicap": 7,
-    "wins": 6,
-    "losses": 5,
-    "total": 11,
-    "winPercentage": "54.5%",
+    "wins": 12,
+    "losses": 12,
+    "total": 24,
+    "winPercentage": "50.0%",
     "division": null
   },
   {
@@ -2673,30 +2673,30 @@
     "team": "Ball Busters",
     "name": "Jason Dumond",
     "handicap": 7,
-    "wins": 13,
-    "losses": 7,
-    "total": 20,
-    "winPercentage": "65.0%",
+    "wins": 16,
+    "losses": 11,
+    "total": 27,
+    "winPercentage": "59.3%",
     "division": null
   },
   {
     "team": "Ball Busters",
     "name": "Eric Chapdelaine",
     "handicap": 9,
-    "wins": 12,
-    "losses": 9,
-    "total": 21,
-    "winPercentage": "57.1%",
+    "wins": 15,
+    "losses": 16,
+    "total": 31,
+    "winPercentage": "48.4%",
     "division": null
   },
   {
     "team": "Ball Busters",
     "name": "Aldana Rodriguez",
     "handicap": 2,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
+    "wins": 3,
+    "losses": 4,
+    "total": 7,
+    "winPercentage": "42.9%",
     "division": null
   },
   {
@@ -2713,10 +2713,40 @@
     "team": "Cue Tang Clan",
     "name": "Rudi Hanja",
     "handicap": 5,
-    "wins": 7,
+    "wins": 10,
+    "losses": 6,
+    "total": 16,
+    "winPercentage": "62.5%",
+    "division": null
+  },
+  {
+    "team": "Cue Tang Clan",
+    "name": "Lachlan Scott",
+    "handicap": 4,
+    "wins": 8,
+    "losses": 5,
+    "total": 13,
+    "winPercentage": "61.5%",
+    "division": null
+  },
+  {
+    "team": "Cue Tang Clan",
+    "name": "Troy Holden",
+    "handicap": 5,
+    "wins": 8,
+    "losses": 5,
+    "total": 13,
+    "winPercentage": "61.5%",
+    "division": null
+  },
+  {
+    "team": "Cue Tang Clan",
+    "name": "Tom Galante",
+    "handicap": 6,
+    "wins": 5,
     "losses": 4,
-    "total": 11,
-    "winPercentage": "63.6%",
+    "total": 9,
+    "winPercentage": "55.6%",
     "division": null
   },
   {
@@ -2727,36 +2757,6 @@
     "losses": 4,
     "total": 7,
     "winPercentage": "42.9%",
-    "division": null
-  },
-  {
-    "team": "Cue Tang Clan",
-    "name": "Lachlan Scott",
-    "handicap": 4,
-    "wins": 3,
-    "losses": 4,
-    "total": 7,
-    "winPercentage": "42.9%",
-    "division": null
-  },
-  {
-    "team": "Cue Tang Clan",
-    "name": "Troy Holden",
-    "handicap": 5,
-    "wins": 3,
-    "losses": 4,
-    "total": 7,
-    "winPercentage": "42.9%",
-    "division": null
-  },
-  {
-    "team": "Cue Tang Clan",
-    "name": "Tom Galante",
-    "handicap": 6,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
     "division": null
   },
   {
@@ -2793,10 +2793,20 @@
     "team": "I'm Chalkin' Over Here",
     "name": "Jennifer Kontaxis",
     "handicap": 5,
-    "wins": 8,
-    "losses": 8,
-    "total": 16,
-    "winPercentage": "50.0%",
+    "wins": 9,
+    "losses": 13,
+    "total": 22,
+    "winPercentage": "40.9%",
+    "division": null
+  },
+  {
+    "team": "I'm Chalkin' Over Here",
+    "name": "Ronald Cajigas",
+    "handicap": 4,
+    "wins": 2,
+    "losses": 3,
+    "total": 5,
+    "winPercentage": "40.0%",
     "division": null
   },
   {
@@ -2811,62 +2821,62 @@
   },
   {
     "team": "I'm Chalkin' Over Here",
-    "name": "Adrian Gavrila",
-    "handicap": 5,
-    "wins": 6,
-    "losses": 10,
-    "total": 16,
-    "winPercentage": "37.5%",
-    "division": null
-  },
-  {
-    "team": "I'm Chalkin' Over Here",
     "name": "John OCallaghan",
     "handicap": 5,
-    "wins": 3,
-    "losses": 7,
-    "total": 10,
-    "winPercentage": "30.0%",
+    "wins": 7,
+    "losses": 12,
+    "total": 19,
+    "winPercentage": "36.8%",
     "division": null
   },
   {
     "team": "I'm Chalkin' Over Here",
-    "name": "Ronald Cajigas",
-    "handicap": 4,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
+    "name": "Adrian Gavrila",
+    "handicap": 5,
+    "wins": 7,
+    "losses": 15,
+    "total": 22,
+    "winPercentage": "31.8%",
     "division": null
   },
   {
     "team": "Instinct Void",
     "name": "Chris Green",
     "handicap": 5,
-    "wins": 11,
-    "losses": 5,
-    "total": 16,
-    "winPercentage": "68.8%",
+    "wins": 17,
+    "losses": 9,
+    "total": 26,
+    "winPercentage": "65.4%",
     "division": null
   },
   {
     "team": "Instinct Void",
     "name": "Alex Xie",
     "handicap": 9,
-    "wins": 28,
-    "losses": 9,
-    "total": 37,
-    "winPercentage": "75.7%",
+    "wins": 34,
+    "losses": 12,
+    "total": 46,
+    "winPercentage": "73.9%",
     "division": null
   },
   {
     "team": "Instinct Void",
     "name": "Jorge Carrillo",
     "handicap": 7,
+    "wins": 14,
+    "losses": 5,
+    "total": 19,
+    "winPercentage": "73.7%",
+    "division": null
+  },
+  {
+    "team": "Instinct Void",
+    "name": "Ana Yin",
+    "handicap": 4,
     "wins": 7,
-    "losses": 4,
-    "total": 11,
-    "winPercentage": "63.6%",
+    "losses": 3,
+    "total": 10,
+    "winPercentage": "70.0%",
     "division": null
   },
   {
@@ -2880,23 +2890,13 @@
     "division": null
   },
   {
-    "team": "Instinct Void",
-    "name": "Ana Yin",
-    "handicap": 4,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
-    "division": null
-  },
-  {
     "team": "Perfect Rack",
     "name": "Spencer Berkman",
     "handicap": 5,
-    "wins": 5,
-    "losses": 3,
-    "total": 8,
-    "winPercentage": "62.5%",
+    "wins": 9,
+    "losses": 6,
+    "total": 15,
+    "winPercentage": "60.0%",
     "division": null
   },
   {
@@ -2911,12 +2911,32 @@
   },
   {
     "team": "Perfect Rack",
+    "name": "Mickey Davis",
+    "handicap": 4,
+    "wins": 4,
+    "losses": 5,
+    "total": 9,
+    "winPercentage": "44.4%",
+    "division": null
+  },
+  {
+    "team": "Perfect Rack",
     "name": "Matt Leach",
     "handicap": 5,
     "wins": 5,
     "losses": 9,
     "total": 14,
     "winPercentage": "35.7%",
+    "division": null
+  },
+  {
+    "team": "Perfect Rack",
+    "name": "Paul Berkman",
+    "handicap": 5,
+    "wins": 6,
+    "losses": 11,
+    "total": 17,
+    "winPercentage": "35.3%",
     "division": null
   },
   {
@@ -2931,32 +2951,12 @@
   },
   {
     "team": "Perfect Rack",
-    "name": "Paul Berkman",
-    "handicap": 5,
-    "wins": 3,
-    "losses": 7,
-    "total": 10,
-    "winPercentage": "30.0%",
-    "division": null
-  },
-  {
-    "team": "Perfect Rack",
     "name": "Aakash Jobanputra",
     "handicap": 6,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
-    "division": null
-  },
-  {
-    "team": "Perfect Rack",
-    "name": "Mickey Davis",
-    "handicap": 4,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
+    "wins": 1,
+    "losses": 7,
+    "total": 8,
+    "winPercentage": "12.5%",
     "division": null
   },
   {
@@ -2983,10 +2983,10 @@
     "team": "4 Q People",
     "name": "Yu Hao Chen",
     "handicap": 3,
-    "wins": 14,
-    "losses": 6,
-    "total": 20,
-    "winPercentage": "70.0%",
+    "wins": 18,
+    "losses": 8,
+    "total": 26,
+    "winPercentage": "69.2%",
     "division": null
   },
   {
@@ -3003,20 +3003,20 @@
     "team": "4 Q People",
     "name": "Joseph Kleinman",
     "handicap": 6,
-    "wins": 13,
-    "losses": 19,
-    "total": 32,
-    "winPercentage": "40.6%",
+    "wins": 20,
+    "losses": 30,
+    "total": 50,
+    "winPercentage": "40.0%",
     "division": null
   },
   {
     "team": "4 Q People",
     "name": "Alex Franchilli",
     "handicap": 5,
-    "wins": 5,
-    "losses": 15,
-    "total": 20,
-    "winPercentage": "25.0%",
+    "wins": 10,
+    "losses": 19,
+    "total": 29,
+    "winPercentage": "34.5%",
     "division": null
   },
   {
@@ -3211,32 +3211,42 @@
   },
   {
     "team": "Continue Break",
+    "name": "Eddy Wang",
+    "handicap": 5,
+    "wins": 7,
+    "losses": 1,
+    "total": 8,
+    "winPercentage": "87.5%",
+    "division": null
+  },
+  {
+    "team": "Continue Break",
     "name": "Tony Shaker",
     "handicap": 4,
-    "wins": 7,
-    "losses": 3,
-    "total": 10,
-    "winPercentage": "70.0%",
+    "wins": 11,
+    "losses": 6,
+    "total": 17,
+    "winPercentage": "64.7%",
     "division": null
   },
   {
     "team": "Continue Break",
     "name": "Michael OBeirne",
     "handicap": 5,
-    "wins": 7,
-    "losses": 5,
-    "total": 12,
-    "winPercentage": "58.3%",
+    "wins": 12,
+    "losses": 9,
+    "total": 21,
+    "winPercentage": "57.1%",
     "division": null
   },
   {
     "team": "Continue Break",
     "name": "Faruq Yusuff",
     "handicap": 3,
-    "wins": 4,
-    "losses": 3,
-    "total": 7,
-    "winPercentage": "57.1%",
+    "wins": 7,
+    "losses": 7,
+    "total": 14,
+    "winPercentage": "50.0%",
     "division": null
   },
   {
@@ -3270,16 +3280,6 @@
     "division": null
   },
   {
-    "team": "Continue Break",
-    "name": "Eddy Wang",
-    "handicap": 5,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
-    "division": null
-  },
-  {
     "team": "Pocketeers",
     "name": "Julio Pena",
     "handicap": 6,
@@ -3293,10 +3293,20 @@
     "team": "Pocketeers",
     "name": "John Bates",
     "handicap": 7,
-    "wins": 18,
-    "losses": 6,
-    "total": 24,
-    "winPercentage": "75.0%",
+    "wins": 25,
+    "losses": 9,
+    "total": 34,
+    "winPercentage": "73.5%",
+    "division": null
+  },
+  {
+    "team": "Pocketeers",
+    "name": "Valerie Bennett",
+    "handicap": 5,
+    "wins": 4,
+    "losses": 3,
+    "total": 7,
+    "winPercentage": "57.1%",
     "division": null
   },
   {
@@ -3313,20 +3323,20 @@
     "team": "Pocketeers",
     "name": "Eric Ochoa",
     "handicap": 5,
-    "wins": 6,
-    "losses": 7,
-    "total": 13,
-    "winPercentage": "46.2%",
+    "wins": 13,
+    "losses": 13,
+    "total": 26,
+    "winPercentage": "50.0%",
     "division": null
   },
   {
     "team": "Pocketeers",
     "name": "Artem Belov",
     "handicap": 6,
-    "wins": 7,
-    "losses": 12,
-    "total": 19,
-    "winPercentage": "36.8%",
+    "wins": 11,
+    "losses": 15,
+    "total": 26,
+    "winPercentage": "42.3%",
     "division": null
   },
   {
@@ -3337,16 +3347,6 @@
     "losses": 5,
     "total": 7,
     "winPercentage": "28.6%",
-    "division": null
-  },
-  {
-    "team": "Pocketeers",
-    "name": "Valerie Bennett",
-    "handicap": 5,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
     "division": null
   },
   {
@@ -3373,20 +3373,30 @@
     "team": "The Ballers",
     "name": "Kym Ganade",
     "handicap": 5,
-    "wins": 10,
-    "losses": 11,
-    "total": 21,
-    "winPercentage": "47.6%",
+    "wins": 12,
+    "losses": 14,
+    "total": 26,
+    "winPercentage": "46.2%",
     "division": null
   },
   {
     "team": "The Ballers",
     "name": "Colby Tresness",
     "handicap": 6,
-    "wins": 14,
-    "losses": 9,
-    "total": 23,
-    "winPercentage": "60.9%",
+    "wins": 19,
+    "losses": 10,
+    "total": 29,
+    "winPercentage": "65.5%",
+    "division": null
+  },
+  {
+    "team": "The Ballers",
+    "name": "Laureen Lubin",
+    "handicap": 2,
+    "wins": 3,
+    "losses": 2,
+    "total": 5,
+    "winPercentage": "60.0%",
     "division": null
   },
   {
@@ -3403,10 +3413,10 @@
     "team": "The Ballers",
     "name": "Yulia Genkina",
     "handicap": 3,
-    "wins": 6,
-    "losses": 10,
-    "total": 16,
-    "winPercentage": "37.5%",
+    "wins": 9,
+    "losses": 14,
+    "total": 23,
+    "winPercentage": "39.1%",
     "division": null
   },
   {
@@ -3423,16 +3433,6 @@
     "team": "The Ballers",
     "name": "Tarek Baassiri",
     "handicap": 5,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
-    "division": null
-  },
-  {
-    "team": "The Ballers",
-    "name": "Laureen Lubin",
-    "handicap": 2,
     "wins": 0,
     "losses": 0,
     "total": 0,
