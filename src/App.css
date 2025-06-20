@@ -1463,7 +1463,6 @@ div[style*="z-index: 9999"] {
 
 /* Optimal player highlight animation */
 .bg-green-50 {
-  animation: pulseGreen 2s ease-in-out infinite;
   border: 2px solid var(--secondary);
 }
 

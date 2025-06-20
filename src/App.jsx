@@ -2,10 +2,11 @@ import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { applyTheme } from "./utils/theme";
 import Header from './components/shared/Header';
-/*import Footer from './components/shared/Footer';*/
+import Footer from './components/shared/Footer';
 import Home from './components/pages/Home';
 import Analyzer from './components/pages/Analyzer';
 import SeasonScheduler from './components/pages/SeasonScheduler';
+import Stats from './components/pages/Stats';
 import About from './components/pages/About';
 import './App.css';
 
@@ -39,14 +40,16 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/analyzer" element={<Analyzer />} />
             <Route path="/season-scheduler" element={<SeasonScheduler />} />
+            <Route path="/stats" element={<Stats />} />
             <Route path="/about" element={<About />} />
             {/* Redirect old paths for compatibility */}
             <Route path="/Analyzer" element={<Analyzer />} />
             <Route path="/SeasonScheduler" element={<SeasonScheduler />} />
+            <Route path="/Stats" element={<Stats />} />
             <Route path="/InfoPopup" element={<About />} />
           </Routes>
         </main>
-{/*        <Footer />*/}
+        <Footer />
       </div>
     </Router>
   );
