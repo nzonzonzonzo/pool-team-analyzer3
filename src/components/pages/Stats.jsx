@@ -2,6 +2,15 @@ import React, { useState, useEffect } from 'react';
 import TeamStandings from '../steps/stats/TeamStandings';
 import IndividualStandings from '../steps/stats/IndividualStandings';
 import TeamHistory from '../steps/stats/TeamHistory';
+import { loadAppData } from '../../utils/DataLoader';
+import { 
+  calculatePlayerStats, 
+  calculateTeamStats, 
+  processIndividualStandings, 
+  processTeamStandings,
+  processAllTimeIndividualStandings,
+  processAllTimeTeamStandings
+} from '../../utils/statsCalculator';
 
 const Stats = () => {
   const [activeSection, setActiveSection] = useState('teamStandings');
@@ -11,11 +20,35 @@ const Stats = () => {
   const [allTimeData, setAllTimeData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [allHistoricalMatches, setAllHistoricalMatches] = useState([]);
+  const [enhancedPlayerData, setEnhancedPlayerData] = useState(null);
 
-  // Load all historical match data when component mounts
+  // Load data on component mount
   useEffect(() => {
-    loadAllHistoricalMatches();
+    loadStatsData();
   }, []);
+
+  // Load enhanced player data (same as TeamSelection uses)
+  useEffect(() => {
+    loadEnhancedData();
+  }, []);
+
+  // Reload all-time data when enhanced player data is loaded
+  useEffect(() => {
+    if (enhancedPlayerData && allHistoricalMatches.length > 0) {
+      loadAllTimeData();
+    }
+  }, [enhancedPlayerData, allHistoricalMatches]);
+
+  const loadEnhancedData = async () => {
+    try {
+      console.log('Loading enhanced player data (same as TeamSelection)...');
+      const appData = await loadAppData();
+      setEnhancedPlayerData(appData);
+      console.log(`Loaded enhanced data for ${appData.teamStats.length} players`);
+    } catch (error) {
+      console.error('Error loading enhanced player data:', error);
+    }
+  };
 
   const loadAllHistoricalMatches = async () => {
     try {
@@ -47,9 +80,6 @@ const Stats = () => {
       
       // Also try archive directories
       const archiveSeasons = [
-        'spring_2024',
-        'summer_2024',
-        'fall_2024',
         'spring_2025'
       ];
       
@@ -79,36 +109,122 @@ const Stats = () => {
     }
   };
 
-  // Load data on component mount
-  useEffect(() => {
-    loadStatsData();
-  }, []);
-
-  // Reload all-time data when historical matches are loaded
-  useEffect(() => {
-    if (allHistoricalMatches.length > 0) {
-      loadAllTimeData();
-    }
-  }, [allHistoricalMatches]);
-
   const loadAllTimeData = async () => {
+    if (!enhancedPlayerData) return;
+    
     try {
-      const basePath = process.env.PUBLIC_URL || '';
-      const [historyResponse, summaryResponse] = await Promise.all([
-        fetch(`${basePath}/data/combined/player_history.json`),
-        fetch(`${basePath}/data/combined/player_summary.json`)
-      ]);
-
-      if (historyResponse.ok && summaryResponse.ok) {
-        const history = await historyResponse.json();
-        const summary = await summaryResponse.json();
-        
-        const allTimeProcessed = processAllTimeData(history, summary, allHistoricalMatches);
-        setAllTimeData(allTimeProcessed);
-      }
+      console.log('Processing all-time data using enhanced player data...');
+      const allTimeProcessed = processAllTimeDataFromEnhanced(enhancedPlayerData);
+      setAllTimeData(allTimeProcessed);
     } catch (error) {
-      console.log('Historical data not available:', error);
+      console.log('Error processing all-time data:', error);
     }
+  };
+
+  const processAllTimeDataFromEnhanced = (appData) => {
+    // Use the enhanced player data (same as TeamSelection) for all-time stats
+    const { teamStats, allMatches } = appData;
+    
+    // Calculate player and team stats from all historical matches
+    const { playerGameStats, playerMatchStats } = calculatePlayerStats(allMatches);
+    const { teamGameStats, teamMatchStats } = calculateTeamStats(allMatches);
+    
+    // Process all-time individual standings using enhanced data
+    const allTimeIndividuals = teamStats.map(player => {
+      // Use the same logic as TeamSelection for career stats
+      const hasHistoricalData = player.totalHistoricalMatches > 0 || player.seasonsPlayed > 1;
+      let careerWins, careerLosses, careerTotal, careerWinPct;
+      
+      if (hasHistoricalData && player.totalValidMatches) {
+        // Use the processed archive data (same as TeamSelection)
+        careerTotal = player.totalValidMatches;
+        careerWinPct = player.historicalWinRate ? player.historicalWinRate * 100 : 0;
+        careerWins = Math.round(careerTotal * (careerWinPct / 100));
+        careerLosses = careerTotal - careerWins;
+      } else {
+        // Fall back to current season
+        careerWins = player.wins;
+        careerLosses = player.losses;
+        careerTotal = player.wins + player.losses;
+        careerWinPct = parseFloat(player.winPercentage);
+      }
+      
+      // Get game stats from match data
+      const gameStats = playerGameStats[player.name] || { gamesWon: 0, gamesLost: 0 };
+      const gameWinPercentage = (gameStats.gamesWon + gameStats.gamesLost) > 0 
+        ? (gameStats.gamesWon / (gameStats.gamesWon + gameStats.gamesLost)) * 100 
+        : careerWinPct;
+      
+      return {
+        name: player.name,
+        team: player.team,
+        wins: careerWins,
+        losses: careerLosses,
+        total: careerTotal,
+        winPercentage: gameWinPercentage,
+        seasonsPlayed: player.seasonsPlayed || 1,
+        gamesWon: gameStats.gamesWon,
+        gamesLost: gameStats.gamesLost
+      };
+    }).sort((a, b) => b.winPercentage - a.winPercentage);
+    
+    // Process all-time team standings
+    const teamData = {};
+    
+    // Group players by team using enhanced data
+    teamStats.forEach(player => {
+      const team = player.team;
+      if (!teamData[team]) {
+        teamData[team] = {
+          name: team,
+          division: player.division || 'Unknown',
+          players: [],
+          totalWins: 0,
+          totalLosses: 0
+        };
+      }
+      
+      // Find the corresponding individual data for this player
+      const playerIndividualData = allTimeIndividuals.find(p => p.name === player.name);
+      if (playerIndividualData) {
+        teamData[team].players.push({
+          name: player.name,
+          wins: playerIndividualData.wins,
+          losses: playerIndividualData.losses,
+          total: playerIndividualData.total,
+          winPercentage: playerIndividualData.winPercentage,
+          handicap: player.handicap || 0,
+          gamesWon: playerIndividualData.gamesWon,
+          gamesLost: playerIndividualData.gamesLost
+        });
+        
+        teamData[team].totalWins += playerIndividualData.wins;
+        teamData[team].totalLosses += playerIndividualData.losses;
+      }
+    });
+
+    // Create final team array with game stats
+    const allTimeTeamsArray = Object.values(teamData).map(team => {
+      const gameStats = teamGameStats[team.name] || { gamesWon: 0, gamesLost: 0 };
+      const matchStats = teamMatchStats[team.name] || { matchesWon: 0, matchesLost: 0 };
+      
+      return {
+        ...team,
+        totalWins: matchStats.matchesWon || team.totalWins,
+        totalLosses: matchStats.matchesLost || team.totalLosses,
+        totalMatches: (matchStats.matchesWon || team.totalWins) + (matchStats.matchesLost || team.totalLosses),
+        winPercentage: (gameStats.gamesWon + gameStats.gamesLost) > 0 
+          ? (gameStats.gamesWon / (gameStats.gamesWon + gameStats.gamesLost)) * 100 
+          : 0,
+        totalGamesWon: gameStats.gamesWon,
+        totalGamesLost: gameStats.gamesLost
+      };
+    }).sort((a, b) => b.winPercentage - a.winPercentage);
+
+    return {
+      teams: allTimeTeamsArray,
+      individuals: allTimeIndividuals
+    };
   };
 
   const loadStatsData = async () => {
@@ -138,385 +254,20 @@ const Stats = () => {
   };
 
   const processSeasonData = (matches, stats) => {
-    // Process team standings from player stats
-    const teamStats = {};
+    // Calculate player and team stats from match data
+    const { playerGameStats, playerMatchStats } = calculatePlayerStats(matches, true);
+    const { teamGameStats, teamMatchStats } = calculateTeamStats(matches, true);
     
-    stats.forEach(player => {
-      const team = player.team;
-      if (!teamStats[team]) {
-        teamStats[team] = {
-          name: team,
-          division: player.division || 'Unknown',
-          players: [],
-          totalWins: 0,
-          totalLosses: 0,
-          totalGamesWon: 0,
-          totalGamesLost: 0
-        };
-      }
-      
-      teamStats[team].players.push({
-        name: player.name,
-        wins: player.wins,
-        losses: player.losses,
-        total: player.total,
-        winPercentage: parseFloat(player.winPercentage),
-        handicap: player.handicap
-      });
-      
-      teamStats[team].totalWins += player.wins;
-      teamStats[team].totalLosses += player.losses;
-    });
-
-    // Calculate team games AND matches won/lost from matches (with proper counting)
-    const teamGameStats = {};
-    const teamMatchStats = {};
-    const seenMatchesForTeams = new Set();
+    // Process individual standings
+    const individualStandings = processIndividualStandings(stats, playerGameStats, playerMatchStats);
     
-    console.log(`Processing ${matches.length} matches for team game stats...`);
-    
-    matches.forEach(match => {
-      // Create a unique identifier for each match to avoid counting duplicates
-      const players = [match.homePlayer, match.awayPlayer].sort();
-      const teams = [match.homeTeam, match.awayTeam].sort();
-      const scores = [match.homeScore, match.awayScore].sort();
-      const matchId = `${match.date}-${players.join('-')}-${teams.join('-')}-${scores.join('-')}`;
-      
-      // Skip if we've already processed this match
-      if (seenMatchesForTeams.has(matchId)) {
-        return;
-      }
-      seenMatchesForTeams.add(matchId);
-      
-      const homeTeam = match.homeTeam;
-      const awayTeam = match.awayTeam;
-      const homeScore = match.homeScore || 0;
-      const awayScore = match.awayScore || 0;
-      const winnerTeam = match.winnerTeam;
-      
-      // Initialize stats if needed
-      if (!teamGameStats[homeTeam]) {
-        teamGameStats[homeTeam] = { gamesWon: 0, gamesLost: 0 };
-      }
-      if (!teamGameStats[awayTeam]) {
-        teamGameStats[awayTeam] = { gamesWon: 0, gamesLost: 0 };
-      }
-      if (!teamMatchStats[homeTeam]) {
-        teamMatchStats[homeTeam] = { matchesWon: 0, matchesLost: 0 };
-      }
-      if (!teamMatchStats[awayTeam]) {
-        teamMatchStats[awayTeam] = { matchesWon: 0, matchesLost: 0 };
-      }
-      
-      // Game stats: Home team gets homeScore games won, awayScore games lost
-      teamGameStats[homeTeam].gamesWon += homeScore;
-      teamGameStats[homeTeam].gamesLost += awayScore;
-      
-      // Game stats: Away team gets awayScore games won, homeScore games lost
-      teamGameStats[awayTeam].gamesWon += awayScore;
-      teamGameStats[awayTeam].gamesLost += homeScore;
-      
-      // Match stats: Team that won gets +1 match win, other team gets +1 match loss
-      if (winnerTeam === homeTeam) {
-        teamMatchStats[homeTeam].matchesWon += 1;
-        teamMatchStats[awayTeam].matchesLost += 1;
-      } else if (winnerTeam === awayTeam) {
-        teamMatchStats[awayTeam].matchesWon += 1;
-        teamMatchStats[homeTeam].matchesLost += 1;
-      }
-      
-      // Debug logging for first few matches
-      if (seenMatchesForTeams.size <= 3) {
-        console.log(`Match ${seenMatchesForTeams.size}: ${homeTeam} ${homeScore}-${awayScore} ${awayTeam} (Winner: ${winnerTeam})`);
-        console.log(`${homeTeam} - Matches: ${teamMatchStats[homeTeam].matchesWon}/${teamMatchStats[homeTeam].matchesLost}, Games: ${teamGameStats[homeTeam].gamesWon}/${teamGameStats[homeTeam].gamesLost}`);
-        console.log(`${awayTeam} - Matches: ${teamMatchStats[awayTeam].matchesWon}/${teamMatchStats[awayTeam].matchesLost}, Games: ${teamGameStats[awayTeam].gamesWon}/${teamGameStats[awayTeam].gamesLost}`);
-      }
-    });
-    
-    console.log(`Processed ${seenMatchesForTeams.size} unique matches for teams`);
-
-    // Calculate win percentages and sort, using calculated match stats instead of player stats
-    const teamsArray = Object.values(teamStats).map(team => {
-      const gameStats = teamGameStats[team.name] || { gamesWon: 0, gamesLost: 0 };
-      const matchStats = teamMatchStats[team.name] || { matchesWon: 0, matchesLost: 0 };
-      
-      // Debug logging for teams with issues
-      if (team.name === "Instinct Void" || team.name === "Ball Busters") {
-        console.log(`${team.name} - Calculated Matches: ${matchStats.matchesWon}/${matchStats.matchesLost}, Calculated Games: ${gameStats.gamesWon}/${gameStats.gamesLost}`);
-      }
-      
-      return {
-        ...team,
-        totalWins: matchStats.matchesWon, // Use calculated match wins instead of player stats
-        totalLosses: matchStats.matchesLost, // Use calculated match losses instead of player stats
-        totalMatches: matchStats.matchesWon + matchStats.matchesLost,
-        winPercentage: (gameStats.gamesWon + gameStats.gamesLost) > 0 
-          ? (gameStats.gamesWon / (gameStats.gamesWon + gameStats.gamesLost)) * 100 
-          : 0,
-        totalGamesWon: gameStats.gamesWon,
-        totalGamesLost: gameStats.gamesLost
-      };
-    }).sort((a, b) => b.winPercentage - a.winPercentage);
-
-    // Calculate individual game wins/losses AND match wins/losses directly from matches (with deduplication)
-    const playerGameStats = {};
-    const playerMatchStats = {};
-    const seenMatches = new Set();
-    
-    matches.forEach(match => {
-      // Create a unique identifier for each match to avoid counting duplicates
-      const players = [match.homePlayer, match.awayPlayer].sort();
-      const teams = [match.homeTeam, match.awayTeam].sort();
-      const scores = [match.homeScore, match.awayScore].sort();
-      const matchId = `${match.date}-${players.join('-')}-${teams.join('-')}-${scores.join('-')}`;
-      
-      // Skip if we've already processed this match
-      if (seenMatches.has(matchId)) {
-        return;
-      }
-      seenMatches.add(matchId);
-      
-      const homePlayer = match.homePlayer;
-      const awayPlayer = match.awayPlayer;
-      const homeScore = match.homeScore || 0;
-      const awayScore = match.awayScore || 0;
-      const winner = match.winner;
-      
-      // Initialize stats if needed
-      if (!playerGameStats[homePlayer]) {
-        playerGameStats[homePlayer] = { gamesWon: 0, gamesLost: 0 };
-      }
-      if (!playerGameStats[awayPlayer]) {
-        playerGameStats[awayPlayer] = { gamesWon: 0, gamesLost: 0 };
-      }
-      if (!playerMatchStats[homePlayer]) {
-        playerMatchStats[homePlayer] = { matchesWon: 0, matchesLost: 0 };
-      }
-      if (!playerMatchStats[awayPlayer]) {
-        playerMatchStats[awayPlayer] = { matchesWon: 0, matchesLost: 0 };
-      }
-      
-      // Game stats (individual games within the match)
-      playerGameStats[homePlayer].gamesWon += homeScore;
-      playerGameStats[homePlayer].gamesLost += awayScore;
-      playerGameStats[awayPlayer].gamesWon += awayScore;
-      playerGameStats[awayPlayer].gamesLost += homeScore;
-      
-      // Match stats (who won the overall match)
-      if (winner === homePlayer) {
-        playerMatchStats[homePlayer].matchesWon += 1;
-        playerMatchStats[awayPlayer].matchesLost += 1;
-      } else if (winner === awayPlayer) {
-        playerMatchStats[awayPlayer].matchesWon += 1;
-        playerMatchStats[homePlayer].matchesLost += 1;
-      }
-    });
-
-    // Process individual standings with both game and match data
-    const individualStandings = stats.map(player => {
-      const gameStats = playerGameStats[player.name] || { gamesWon: 0, gamesLost: 0 };
-      const matchStats = playerMatchStats[player.name] || { matchesWon: 0, matchesLost: 0 };
-      
-      return {
-        name: player.name,
-        team: player.team,
-        wins: matchStats.matchesWon, // Use calculated match wins
-        losses: matchStats.matchesLost, // Use calculated match losses
-        total: matchStats.matchesWon + matchStats.matchesLost,
-        winPercentage: (gameStats.gamesWon + gameStats.gamesLost) > 0 
-          ? (gameStats.gamesWon / (gameStats.gamesWon + gameStats.gamesLost)) * 100 
-          : 0,
-        handicap: player.handicap,
-        division: player.division,
-        gamesWon: gameStats.gamesWon,
-        gamesLost: gameStats.gamesLost
-      };
-    }).sort((a, b) => b.winPercentage - a.winPercentage);
+    // Process team standings (now includes player game/match stats)
+    const teamsArray = processTeamStandings(stats, teamGameStats, teamMatchStats, playerGameStats, playerMatchStats);
 
     return {
       teams: teamsArray,
       individuals: individualStandings,
       matches: matches
-    };
-  };
-
-  const processAllTimeData = (history, summary, allMatches = []) => {
-    // Process all-time team data
-    const allTimeTeams = {};
-    
-    Object.values(summary).forEach(player => {
-      const currentTeam = player.current_team;
-      if (!currentTeam || !allTimeTeams[currentTeam]) {
-        if (currentTeam) {
-          allTimeTeams[currentTeam] = {
-            name: currentTeam,
-            players: [],
-            totalWins: 0,
-            totalLosses: 0,
-            totalGamesWon: 0,
-            totalGamesLost: 0
-          };
-        }
-      }
-      
-      if (currentTeam && player.total_matches > 0) {
-        // Fix: Ensure career_win_rate is between 0-1, and handle the calculation properly
-        let winRate = player.career_win_rate;
-        if (winRate > 1) {
-          winRate = winRate / 100; // Convert percentage to decimal if needed
-        }
-        
-        // Calculate wins first, then losses as the remainder
-        const careerWins = Math.round(player.total_matches * winRate);
-        const careerLosses = Math.max(0, player.total_matches - careerWins); // Ensure no negative losses
-        
-        allTimeTeams[currentTeam].players.push({
-          name: player.name,
-          wins: careerWins,
-          losses: careerLosses,
-          total: player.total_matches,
-          winPercentage: winRate * 100,
-          seasonsPlayed: player.seasons_played,
-          gamesWon: 0, // We'll calculate this below
-          gamesLost: 0
-        });
-        
-        allTimeTeams[currentTeam].totalWins += careerWins;
-        allTimeTeams[currentTeam].totalLosses += careerLosses;
-      }
-    });
-
-    // Calculate all-time individual game wins/losses from historical matches (with deduplication)
-    const playerGameStats = {};
-    const seenMatches = new Set();
-    
-    allMatches.forEach(match => {
-      // Create a unique identifier for each match to avoid counting duplicates
-      const players = [match.homePlayer, match.awayPlayer].sort();
-      const teams = [match.homeTeam, match.awayTeam].sort();
-      const scores = [match.homeScore, match.awayScore].sort();
-      const matchId = `${match.date}-${players.join('-')}-${teams.join('-')}-${scores.join('-')}`;
-      
-      // Skip if we've already processed this match
-      if (seenMatches.has(matchId)) {
-        return;
-      }
-      seenMatches.add(matchId);
-      
-      const homePlayer = match.homePlayer;
-      const awayPlayer = match.awayPlayer;
-      const homeScore = match.homeScore || 0;
-      const awayScore = match.awayScore || 0;
-      
-      if (!playerGameStats[homePlayer]) {
-        playerGameStats[homePlayer] = { gamesWon: 0, gamesLost: 0 };
-      }
-      if (!playerGameStats[awayPlayer]) {
-        playerGameStats[awayPlayer] = { gamesWon: 0, gamesLost: 0 };
-      }
-      
-      // Home player's games won/lost within this match
-      playerGameStats[homePlayer].gamesWon += homeScore;
-      playerGameStats[homePlayer].gamesLost += awayScore;
-      
-      // Away player's games won/lost within this match
-      playerGameStats[awayPlayer].gamesWon += awayScore;
-      playerGameStats[awayPlayer].gamesLost += homeScore;
-    });
-
-    // Update team players with game stats
-    Object.values(allTimeTeams).forEach(team => {
-      team.players.forEach(player => {
-        if (playerGameStats[player.name]) {
-          player.gamesWon = playerGameStats[player.name].gamesWon;
-          player.gamesLost = playerGameStats[player.name].gamesLost;
-        }
-      });
-    });
-
-    // Calculate all-time team games from historical matches
-    const teamGameStats = {};
-    const seenMatchesForTeams = new Set();
-    
-    allMatches.forEach(match => {
-      // Create a unique identifier for each match to avoid counting duplicates
-      const players = [match.homePlayer, match.awayPlayer].sort();
-      const teams = [match.homeTeam, match.awayTeam].sort();
-      const scores = [match.homeScore, match.awayScore].sort();
-      const matchId = `${match.date}-${players.join('-')}-${teams.join('-')}-${scores.join('-')}`;
-      
-      // Skip if we've already processed this match
-      if (seenMatchesForTeams.has(matchId)) {
-        return;
-      }
-      seenMatchesForTeams.add(matchId);
-      
-      const homeTeam = match.homeTeam;
-      const awayTeam = match.awayTeam;
-      const homeScore = match.homeScore || 0;
-      const awayScore = match.awayScore || 0;
-      
-      if (!teamGameStats[homeTeam]) {
-        teamGameStats[homeTeam] = { gamesWon: 0, gamesLost: 0 };
-      }
-      if (!teamGameStats[awayTeam]) {
-        teamGameStats[awayTeam] = { gamesWon: 0, gamesLost: 0 };
-      }
-      
-      // Home team gets homeScore games won, awayScore games lost
-      teamGameStats[homeTeam].gamesWon += homeScore;
-      teamGameStats[homeTeam].gamesLost += awayScore;
-      
-      // Away team gets awayScore games won, homeScore games lost
-      teamGameStats[awayTeam].gamesWon += awayScore;
-      teamGameStats[awayTeam].gamesLost += homeScore;
-    });
-
-    // Calculate win percentages and sort, including proper game stats
-    const allTimeTeamsArray = Object.values(allTimeTeams).map(team => {
-      const gameStats = teamGameStats[team.name] || { gamesWon: 0, gamesLost: 0 };
-      
-      return {
-        ...team,
-        totalMatches: team.totalWins + team.totalLosses,
-        winPercentage: (gameStats.gamesWon + gameStats.gamesLost) > 0 
-          ? (gameStats.gamesWon / (gameStats.gamesWon + gameStats.gamesLost)) * 100 
-          : 0,
-        totalGamesWon: gameStats.gamesWon,
-        totalGamesLost: gameStats.gamesLost
-      };
-    }).sort((a, b) => b.winPercentage - a.winPercentage);
-
-    // Process all-time individual standings with game data
-    const allTimeIndividuals = Object.values(summary)
-      .filter(player => player.total_matches > 0)
-      .map(player => {
-        // Fix: Same calculation fix for individuals
-        let winRate = player.career_win_rate;
-        if (winRate > 1) {
-          winRate = winRate / 100;
-        }
-        
-        const careerWins = Math.round(player.total_matches * winRate);
-        const careerLosses = Math.max(0, player.total_matches - careerWins);
-        
-        return {
-          name: player.name,
-          team: player.current_team,
-          wins: careerWins,
-          losses: careerLosses,
-          total: player.total_matches,
-          winPercentage: winRate * 100,
-          seasonsPlayed: player.seasons_played,
-          gamesWon: playerGameStats[player.name]?.gamesWon || 0,
-          gamesLost: playerGameStats[player.name]?.gamesLost || 0
-        };
-      })
-      .sort((a, b) => b.winPercentage - a.winPercentage);
-
-    return {
-      teams: allTimeTeamsArray,
-      individuals: allTimeIndividuals
     };
   };
 
@@ -548,7 +299,7 @@ const Stats = () => {
     const commonProps = {
       currentSeasonData,
       allTimeData,
-      allHistoricalMatches
+      allHistoricalMatches: enhancedPlayerData?.allMatches || allHistoricalMatches
     };
 
     switch (activeSection) {
