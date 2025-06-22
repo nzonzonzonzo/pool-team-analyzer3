@@ -519,7 +519,7 @@
         "losses": 10,
         "total": 20,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -1003,7 +1003,7 @@
         "losses": 2,
         "total": 7,
         "win_percentage": "71.4%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -1591,7 +1591,7 @@
         "losses": 15,
         "total": 25,
         "win_percentage": "40.0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -2443,7 +2443,7 @@
         "losses": 8,
         "total": 13,
         "win_percentage": "38.5%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -3327,7 +3327,7 @@
         "losses": 6,
         "total": 19,
         "win_percentage": "68.4%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -3685,7 +3685,7 @@
         "losses": 0,
         "total": 7,
         "win_percentage": "100.0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -4417,7 +4417,7 @@
         "losses": 5,
         "total": 12,
         "win_percentage": "58.3%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -5409,7 +5409,7 @@
         "losses": 30,
         "total": 50,
         "win_percentage": "40.0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -5867,7 +5867,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -6347,7 +6347,7 @@
         "losses": 10,
         "total": 21,
         "win_percentage": "52.4%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -6655,7 +6655,7 @@
         "losses": 7,
         "total": 12,
         "win_percentage": "41.7%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -6991,7 +6991,7 @@
         "losses": 1,
         "total": 8,
         "win_percentage": "87.5%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -7379,7 +7379,7 @@
         "losses": 10,
         "total": 12,
         "win_percentage": "16.7%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -7775,7 +7775,7 @@
         "losses": 4,
         "total": 10,
         "win_percentage": "60.0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -8143,7 +8143,7 @@
         "losses": 7,
         "total": 12,
         "win_percentage": "41.7%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -8531,7 +8531,7 @@
         "losses": 4,
         "total": 10,
         "win_percentage": "60.0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -9067,7 +9067,7 @@
         "losses": 10,
         "total": 19,
         "win_percentage": "47.4%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -9531,7 +9531,7 @@
         "losses": 9,
         "total": 34,
         "win_percentage": "73.5%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -9554,8 +9554,8 @@
     "total_seasons": 2,
     "unique_opponents": 9,
     "teams_played_for": [
-      "Pocketeers",
-      "Ball So Hard"
+      "Ball So Hard",
+      "Pocketeers"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -10165,7 +10165,7 @@
         "losses": 15,
         "total": 26,
         "win_percentage": "42.3%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -10188,8 +10188,8 @@
     "total_seasons": 2,
     "unique_opponents": 15,
     "teams_played_for": [
-      "Pocketeers",
-      "Ball So Hard"
+      "Ball So Hard",
+      "Pocketeers"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -11313,7 +11313,7 @@
         "losses": 4,
         "total": 7,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -11749,7 +11749,7 @@
         "losses": 5,
         "total": 13,
         "win_percentage": "61.5%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -12217,7 +12217,7 @@
         "losses": 4,
         "total": 9,
         "win_percentage": "55.6%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -12793,7 +12793,7 @@
         "losses": 12,
         "total": 19,
         "win_percentage": "36.8%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -13265,7 +13265,7 @@
         "losses": 1,
         "total": 8,
         "win_percentage": "87.5%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -13685,7 +13685,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -14129,7 +14129,7 @@
         "losses": 9,
         "total": 21,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -14569,7 +14569,7 @@
         "losses": 5,
         "total": 6,
         "win_percentage": "16.7%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -14973,7 +14973,7 @@
         "losses": 14,
         "total": 23,
         "win_percentage": "39.1%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -15313,7 +15313,7 @@
         "losses": 4,
         "total": 7,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -15693,7 +15693,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -16249,7 +16249,7 @@
         "losses": 16,
         "total": 34,
         "win_percentage": "52.9%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -16715,7 +16715,7 @@
         "losses": 12,
         "total": 15,
         "win_percentage": "20.0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -17063,7 +17063,7 @@
         "losses": 5,
         "total": 8,
         "win_percentage": "37.5%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -17499,7 +17499,7 @@
         "losses": 10,
         "total": 24,
         "win_percentage": "58.3%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -17911,7 +17911,7 @@
         "losses": 10,
         "total": 10,
         "win_percentage": "0.0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -18271,7 +18271,7 @@
         "losses": 7,
         "total": 12,
         "win_percentage": "41.7%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -18681,7 +18681,7 @@
         "losses": 5,
         "total": 14,
         "win_percentage": "64.3%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -19113,7 +19113,7 @@
         "losses": 9,
         "total": 19,
         "win_percentage": "52.6%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -19427,7 +19427,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -19819,7 +19819,7 @@
         "losses": 18,
         "total": 32,
         "win_percentage": "43.8%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -20351,7 +20351,7 @@
         "losses": 17,
         "total": 30,
         "win_percentage": "43.3%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -20899,7 +20899,7 @@
         "losses": 10,
         "total": 19,
         "win_percentage": "47.4%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -21299,7 +21299,7 @@
         "losses": 9,
         "total": 21,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -21603,7 +21603,7 @@
         "losses": 3,
         "total": 7,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -21975,7 +21975,7 @@
         "losses": 4,
         "total": 12,
         "win_percentage": "66.7%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -22427,7 +22427,7 @@
         "losses": 15,
         "total": 26,
         "win_percentage": "42.3%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -22951,7 +22951,7 @@
         "losses": 6,
         "total": 24,
         "win_percentage": "75.0%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -23491,7 +23491,7 @@
         "losses": 4,
         "total": 10,
         "win_percentage": "60.0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -23891,7 +23891,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -24327,7 +24327,7 @@
         "losses": 11,
         "total": 24,
         "win_percentage": "54.2%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -24711,7 +24711,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -25063,7 +25063,7 @@
         "losses": 3,
         "total": 15,
         "win_percentage": "80.0%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -25423,7 +25423,7 @@
         "losses": 4,
         "total": 7,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -25699,7 +25699,7 @@
         "losses": 0,
         "total": 5,
         "win_percentage": "100.0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -25943,7 +25943,7 @@
         "losses": 5,
         "total": 5,
         "win_percentage": "0.0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -26271,7 +26271,7 @@
         "losses": 5,
         "total": 9,
         "win_percentage": "44.4%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -26603,7 +26603,7 @@
         "losses": 7,
         "total": 8,
         "win_percentage": "12.5%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -26955,7 +26955,7 @@
         "losses": 7,
         "total": 9,
         "win_percentage": "22.2%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -27493,7 +27493,7 @@
         "losses": 11,
         "total": 20,
         "win_percentage": "45.0%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -27973,7 +27973,7 @@
         "losses": 17,
         "total": 28,
         "win_percentage": "39.3%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -28393,7 +28393,7 @@
         "losses": 14,
         "total": 23,
         "win_percentage": "39.1%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -29013,7 +29013,7 @@
         "losses": 12,
         "total": 37,
         "win_percentage": "67.6%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -29517,7 +29517,7 @@
         "losses": 12,
         "total": 18,
         "win_percentage": "33.3%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -29957,7 +29957,7 @@
         "losses": 12,
         "total": 21,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -30333,7 +30333,7 @@
         "losses": 22,
         "total": 40,
         "win_percentage": "45.0%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -30721,7 +30721,7 @@
         "losses": 11,
         "total": 30,
         "win_percentage": "63.3%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -31179,7 +31179,7 @@
         "losses": 9,
         "total": 19,
         "win_percentage": "52.6%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -31569,7 +31569,7 @@
         "losses": 5,
         "total": 9,
         "win_percentage": "44.4%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -31991,7 +31991,7 @@
         "losses": 19,
         "total": 30,
         "win_percentage": "36.7%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -32361,7 +32361,7 @@
         "losses": 11,
         "total": 33,
         "win_percentage": "66.7%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -32777,7 +32777,7 @@
         "losses": 3,
         "total": 13,
         "win_percentage": "76.9%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -33181,7 +33181,7 @@
         "losses": 3,
         "total": 17,
         "win_percentage": "82.4%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -33515,7 +33515,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -33831,7 +33831,7 @@
         "losses": 13,
         "total": 17,
         "win_percentage": "23.5%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -34127,7 +34127,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -34379,7 +34379,7 @@
         "losses": 7,
         "total": 9,
         "win_percentage": "22.2%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -34715,7 +34715,7 @@
         "losses": 4,
         "total": 11,
         "win_percentage": "63.6%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -35019,7 +35019,7 @@
         "losses": 5,
         "total": 6,
         "win_percentage": "16.7%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -35503,7 +35503,7 @@
         "losses": 11,
         "total": 23,
         "win_percentage": "52.2%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -35987,7 +35987,7 @@
         "losses": 11,
         "total": 21,
         "win_percentage": "47.6%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -36783,7 +36783,7 @@
         "losses": 4,
         "total": 19,
         "win_percentage": "78.9%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -37175,7 +37175,7 @@
         "losses": 6,
         "total": 17,
         "win_percentage": "64.7%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -37591,7 +37591,7 @@
         "losses": 13,
         "total": 21,
         "win_percentage": "38.1%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -37939,7 +37939,7 @@
         "losses": 14,
         "total": 20,
         "win_percentage": "30.0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -38291,7 +38291,7 @@
         "losses": 10,
         "total": 20,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -38735,7 +38735,7 @@
         "losses": 7,
         "total": 8,
         "win_percentage": "12.5%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -39113,7 +39113,7 @@
         "losses": 4,
         "total": 7,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -39467,7 +39467,7 @@
         "losses": 6,
         "total": 9,
         "win_percentage": "33.3%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -40101,7 +40101,7 @@
         "losses": 12,
         "total": 46,
         "win_percentage": "73.9%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -40569,7 +40569,7 @@
         "losses": 7,
         "total": 10,
         "win_percentage": "30.0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -41055,7 +41055,7 @@
         "losses": 3,
         "total": 10,
         "win_percentage": "70.0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -41537,7 +41537,7 @@
         "losses": 5,
         "total": 19,
         "win_percentage": "73.7%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -41927,7 +41927,7 @@
         "losses": 4,
         "total": 6,
         "win_percentage": "33.3%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -42371,7 +42371,7 @@
         "losses": 15,
         "total": 32,
         "win_percentage": "53.1%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -42727,7 +42727,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -43099,7 +43099,7 @@
         "losses": 6,
         "total": 11,
         "win_percentage": "45.5%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -43439,7 +43439,7 @@
         "losses": 6,
         "total": 17,
         "win_percentage": "64.7%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -43735,7 +43735,7 @@
         "losses": 3,
         "total": 7,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -44101,7 +44101,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -44545,7 +44545,7 @@
         "losses": 4,
         "total": 9,
         "win_percentage": "55.6%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -45097,7 +45097,7 @@
         "losses": 2,
         "total": 12,
         "win_percentage": "83.3%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -45533,7 +45533,7 @@
         "losses": 15,
         "total": 26,
         "win_percentage": "42.3%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -45901,7 +45901,7 @@
         "losses": 10,
         "total": 21,
         "win_percentage": "52.4%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -46205,7 +46205,7 @@
         "losses": 2,
         "total": 9,
         "win_percentage": "77.8%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -46521,7 +46521,7 @@
         "losses": 14,
         "total": 19,
         "win_percentage": "26.3%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -46873,7 +46873,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -47337,7 +47337,7 @@
         "losses": 6,
         "total": 16,
         "win_percentage": "62.5%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -47729,7 +47729,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -48025,7 +48025,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -48445,7 +48445,7 @@
         "losses": 3,
         "total": 8,
         "win_percentage": "62.5%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -48857,7 +48857,7 @@
         "losses": 7,
         "total": 10,
         "win_percentage": "30.0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -49337,7 +49337,7 @@
         "losses": 16,
         "total": 31,
         "win_percentage": "48.4%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -50221,7 +50221,7 @@
         "losses": 12,
         "total": 24,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -50773,7 +50773,7 @@
         "losses": 9,
         "total": 26,
         "win_percentage": "65.4%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -51125,7 +51125,7 @@
         "losses": 7,
         "total": 11,
         "win_percentage": "36.4%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -51497,7 +51497,7 @@
         "losses": 4,
         "total": 6,
         "win_percentage": "33.3%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -51865,7 +51865,7 @@
         "losses": 2,
         "total": 5,
         "win_percentage": "60.0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -52169,7 +52169,7 @@
         "losses": 3,
         "total": 7,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -52547,7 +52547,7 @@
         "losses": 8,
         "total": 21,
         "win_percentage": "61.9%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -52809,7 +52809,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -53329,7 +53329,7 @@
         "losses": 3,
         "total": 12,
         "win_percentage": "75.0%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -53687,7 +53687,7 @@
         "losses": 8,
         "total": 13,
         "win_percentage": "38.5%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -53985,7 +53985,7 @@
         "losses": 6,
         "total": 13,
         "win_percentage": "53.8%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -54329,7 +54329,7 @@
         "losses": 5,
         "total": 8,
         "win_percentage": "37.5%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -54639,7 +54639,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -55003,7 +55003,7 @@
         "losses": 8,
         "total": 18,
         "win_percentage": "55.6%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -55231,7 +55231,7 @@
         "losses": 10,
         "total": 10,
         "win_percentage": "0.0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -55683,7 +55683,7 @@
         "losses": 3,
         "total": 10,
         "win_percentage": "70.0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -56669,7 +56669,7 @@
         "losses": 8,
         "total": 19,
         "win_percentage": "57.9%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -57155,7 +57155,7 @@
         "losses": 11,
         "total": 26,
         "win_percentage": "57.7%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -57603,7 +57603,7 @@
         "losses": 4,
         "total": 12,
         "win_percentage": "66.7%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -58001,7 +58001,7 @@
         "losses": 12,
         "total": 22,
         "win_percentage": "45.5%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -58341,7 +58341,7 @@
         "losses": 9,
         "total": 15,
         "win_percentage": "40.0%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -58721,7 +58721,7 @@
         "losses": 4,
         "total": 7,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -59117,7 +59117,7 @@
         "losses": 3,
         "total": 7,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -59969,7 +59969,7 @@
         "losses": 8,
         "total": 23,
         "win_percentage": "65.2%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -60355,7 +60355,7 @@
         "losses": 16,
         "total": 27,
         "win_percentage": "40.7%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -61937,7 +61937,7 @@
         "losses": 10,
         "total": 21,
         "win_percentage": "52.4%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -62327,7 +62327,7 @@
         "losses": 10,
         "total": 20,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -62661,7 +62661,7 @@
         "losses": 6,
         "total": 14,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -63399,7 +63399,7 @@
         "losses": 10,
         "total": 20,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -63797,7 +63797,7 @@
         "losses": 8,
         "total": 19,
         "win_percentage": "57.9%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -64249,7 +64249,7 @@
         "losses": 13,
         "total": 27,
         "win_percentage": "51.9%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -64493,7 +64493,7 @@
         "losses": 6,
         "total": 11,
         "win_percentage": "45.5%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -64869,7 +64869,7 @@
         "losses": 9,
         "total": 26,
         "win_percentage": "65.4%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -65251,7 +65251,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -65575,7 +65575,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -66031,7 +66031,7 @@
         "losses": 5,
         "total": 7,
         "win_percentage": "28.6%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -66507,7 +66507,7 @@
         "losses": 13,
         "total": 26,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -66941,7 +66941,7 @@
         "losses": 11,
         "total": 27,
         "win_percentage": "59.3%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -67199,7 +67199,7 @@
         "losses": 5,
         "total": 7,
         "win_percentage": "28.6%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -67640,7 +67640,7 @@
         "losses": 5,
         "total": 16,
         "win_percentage": "68.8%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -68117,7 +68117,7 @@
         "losses": 3,
         "total": 12,
         "win_percentage": "75.0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -68390,7 +68390,7 @@
         "losses": 2,
         "total": 5,
         "win_percentage": "60.0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -68774,7 +68774,7 @@
         "losses": 20,
         "total": 30,
         "win_percentage": "33.3%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -69122,7 +69122,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -69410,7 +69410,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -69718,7 +69718,7 @@
         "losses": 7,
         "total": 10,
         "win_percentage": "30.0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -70098,7 +70098,7 @@
         "losses": 11,
         "total": 22,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -70578,7 +70578,7 @@
         "losses": 6,
         "total": 15,
         "win_percentage": "60.0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -71082,7 +71082,7 @@
         "losses": 11,
         "total": 17,
         "win_percentage": "35.3%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -71502,7 +71502,7 @@
         "losses": 5,
         "total": 5,
         "win_percentage": "0.0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -71862,7 +71862,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -72270,7 +72270,7 @@
         "losses": 3,
         "total": 7,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -72730,7 +72730,7 @@
         "losses": 15,
         "total": 29,
         "win_percentage": "48.3%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -73170,7 +73170,7 @@
         "losses": 10,
         "total": 25,
         "win_percentage": "60.0%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -73490,7 +73490,7 @@
         "losses": 10,
         "total": 12,
         "win_percentage": "16.7%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -73834,7 +73834,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -74158,7 +74158,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -74418,7 +74418,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -74662,7 +74662,7 @@
         "losses": 4,
         "total": 9,
         "win_percentage": "55.6%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -74970,7 +74970,7 @@
         "losses": 11,
         "total": 19,
         "win_percentage": "42.1%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -75294,7 +75294,7 @@
         "losses": 5,
         "total": 6,
         "win_percentage": "16.7%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -75674,7 +75674,7 @@
         "losses": 5,
         "total": 9,
         "win_percentage": "44.4%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -76064,7 +76064,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -76508,7 +76508,7 @@
         "losses": 10,
         "total": 19,
         "win_percentage": "47.4%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -76892,7 +76892,7 @@
         "losses": 3,
         "total": 7,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -77252,7 +77252,7 @@
         "losses": 12,
         "total": 20,
         "win_percentage": "40.0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -77640,7 +77640,7 @@
         "losses": 9,
         "total": 19,
         "win_percentage": "52.6%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -78120,7 +78120,7 @@
         "losses": 9,
         "total": 21,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -78512,7 +78512,7 @@
         "losses": 6,
         "total": 13,
         "win_percentage": "53.8%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -78900,7 +78900,7 @@
         "losses": 12,
         "total": 24,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -79380,7 +79380,7 @@
         "losses": 19,
         "total": 29,
         "win_percentage": "34.5%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -79856,7 +79856,7 @@
         "losses": 13,
         "total": 22,
         "win_percentage": "40.9%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -80716,7 +80716,7 @@
         "losses": 3,
         "total": 5,
         "win_percentage": "40.0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -81260,7 +81260,7 @@
         "losses": 11,
         "total": 22,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -81752,7 +81752,7 @@
         "losses": 7,
         "total": 12,
         "win_percentage": "41.7%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -82276,7 +82276,7 @@
         "losses": 5,
         "total": 11,
         "win_percentage": "54.5%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -82816,7 +82816,7 @@
         "losses": 6,
         "total": 12,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -83272,7 +83272,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -83724,7 +83724,7 @@
         "losses": 7,
         "total": 17,
         "win_percentage": "58.8%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -84270,7 +84270,7 @@
         "losses": 5,
         "total": 14,
         "win_percentage": "64.3%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -84752,7 +84752,7 @@
         "losses": 7,
         "total": 8,
         "win_percentage": "12.5%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -85024,7 +85024,7 @@
         "losses": 4,
         "total": 11,
         "win_percentage": "63.6%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -85608,7 +85608,7 @@
         "losses": 8,
         "total": 17,
         "win_percentage": "52.9%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -86208,7 +86208,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -86732,7 +86732,7 @@
         "losses": 9,
         "total": 26,
         "win_percentage": "65.4%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -87114,7 +87114,7 @@
         "losses": 3,
         "total": 10,
         "win_percentage": "70.0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -87466,7 +87466,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -87874,7 +87874,7 @@
         "losses": 6,
         "total": 14,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -88166,7 +88166,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -88466,7 +88466,7 @@
         "losses": 5,
         "total": 9,
         "win_percentage": "44.4%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -89082,7 +89082,7 @@
         "losses": 7,
         "total": 8,
         "win_percentage": "12.5%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -89498,7 +89498,7 @@
         "losses": 13,
         "total": 24,
         "win_percentage": "45.8%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -89818,7 +89818,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -90238,7 +90238,7 @@
         "losses": 19,
         "total": 43,
         "win_percentage": "55.8%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -90936,7 +90936,7 @@
         "losses": 10,
         "total": 16,
         "win_percentage": "37.5%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -91284,7 +91284,7 @@
         "losses": 7,
         "total": 10,
         "win_percentage": "30.0%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -91754,7 +91754,7 @@
         "losses": 18,
         "total": 26,
         "win_percentage": "30.8%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -92090,7 +92090,7 @@
         "losses": 8,
         "total": 15,
         "win_percentage": "46.7%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -92918,7 +92918,7 @@
         "losses": 7,
         "total": 7,
         "win_percentage": "0.0%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -93362,7 +93362,7 @@
         "losses": 13,
         "total": 24,
         "win_percentage": "45.8%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -93802,7 +93802,7 @@
         "losses": 5,
         "total": 6,
         "win_percentage": "16.7%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -94172,7 +94172,7 @@
         "losses": 10,
         "total": 16,
         "win_percentage": "37.5%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -94588,7 +94588,7 @@
         "losses": 5,
         "total": 13,
         "win_percentage": "61.5%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -94992,7 +94992,7 @@
         "losses": 5,
         "total": 6,
         "win_percentage": "16.7%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -95734,7 +95734,7 @@
         "losses": 10,
         "total": 11,
         "win_percentage": "9.1%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -95999,7 +95999,7 @@
         "losses": 4,
         "total": 7,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -96363,7 +96363,7 @@
         "losses": 10,
         "total": 19,
         "win_percentage": "47.4%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -97239,7 +97239,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -97659,7 +97659,7 @@
         "losses": 17,
         "total": 26,
         "win_percentage": "34.6%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -97953,7 +97953,7 @@
         "losses": 4,
         "total": 7,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -98577,7 +98577,7 @@
         "losses": 14,
         "total": 24,
         "win_percentage": "41.7%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -99069,7 +99069,7 @@
         "losses": 11,
         "total": 27,
         "win_percentage": "59.3%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -99453,7 +99453,7 @@
         "losses": 10,
         "total": 17,
         "win_percentage": "41.2%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -99813,7 +99813,7 @@
         "losses": 10,
         "total": 10,
         "win_percentage": "0.0%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -100165,7 +100165,7 @@
         "losses": 10,
         "total": 12,
         "win_percentage": "16.7%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -100385,7 +100385,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -100781,7 +100781,7 @@
         "losses": 15,
         "total": 32,
         "win_percentage": "53.1%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -101277,7 +101277,7 @@
         "losses": 10,
         "total": 18,
         "win_percentage": "44.4%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -101669,7 +101669,7 @@
         "losses": 5,
         "total": 7,
         "win_percentage": "28.6%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -102085,7 +102085,7 @@
         "losses": 7,
         "total": 13,
         "win_percentage": "46.2%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -102489,7 +102489,7 @@
         "losses": 3,
         "total": 12,
         "win_percentage": "75.0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -102857,7 +102857,7 @@
         "losses": 6,
         "total": 16,
         "win_percentage": "62.5%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -103301,7 +103301,7 @@
         "losses": 15,
         "total": 23,
         "win_percentage": "34.8%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -103657,7 +103657,7 @@
         "losses": 4,
         "total": 10,
         "win_percentage": "60.0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -103981,7 +103981,7 @@
         "losses": 7,
         "total": 14,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -104305,7 +104305,7 @@
         "losses": 13,
         "total": 30,
         "win_percentage": "56.7%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -104679,7 +104679,7 @@
         "losses": 6,
         "total": 14,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -105075,7 +105075,7 @@
         "losses": 3,
         "total": 17,
         "win_percentage": "82.4%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -105555,7 +105555,7 @@
         "losses": 14,
         "total": 30,
         "win_percentage": "53.3%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -105969,7 +105969,7 @@
         "losses": 9,
         "total": 16,
         "win_percentage": "43.8%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -106309,7 +106309,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -106815,7 +106815,7 @@
         "losses": 9,
         "total": 17,
         "win_percentage": "47.1%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -107245,7 +107245,7 @@
         "losses": 5,
         "total": 15,
         "win_percentage": "66.7%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -107663,7 +107663,7 @@
         "losses": 1,
         "total": 6,
         "win_percentage": "83.3%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -108039,7 +108039,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -108643,7 +108643,7 @@
         "losses": 7,
         "total": 12,
         "win_percentage": "41.7%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -108951,7 +108951,7 @@
         "losses": 1,
         "total": 6,
         "win_percentage": "83.3%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -109275,7 +109275,7 @@
         "losses": 9,
         "total": 14,
         "win_percentage": "35.7%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -109599,7 +109599,7 @@
         "losses": 5,
         "total": 9,
         "win_percentage": "44.4%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -109867,7 +109867,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -110083,7 +110083,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -110519,7 +110519,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -110811,7 +110811,7 @@
         "losses": 6,
         "total": 12,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -111643,7 +111643,7 @@
         "losses": 5,
         "total": 7,
         "win_percentage": "28.6%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -111959,7 +111959,7 @@
         "losses": 7,
         "total": 19,
         "win_percentage": "63.2%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -112255,7 +112255,7 @@
         "losses": 7,
         "total": 9,
         "win_percentage": "22.2%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -112627,7 +112627,7 @@
         "losses": 5,
         "total": 11,
         "win_percentage": "54.5%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -112939,7 +112939,7 @@
         "losses": 7,
         "total": 21,
         "win_percentage": "66.7%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -113199,7 +113199,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -113443,7 +113443,7 @@
         "losses": 2,
         "total": 5,
         "win_percentage": "60.0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -113835,7 +113835,7 @@
         "losses": 6,
         "total": 9,
         "win_percentage": "33.3%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -114268,7 +114268,7 @@
         "losses": 3,
         "total": 7,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -114757,7 +114757,7 @@
         "losses": 3,
         "total": 10,
         "win_percentage": "70.0%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -115172,7 +115172,7 @@
         "losses": 10,
         "total": 14,
         "win_percentage": "28.6%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -115512,7 +115512,7 @@
         "losses": 0,
         "total": 5,
         "win_percentage": "100.0%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -115884,7 +115884,7 @@
         "losses": 5,
         "total": 13,
         "win_percentage": "61.5%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -116274,7 +116274,7 @@
         "losses": 5,
         "total": 17,
         "win_percentage": "70.6%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -116658,7 +116658,7 @@
         "losses": 4,
         "total": 18,
         "win_percentage": "77.8%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -116858,7 +116858,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -117290,7 +117290,7 @@
         "losses": 6,
         "total": 10,
         "win_percentage": "40.0%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -117530,7 +117530,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -117850,7 +117850,7 @@
         "losses": 5,
         "total": 9,
         "win_percentage": "44.4%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -118344,7 +118344,7 @@
         "losses": 5,
         "total": 15,
         "win_percentage": "66.7%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -118717,7 +118717,7 @@
         "losses": 5,
         "total": 12,
         "win_percentage": "58.3%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -119091,7 +119091,7 @@
         "losses": 16,
         "total": 30,
         "win_percentage": "46.7%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -119481,7 +119481,7 @@
         "losses": 14,
         "total": 26,
         "win_percentage": "46.2%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -119709,7 +119709,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -120049,7 +120049,7 @@
         "losses": 11,
         "total": 22,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -120327,7 +120327,7 @@
         "losses": 5,
         "total": 8,
         "win_percentage": "37.5%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -120663,7 +120663,7 @@
         "losses": 2,
         "total": 7,
         "win_percentage": "71.4%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -121387,7 +121387,7 @@
         "losses": 8,
         "total": 14,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -121643,7 +121643,7 @@
         "losses": 7,
         "total": 13,
         "win_percentage": "46.2%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -121999,7 +121999,7 @@
         "losses": 2,
         "total": 7,
         "win_percentage": "71.4%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -122613,7 +122613,7 @@
         "losses": 12,
         "total": 23,
         "win_percentage": "47.8%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -123273,7 +123273,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -123665,7 +123665,7 @@
         "losses": 4,
         "total": 7,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -124251,7 +124251,7 @@
         "losses": 8,
         "total": 16,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -124499,7 +124499,7 @@
         "losses": 3,
         "total": 5,
         "win_percentage": "40.0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -124944,7 +124944,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -125152,7 +125152,7 @@
         "losses": 6,
         "total": 11,
         "win_percentage": "45.5%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -125809,7 +125809,7 @@
         "losses": 6,
         "total": 14,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -125965,7 +125965,7 @@
         "losses": 10,
         "total": 18,
         "win_percentage": "44.4%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -126149,7 +126149,7 @@
         "losses": 14,
         "total": 24,
         "win_percentage": "41.7%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -126313,7 +126313,7 @@
         "losses": 18,
         "total": 26,
         "win_percentage": "30.8%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -126497,7 +126497,7 @@
         "losses": 10,
         "total": 33,
         "win_percentage": "69.7%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -126633,7 +126633,7 @@
         "losses": 6,
         "total": 10,
         "win_percentage": "40.0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -126781,7 +126781,7 @@
         "losses": 8,
         "total": 20,
         "win_percentage": "60.0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -126909,7 +126909,7 @@
         "losses": 3,
         "total": 7,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -127057,7 +127057,7 @@
         "losses": 8,
         "total": 14,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -127241,7 +127241,7 @@
         "losses": 7,
         "total": 19,
         "win_percentage": "63.2%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -127433,7 +127433,7 @@
         "losses": 20,
         "total": 30,
         "win_percentage": "33.3%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -127647,7 +127647,7 @@
         "losses": 18,
         "total": 33,
         "win_percentage": "45.5%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -127819,7 +127819,7 @@
         "losses": 5,
         "total": 13,
         "win_percentage": "61.5%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -127975,7 +127975,7 @@
         "losses": 9,
         "total": 13,
         "win_percentage": "30.8%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -128131,7 +128131,7 @@
         "losses": 9,
         "total": 14,
         "win_percentage": "35.7%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -128259,7 +128259,7 @@
         "losses": 7,
         "total": 9,
         "win_percentage": "22.2%",
-        "division": null,
+        "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -128379,7 +128379,7 @@
         "losses": 10,
         "total": 12,
         "win_percentage": "16.7%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -128527,7 +128527,7 @@
         "losses": 7,
         "total": 14,
         "win_percentage": "50.0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -128683,7 +128683,7 @@
         "losses": 8,
         "total": 18,
         "win_percentage": "55.6%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -128811,7 +128811,7 @@
         "losses": 3,
         "total": 7,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -128931,7 +128931,7 @@
         "losses": 3,
         "total": 12,
         "win_percentage": "75.0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -129079,7 +129079,7 @@
         "losses": 9,
         "total": 13,
         "win_percentage": "30.8%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -129263,7 +129263,7 @@
         "losses": 5,
         "total": 25,
         "win_percentage": "80.0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -129427,7 +129427,7 @@
         "losses": 12,
         "total": 19,
         "win_percentage": "36.8%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -129611,7 +129611,7 @@
         "losses": 15,
         "total": 22,
         "win_percentage": "31.8%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -129747,7 +129747,7 @@
         "losses": 3,
         "total": 7,
         "win_percentage": "57.1%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -129867,7 +129867,7 @@
         "losses": 5,
         "total": 6,
         "win_percentage": "16.7%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -130015,7 +130015,7 @@
         "losses": 6,
         "total": 16,
         "win_percentage": "62.5%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -130171,7 +130171,7 @@
         "losses": 9,
         "total": 14,
         "win_percentage": "35.7%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -130299,7 +130299,7 @@
         "losses": 4,
         "total": 10,
         "win_percentage": "60.0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -130447,7 +130447,7 @@
         "losses": 9,
         "total": 19,
         "win_percentage": "52.6%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -130631,7 +130631,7 @@
         "losses": 12,
         "total": 20,
         "win_percentage": "40.0%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -130795,7 +130795,7 @@
         "losses": 11,
         "total": 20,
         "win_percentage": "45.0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -131007,7 +131007,7 @@
         "losses": 8,
         "total": 26,
         "win_percentage": "69.2%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -131207,7 +131207,7 @@
         "losses": 10,
         "total": 29,
         "win_percentage": "65.5%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -131343,7 +131343,7 @@
         "losses": 5,
         "total": 8,
         "win_percentage": "37.5%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -131463,7 +131463,7 @@
         "losses": 4,
         "total": 7,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Crane Division",
         "season_name": "Current",
         "season_year": 2025
       },
@@ -131599,7 +131599,7 @@
         "losses": 4,
         "total": 7,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -131747,7 +131747,7 @@
         "losses": 8,
         "total": 17,
         "win_percentage": "52.9%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -131903,7 +131903,7 @@
         "losses": 9,
         "total": 19,
         "win_percentage": "52.6%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -132059,7 +132059,7 @@
         "losses": 10,
         "total": 19,
         "win_percentage": "47.4%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -132187,7 +132187,7 @@
         "losses": 7,
         "total": 8,
         "win_percentage": "12.5%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -132307,7 +132307,7 @@
         "losses": 4,
         "total": 7,
         "win_percentage": "42.9%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -132427,7 +132427,7 @@
         "losses": 2,
         "total": 7,
         "win_percentage": "71.4%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -132547,7 +132547,7 @@
         "losses": 2,
         "total": 7,
         "win_percentage": "71.4%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -132667,7 +132667,7 @@
         "losses": 5,
         "total": 11,
         "win_percentage": "54.5%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -132787,7 +132787,7 @@
         "losses": 5,
         "total": 9,
         "win_percentage": "44.4%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -132907,7 +132907,7 @@
         "losses": 3,
         "total": 5,
         "win_percentage": "40.0%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -133027,7 +133027,7 @@
         "losses": 7,
         "total": 11,
         "win_percentage": "36.4%",
-        "division": null,
+        "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -133216,7 +133216,7 @@
         "losses": 5,
         "total": 12,
         "win_percentage": "58.3%",
-        "division": null,
+        "division": "Strickland Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -133265,7 +133265,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -133314,7 +133314,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -133363,7 +133363,7 @@
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": null,
+        "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
       }
