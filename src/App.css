@@ -1788,6 +1788,7 @@ div[class*="cursor-pointer"].animation-complete {
 
  /*Info popup specific animations*/
 .info-popup-backdrop {
+  transform: translateY(5rem);
   animation: fadeIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -1874,6 +1875,27 @@ div[class*="cursor-pointer"].animation-complete {
 .table-cell-padding {
   padding: 0.5rem; /* 8px - narrow container */
   transition: all 0.3s;
+}
+
+/* Sticky table header */
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: rgb(250 250 250); /* bg-neutral-50 equivalent */
+}
+
+/* If you need to account for your fixed header */
+.sticky-header-offset {
+  position: sticky;
+  top: 150px; /* Adjust based on your header height */
+  z-index: 10;
+  background-color: rgb(250 250 250);
+}
+
+/* Individual cell backgrounds for sticky header */
+.sticky-header th {
+  background-color: rgb(250 250 250); /* Ensures background stays when sticky */
 }
 
 /* Table-specific mobile/desktop visibility - defaults for narrow containers */

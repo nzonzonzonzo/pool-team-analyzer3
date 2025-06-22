@@ -6,6 +6,18 @@ const Home = () => {
       <div className="container mx-auto p-4">
           
           <div className="tools-grid">
+          {/* League Statistics Tool */}
+            <div className="tool-card">
+              <h3 className="tool-title">League Statistics</h3>
+              <p className="tool-description">
+                All the stats that are fit to print.
+              </p>
+              <Link to="/stats" className="tool-button">
+                View Statistics →
+              </Link>
+            </div>
+
+
           {/* Season Scheduler Tool */}
             <div className="tool-card">
               <h3 className="tool-title">Season Scheduler</h3>

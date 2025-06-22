@@ -3,9 +3,8 @@ import SearchableDropdown from '../../shared/SearchableDropdown';
 import { formatName } from '../../../utils/formatters';
 import AvailabilityToggle from '../../shared/AvailabilityToggle';
 
-const TeamHistory = ({ currentSeasonData, allTimeData }) => {
-  const [showAllTime, setShowAllTime] = useState(false);
-  const [selectedTeam, setSelectedTeam] = useState('');
+const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllTime, setShowAllTime }) => {
+  const [selectedTeam, setSelectedTeam] = useState(preSelectedTeam || '');
   const [teamHistory, setTeamHistory] = useState([]);
   const [allHistoricalMatches, setAllHistoricalMatches] = useState([]);
   const [loadingHistorical, setLoadingHistorical] = useState(false);
@@ -14,6 +13,13 @@ const TeamHistory = ({ currentSeasonData, allTimeData }) => {
   useEffect(() => {
     loadAllHistoricalMatches();
   }, []);
+
+  // Update selectedTeam when preSelectedTeam changes
+  useEffect(() => {
+    if (preSelectedTeam && preSelectedTeam !== selectedTeam) {
+      setSelectedTeam(preSelectedTeam);
+    }
+  }, [preSelectedTeam]);
 
   const loadAllHistoricalMatches = async () => {
     setLoadingHistorical(true);
@@ -177,21 +183,16 @@ const TeamHistory = ({ currentSeasonData, allTimeData }) => {
 
   const teams = currentSeasonData?.teams.map(team => team.name).sort() || [];
 
+  const calculateTotals = (matches) => {
+    const totalPlayerGames = matches.reduce((sum, match) => sum + (match.playerScore || 0), 0);
+    const totalOpponentGames = matches.reduce((sum, match) => sum + (match.opponentScore || 0), 0);
+    return { totalPlayerGames, totalOpponentGames };
+  };
+
   return (
     <div className="transition-all duration-300">
       <div className="mb-6">
         <div className="p-6 border rounded-lg mb-6 mx-auto" style={{ maxWidth: '50rem', backgroundColor: 'var(--card-bg)' }}>
-          <div className="mb-4">
-            <label className="block text-neutral-600 mb-1">
-              Select Team
-            </label>
-              <SearchableDropdown
-                options={teams}
-                value={selectedTeam}
-                onChange={setSelectedTeam}
-                placeholder="Search for a team..."
-              />
-          </div>
           <div className="text-right" style={{justifyItems:'right'}}>
              <div className="flex items-center gap-3 text-right">
             <span className="text-sm text-neutral-600">Current Season &nbsp;&nbsp;</span>
@@ -207,7 +208,7 @@ const TeamHistory = ({ currentSeasonData, allTimeData }) => {
 
       {selectedTeam && teamHistory.length > 0 && (
         <div className="container max-w-3xl mx-auto">
-          <h3 className="text-center">{selectedTeam}</h3>
+         {/* <h3 className="text-center">{selectedTeam}</h3>*/}
           <div className="space-y-6">
             {groupMatchesByDate(teamHistory).map(({ date, opponent, matches }) => (
               <div key={`${date}-${opponent}`} className="rounded-lg border border-neutral-200 overflow-hidden shadow">
@@ -221,42 +222,60 @@ const TeamHistory = ({ currentSeasonData, allTimeData }) => {
                 </div>
                 
                 <div className="overflow-x-auto">
-                  <table>
-                    <thead>
-                      <tr>
-                        <th className="text-left">Player</th>
-                        <th className="text-center">HCP</th>
-                        <th className="text-center">Games</th>
-                        <th className="text-left">Opponent</th>
-                        <th className="text-center">HCP</th>
-                        <th className="text-center">Games</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {matches.map((match, index) => (
-                        <tr 
-                          key={index} 
-                          className={match.won ? 'bg-green-50' : 'bg-red-50'}
-                        >
-                          <td className="font-medium">
-                            {formatName(match.player)}
-                          </td>
-                          <td className="text-center">{match.playerHCP}</td>
-                          <td className="text-center font-semibold">
-                            {match.playerScore}
-                          </td>
-                          <td className="font-medium">
-                            {formatName(match.opponentPlayer)}
-                          </td>
-                          <td className="text-center">{match.opponentHCP}</td>
-                          <td className="text-center font-semibold">
-                            {match.opponentScore}
-                          </td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
+  <table>
+    <thead>
+      <tr>
+        <th className="text-left">Player</th>
+        <th className="text-center">HCP</th>
+        <th className="text-center">Games</th>
+        <th className="text-left">Opponent</th>
+        <th className="text-center">HCP</th>
+        <th className="text-center">Games</th>
+      </tr>
+    </thead>
+    <tbody>
+      {matches.map((match, index) => (
+        <tr 
+          key={index} 
+          className={match.won ? 'bg-green-50' : 'bg-red-50'}
+        >
+          <td className="font-medium">
+            {formatName(match.player)}
+          </td>
+          <td className="text-center">{match.playerHCP}</td>
+          <td className="text-center font-semibold">
+            {match.playerScore}
+          </td>
+          <td className="font-medium">
+            {formatName(match.opponentPlayer)}
+          </td>
+          <td className="text-center">{match.opponentHCP}</td>
+          <td className="text-center font-semibold">
+            {match.opponentScore}
+          </td>
+        </tr>
+      ))}
+      {/* Totals Row */}
+      <tr className="bg-neutral-100 border-t-2 border-neutral-300">
+        <td className="text-neutral-700" colSpan="2">
+          TOTAL
+        </td>
+        <td className="text-center text-neutral-900">
+          {calculateTotals(matches).totalPlayerGames}
+        </td>
+        <td className="text-neutral-700">
+          TOTAL
+        </td>
+        <td className="text-center">
+          {/* Empty cell for opponent HCP column */}
+        </td>
+        <td className="text-center text-neutral-900">
+          {calculateTotals(matches).totalOpponentGames}
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
               </div>
             ))}
           </div>

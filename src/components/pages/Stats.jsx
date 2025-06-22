@@ -57,9 +57,6 @@ const Stats = () => {
       
       // List of known historical season files to try
       const seasonFiles = [
-        'all_matches_spring_2024.json',
-        'all_matches_summer_2024.json', 
-        'all_matches_fall_2024.json',
         'all_matches_spring_2025.json',
         'all_matches_summer_2025.json'
       ];
@@ -271,30 +268,6 @@ const Stats = () => {
     };
   };
 
-  const renderSectionButtons = () => (
-    <div className="flex justify-center mb-6">
-      <div className="inline-flex rounded-lg border border-neutral-200 bg-neutral-50">
-        {[
-          { id: 'teamStandings', label: 'Team Standings' },
-          { id: 'individualStandings', label: 'Individual Standings' },
-          { id: 'teamHistory', label: 'Team History' }
-        ].map(section => (
-          <button
-            key={section.id}
-            onClick={() => setActiveSection(section.id)}
-            className={`px-4 py-2 text-sm font-medium transition-colors ${
-              activeSection === section.id
-                ? 'bg-white text-neutral-900 shadow-sm'
-                : 'text-neutral-600 hover:text-neutral-900'
-            }`}
-          >
-            {section.label}
-          </button>
-        ))}
-      </div>
-    </div>
-  );
-
   const renderContent = () => {
     const commonProps = {
       currentSeasonData,
@@ -327,9 +300,7 @@ const Stats = () => {
     <div className="container mx-auto p-4">
       <h1 className="app-title text-center mb-8">League Statistics</h1>
       
-      {renderSectionButtons()}
-      
-      <div className="relative overflow-hidden">
+      <div className="relative">
         <div className={`transition-transform duration-300 ease-in-out`}>
           {renderContent()}
         </div>

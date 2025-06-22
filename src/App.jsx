@@ -39,13 +39,13 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/analyzer" element={<Analyzer />} />
-            <Route path="/season-scheduler" element={<SeasonScheduler />} />
             <Route path="/stats" element={<Stats />} />
+            <Route path="/season-scheduler" element={<SeasonScheduler />} />
             <Route path="/about" element={<About />} />
             {/* Redirect old paths for compatibility */}
             <Route path="/Analyzer" element={<Analyzer />} />
-            <Route path="/SeasonScheduler" element={<SeasonScheduler />} />
             <Route path="/Stats" element={<Stats />} />
+            <Route path="/SeasonScheduler" element={<SeasonScheduler />} />
             <Route path="/InfoPopup" element={<About />} />
           </Routes>
         </main>

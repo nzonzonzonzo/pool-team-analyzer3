@@ -1,5 +1,63 @@
 import React, { useState, useEffect } from 'react';
 import { loadStatsData } from '../../../utils/StatsDataLoader';
+import AvailabilityToggle from '../../shared/AvailabilityToggle';
+import TeamHistory from './TeamHistory';
+
+
+const CloseIcon = () => (
+  <span className="text-neutral-500 hover:text-neutral-400 transition-colors z-30 cursor-pointer">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <line x1="18" y1="6" x2="6" y2="18"></line>
+      <line x1="6" y1="6" x2="18" y2="18"></line>
+    </svg>
+  </span>
+);
+
+const calculateActualTeamWinPercentage = (team, allMatches, showCareer) => {
+  // For career mode, use the original calculation (aggregated player stats)
+  if (showCareer) {
+    return team.winPercentage;
+  }
+  
+  // For current season, use match-based calculation to fix the edge case
+  if (!allMatches || allMatches.length === 0) {
+    return team.winPercentage; // fallback to original calculation
+  }
+  
+  // Get all matches where this team actually played
+  const teamMatches = allMatches.filter(match => 
+    match.homeTeam === team.name || match.awayTeam === team.name
+  );
+  
+  if (teamMatches.length === 0) {
+    return team.winPercentage; // fallback if no match data
+  }
+  
+  let totalGamesWon = 0;
+  let totalGamesLost = 0;
+  
+  teamMatches.forEach(match => {
+    const isHome = match.homeTeam === team.name;
+    const teamScore = isHome ? match.homeScore : match.awayScore;
+    const opponentScore = isHome ? match.awayScore : match.homeScore;
+    
+    totalGamesWon += teamScore || 0;
+    totalGamesLost += opponentScore || 0;
+  });
+  
+  const totalGames = totalGamesWon + totalGamesLost;
+  return totalGames > 0 ? (totalGamesWon / totalGames) * 100 : team.winPercentage;
+};
 
 const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches }) => {
   const [statsData, setStatsData] = useState(null);
@@ -7,6 +65,8 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
   const [error, setError] = useState(null);
   const [showCareer, setShowCareer] = useState(false);
   const [expandedTeams, setExpandedTeams] = useState(new Set());
+  const [showModal, setShowModal] = useState(false);
+  const [modalTeam, setModalTeam] = useState('');
   
   // New toggles
   const [showDivisions, setShowDivisions] = useState(false);
@@ -70,6 +130,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
 
   const currentTeams = showCareer ? statsData.teams.allTime : statsData.teams.current;
   const currentPlayers = showCareer ? statsData.individuals.allTime : statsData.individuals.current;
+  const matchDataToUse = showCareer ? allHistoricalMatches : (currentSeasonData?.matches || []);
   const currentSeason = statsData?.meta?.currentSeason;
 
   // Create a lookup map for individual player data
@@ -128,14 +189,70 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
 
     // Sort each division by win percentage
     Object.keys(grouped).forEach(division => {
-      grouped[division].sort((a, b) => b.winPercentage - a.winPercentage);
+      grouped[division].sort((a, b) => {
+        // For teams, use the same calculation as display; for individuals, use originalWinPercentage
+        if (a.players && b.players) {
+          // This is team data - use the same calculation as display
+          const aPercent = calculateActualTeamWinPercentage(a, matchDataToUse, showCareer);
+          const bPercent = calculateActualTeamWinPercentage(b, matchDataToUse, showCareer);
+          return bPercent - aPercent;
+        } else {
+          // This is individual data - use originalWinPercentage
+          const aPercent = a.originalWinPercentage !== undefined ? a.originalWinPercentage : a.winPercentage;
+          const bPercent = b.originalWinPercentage !== undefined ? b.originalWinPercentage : b.winPercentage;
+          return bPercent - aPercent;
+        }
+      });
     });
 
     return grouped;
   };
 
+  // Handle modal functions
+  const openModal = (teamName) => {
+    setModalTeam(teamName);
+    setShowModal(true);
+  };
+
+  const closeModal = () => {
+    setShowModal(false);
+    setModalTeam('');
+  };
+
+  // Modal component
+  const Modal = ({ isOpen, onClose, children }) => {
+    if (!isOpen) return null;
+
+    return (
+    <div className="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-start z-50 info-popup-backdrop overflow-y-auto pt-8" onClick={onClose} style={{backgroundColor:'rgba(42, 42, 42, 0.6)'}}>
+      <div className="bg-neutral-800 p-6 border rounded-lg max-w-3xl max-h-[85vh] overflow-y-auto m-4 w-full info-popup-container" onClick={(e) => e.stopPropagation()}>
+          <div className="p-4 border-b border-neutral-200 flex justify-between items-center">
+            <h2 className="text-xl font-semibold">Team History - {modalTeam}</h2>
+            <button className="bg-transparent hover:opacity-80 transition-opacity" onClick={onClose}>
+            <CloseIcon />
+          </button>
+          </div>
+          <div className="p-6">
+            {children}
+          </div>
+        </div>
+      </div>
+    );
+  };
+
   const renderTeamStandings = () => {
-    const dataToRender = showDivisions ? groupByDivision(teamsWithDivisions) : { 'All Teams': teamsWithDivisions };
+  // Sort teams properly whether divisions are shown or not
+    let sortedTeams = [...teamsWithDivisions];
+    if (!showDivisions) {
+      // When not showing divisions, sort all teams by the SAME calculation used for display
+      sortedTeams.sort((a, b) => {
+        const aPercent = calculateActualTeamWinPercentage(a, matchDataToUse, showCareer);
+        const bPercent = calculateActualTeamWinPercentage(b, matchDataToUse, showCareer);
+        return bPercent - aPercent;
+      });
+    }
+    
+    const dataToRender = showDivisions ? groupByDivision(teamsWithDivisions) : { 'All Teams': sortedTeams };
     const divisions = Object.keys(dataToRender).sort();
 
     return (
@@ -144,18 +261,17 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
           <div key={division} className="bg-white rounded-lg shadow-sm border border-neutral-200 overflow-hidden">
             {showDivisions && (
               <div className="bg-neutral-50 px-6 py-4 border-b border-neutral-200">
-                <h3 className="text-lg font-semibold text-neutral-900">
+                <div className="text-lg font-semibold text-neutral-900" style={{padding:'3px 10px'}}>
                   {division === 'Unknown' ? 'Unassigned Division' : 
-                   division === 'All Teams' ? 'All Teams' : `Division ${division}`}
-                </h3>
-                <p className="text-sm text-neutral-600 mt-1">
+                   division === 'All Teams' ? 'All Teams' : `${division}`}
+                </div>
+                <div className="text-sm text-neutral-600" style={{padding:'0px 10px'}}>
                   {dataToRender[division].length} teams
-                </p>
+                </div>
               </div>
             )}
-            
-            <div className="overflow-x-auto">
-              <table className="w-full">
+            <div className="overflow-x-auto" style={{contain: 'layout'}}>
+            <table className="w-full" >
                 <thead className="bg-neutral-50 border-b border-neutral-200">
                   <tr>
                     <th className="px-4 py-3 text-left text-xs font-medium text-neutral-500 uppercase tracking-wider">
@@ -183,6 +299,10 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                     )}
                   </tr>
                 </thead>
+              </table>
+            </div>
+            <div className="overflow-x-auto" style={{paddingBottom:'30px', maxHeight: '60vh', overflowY: 'auto', contain: 'layout'}}>
+              <table className="w-full" >
                 <tbody className="bg-white divide-y divide-neutral-200">
                   {dataToRender[division].map((team, index) => (
                     <React.Fragment key={`${team.name}-${showCareer ? 'career' : 'current'}`}>
@@ -212,7 +332,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                           {team.teamLosses}
                         </td>
                         <td className="px-4 py-3 text-sm text-center font-semibold text-neutral-900">
-                          {team.winPercentage.toFixed(1)}%
+                          {calculateActualTeamWinPercentage(team, matchDataToUse, showCareer).toFixed(1)}%
                         </td>
                         {showCareer && (
                           <td className="px-4 py-3 text-sm text-center text-neutral-600">
@@ -226,9 +346,20 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                         <tr className="bg-neutral-25">
                           <td colSpan={showCareer ? 7 : 6} className="px-4 py-0">
                             <div className="py-4">
-                              <h4 className="text-sm font-medium text-neutral-700 mb-3">
-                                {team.name} Players
-                              </h4>
+                              <div className="flex justify-between items-center mb-3">
+                                <h4 className="text-sm font-medium text-neutral-700">
+                                  {team.name} Players
+                                </h4>
+                                <button
+                                  onClick={(e) => {
+                                    e.stopPropagation();
+                                    openModal(team.name);
+                                  }}
+                                  className="px-3 py-1 bg-blue-600 text-white rounded-md text-xs hover:bg-blue-700 transition-colors"
+                                >
+                                  View Team History
+                                </button>
+                              </div>
                               <div className="bg-white rounded border border-neutral-100 overflow-hidden">
                                 <table className="w-full text-xs">
                                   <thead className="bg-neutral-25 border-b border-neutral-100">
@@ -287,7 +418,8 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                                             {individualData.matchesLost}
                                           </td>
                                           <td className="px-3 py-2 text-center text-sm font-semibold text-neutral-900">
-                                            <div className="block">
+                                            {individualData.originalWinPercentage.toFixed(1)}%
+                                            {/*<div className="block">
                                               <div>{individualData.winPercentage.toFixed(1)}%</div>
                                                 {individualData.forfeitMatches > 0 && individualData.originalWinPercentage && 
                                                 Math.abs(individualData.originalWinPercentage - individualData.winPercentage) > 0.1 && (
@@ -295,7 +427,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                                                   ({individualData.originalWinPercentage.toFixed(1)}% incl. forfeits)
                                                 </div>
                                               )}
-                                            </div>
+                                            </div>*/}
                                           </td>
                                                 
                                           {showCareer && (
@@ -334,17 +466,17 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
           <div key={division} className="bg-white border border-neutral-200 rounded-lg shadow-sm overflow-hidden">
             {showDivisions && (
               <div className="bg-neutral-50 px-6 py-4 border-b border-neutral-200">
-                <h3 className="text-lg font-semibold text-neutral-900">
+                <div className="text-lg font-semibold text-neutral-900" style={{padding:'3px 10px'}}>
                   {division === 'Unknown' ? 'Unassigned Division' : 
-                   division === 'All Players' ? 'All Players' : `Division ${division}`}
-                </h3>
-                <p className="text-sm text-neutral-600 mt-1">
-                  {dataToRender[division].length} players
-                </p>
+                   division === 'All Teams' ? 'All Teams' : `${division}`}
+                </div>
+                <div className="text-sm text-neutral-600" style={{padding:'0px 10px'}}>
+                  {dataToRender[division].length} teams
+                </div>
               </div>
             )}
             
-            <div className="overflow-x-auto">
+            <div className="overflow-x-auto" style={{paddingBottom:'30px'}}>
               <table className="w-full">
                 <thead className="bg-neutral-50 border-b border-neutral-200">
                   <tr>
@@ -392,7 +524,8 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                         {player.matchesLost}
                       </td>
                       <td className="px-4 py-3 text-sm text-center font-semibold text-neutral-900">
-                        <div className="items-center">
+                        {player.originalWinPercentage.toFixed(1)}%
+                        {/*<div className="items-center">
                           <div>{player.winPercentage.toFixed(1)}%</div>
                           {player.forfeitMatches > 0 && player.originalWinPercentage && 
                            Math.abs(player.originalWinPercentage - player.winPercentage) > 0.1 && (
@@ -400,7 +533,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                               ({player.originalWinPercentage.toFixed(1)}% incl. forfeits)
                             </div>
                           )}
-                        </div>
+                        </div>*/}
                       </td>
                       {showCareer && (
                         <td className="px-4 py-3 text-sm text-center text-neutral-600">
@@ -420,59 +553,6 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
 
   return (
     <div className="container mx-auto p-4">
-      <h1 className="app-title">{showTeams ? 'Team Standings' : 'Individual Standings'}</h1>
-      
-      {/* Filters */}
-      <div className="mb-6 flex flex-wrap gap-4 items-center justify-center">
-        {/* Divisions Toggle */}
-        <div className="flex items-center space-x-2">
-          <label className="text-sm font-medium text-neutral-700">Divisions:</label>
-          <button
-            onClick={() => setShowDivisions(!showDivisions)}
-            className={`px-4 py-2 text-xs rounded-md transition-colors ${
-              showDivisions 
-                ? 'bg-blue-600 text-white' 
-                : 'bg-neutral-200 text-neutral-700 hover:bg-neutral-300'
-            }`}
-          >
-            {showDivisions ? 'On' : 'Off'}
-          </button>
-        </div>
-
-        {/* Teams Toggle */}
-        <div className="flex items-center space-x-2">
-          <label className="text-sm font-medium text-neutral-700">Teams:</label>
-          <button
-            onClick={() => setShowTeams(!showTeams)}
-            className={`px-4 py-2 text-xs rounded-md transition-colors ${
-              showTeams 
-                ? 'bg-blue-600 text-white' 
-                : 'bg-neutral-200 text-neutral-700 hover:bg-neutral-300'
-            }`}
-          >
-            {showTeams ? 'On' : 'Off'}
-          </button>
-        </div>
-
-        {/* Season/Career Toggle */}
-        <div className="flex items-center space-x-2">
-          <button
-            onClick={() => setShowCareer(!showCareer)}
-            className="p-4 text-xs text-center flex justify-between items-center transition-colors appearance-none select-none outline-none border-none bg-transparent cursor-pointer transition-all focus:outline-none focus:border-none focus:ring-0 bg-neutral-700 text-neutral-700 hover:bg-neutral-500"
-            style={{ 
-              border: 'none',
-              outline: 'none',
-              boxShadow: 'none',
-              WebkitAppearance: 'none',
-              MozAppearance: 'none',
-              appearance: 'none'
-            }}
-          >
-            {showCareer ? 'Show Season' : 'Show Career'}
-          </button>
-        </div>
-      </div>
-
       {/* Season Info */}
       <div className="text-center mb-6">
         <h2 className="text-xl font-semibold text-neutral-800 mb-2">
@@ -488,64 +568,64 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
           }
         </div>
       </div>
+      <div className="flex justify-between">
+              {/* Filters */}
+      <span className="text-left" style={{justifyItems:'left'}}>
+      <div className="mb-6 flex flex-wrap gap-4 items-center justify-center">
+        {/* Divisions Toggle */}
+        <div className="flex items-center space-x-2">
+          <div className="flex items-center gap-3 text-right">
+            <span className="text-sm text-neutral-600">Divisions &nbsp;&nbsp;</span>
+            <AvailabilityToggle
+              isAvailable={showDivisions} 
+              onChange={() => setShowDivisions(!showDivisions)}
+            />
+          </div>
+        </div>
+
+        {/* Teams Toggle */}
+        <div className="flex items-center space-x-2">
+          <div className="flex items-center gap-3 text-right">
+            <span className="text-sm text-neutral-600">Teams &nbsp;&nbsp;</span>
+            <AvailabilityToggle
+              isAvailable={showTeams} 
+              onChange={() => setShowTeams(!showTeams)}
+            />
+          </div>
+        </div>
+      </div>
+      </span>
+
+              {/* Season/Career Toggle */}
+      <span className="text-right" style={{justifyItems:'right'}}>
+        <div className="flex items-center space-x-2">
+          <div className="flex items-center gap-3 text-right">
+            <span className="text-sm text-neutral-600">Current Season &nbsp;&nbsp;</span>
+            <AvailabilityToggle
+              isAvailable={showCareer} 
+              onChange={() => setShowCareer(!showCareer)}
+            />
+            <span className="text-sm text-neutral-600">&nbsp;&nbsp;&nbsp;All Time</span>
+          </div>
+        </div>
+    </span>
+    </div>
+      
 
       {/* Content */}
       {showTeams ? renderTeamStandings() : renderIndividualStandings()}
 
       {/* Summary Stats */}
-      <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
-        {showTeams ? (
-          <>
-            <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 text-center">
-              <div className="text-2xl font-bold text-blue-600">
-                {currentTeams.reduce((sum, t) => sum + t.gamesWon, 0).toLocaleString()}
-              </div>
-              <div className="text-sm text-blue-800 font-medium">Total Games Won</div>
-            </div>
-            
-            <div className="bg-green-50 border border-green-200 rounded-lg p-4 text-center">
-              <div className="text-2xl font-bold text-green-600">
-                {currentTeams.reduce((sum, t) => sum + t.teamWins, 0).toLocaleString()}
-              </div>
-              <div className="text-sm text-green-800 font-medium">Total Team Wins</div>
-            </div>
-            
-            <div className="bg-purple-50 border border-purple-200 rounded-lg p-4 text-center">
-              <div className="text-2xl font-bold text-purple-600">
-                {currentTeams.length}
-              </div>
-              <div className="text-sm text-purple-800 font-medium">
-                {showCareer ? 'Teams All-Time' : 'Active Teams'}
-              </div>
-            </div>
-          </>
-        ) : (
-          <>
-            <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 text-center">
-              <div className="text-2xl font-bold text-blue-600">
-                {currentPlayers.reduce((sum, p) => sum + p.gamesWon, 0).toLocaleString()}
-              </div>
-              <div className="text-sm text-blue-800 font-medium">Total Games Won</div>
-            </div>
-            
-            <div className="bg-green-50 border border-green-200 rounded-lg p-4 text-center">
-              <div className="text-2xl font-bold text-green-600">
-                {currentPlayers.reduce((sum, p) => sum + p.matchesWon, 0).toLocaleString()}
-              </div>
-              <div className="text-sm text-green-800 font-medium">Total Matches Won</div>
-            </div>
-            
-            <div className="bg-purple-50 border border-purple-200 rounded-lg p-4 text-center">
-              <div className="text-2xl font-bold text-purple-600">
-                {currentPlayers.length}
-              </div>
-              <div className="text-sm text-purple-800 font-medium">
-                {showCareer ? 'Career Players' : 'Active Players'}
-              </div>
-            </div>
-          </>
-        )}
-      </div>
+      <Modal isOpen={showModal} onClose={closeModal}>
+        <TeamHistory 
+          currentSeasonData={currentSeasonData}
+          allTimeData={allTimeData}
+          preSelectedTeam={modalTeam}
+          showAllTime={showCareer}
+          setShowAllTime={setShowCareer}
+        />
+      </Modal>
+
     </div>
   );
 };

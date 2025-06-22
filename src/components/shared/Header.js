@@ -48,7 +48,7 @@ const Header = () => {
   };
 
   const navItems = [
-    /*{ path: '/', label: 'Home' },*/
+    { path: '/stats', label: 'League Stats', altPaths: ['/Stats'] },
     { path: '/season-scheduler', label: 'Season Scheduler', altPaths: ['/SeasonScheduler'] },
     { path: '/analyzer', label: 'Game Night Matchups', altPaths: ['/Analyzer'] },
     { path: '/about', label: 'About', altPaths: ['/InfoPopup'] }
