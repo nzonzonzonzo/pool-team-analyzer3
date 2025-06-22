@@ -1,29 +1,34 @@
+#!/usr/bin/env python3
+"""
+Enhanced player statistics scraper for Amsterdam Billiards League.
+Fixed to properly extract division information from team standings page.
+"""
+
 import requests
-from bs4 import BeautifulSoup
-import json
 import re
-import time
+import json
 import os
-import urllib.parse
 from datetime import datetime
+from bs4 import BeautifulSoup
 
 # Get authentication cookie from environment variable
 AUTH_COOKIE = os.environ.get('AUTH_COOKIE', '')
 
-# Headers with authentication
+# Headers to mimic a real browser
 HEADERS = {
-    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36',
-    'Referer': 'https://leagues3.amsterdambilliards.com/8ball/abc/index.php?foo=bar',
-    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7',
-    'Accept-Language': 'en-US,en;q=0.9',
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
+    'Accept-Language': 'en-US,en;q=0.5',
+    'Accept-Encoding': 'gzip, deflate',
+    'Connection': 'keep-alive',
     'Upgrade-Insecure-Requests': '1',
-    'sec-ch-ua': '"Google Chrome";v="135", "Not-A.Brand";v="8", "Chromium";v="135"',
-    'sec-ch-ua-mobile': '?0',
-    'sec-ch-ua-platform': '"macOS"',
-    'Cookie': AUTH_COOKIE
 }
 
-# Season date definitions
+# Add cookie if available
+if AUTH_COOKIE:
+    HEADERS['Cookie'] = AUTH_COOKIE
+
+# Season definitions
 SEASONS = {
     'Spring': {'start': '01-15', 'end': '05-19'},
     'Summer': {'start': '05-21', 'end': '09-18'},
@@ -46,8 +51,8 @@ def determine_current_season():
     else:  # Jan 1 to Jan 14 is the end of previous year's Fall season
         return {'name': 'Fall', 'year': current_year - 1}
 
-def is_season_ending_soon(days_threshold=7):
-    """Check if the current season is ending soon (within days_threshold)."""
+def is_season_ending_soon(days_threshold=14):
+    """Check if the current season is ending within the specified number of days"""
     today = datetime.now()
     current_season = determine_current_season()
     season_name = current_season['name']
@@ -104,99 +109,147 @@ def extract_season_info(soup):
     season_info = {}
     
     # Find the season title
-    title_element = soup.find('td', string=lambda text: text and 'Team 8-Ball League' in text)
+    title_element = soup.find('h3', string=lambda text: text and 'Team 8-Ball Weekly Standings' in text)
     if title_element:
         title_text = title_element.get_text().strip()
-        match = re.search(r'Team 8-Ball League - (.*?) Session', title_text)
+        # Extract update time from the title
+        match = re.search(r'Last Updated (.+?) at (.+?)\)', title_text)
+        if match:
+            season_info['updated'] = f"{match.group(1)} at {match.group(2)}"
+    
+    # Also look for session info in the welcome message
+    welcome_element = soup.find('center', string=lambda text: text and 'Welcome to' in text)
+    if welcome_element:
+        welcome_text = welcome_element.get_text().strip()
+        match = re.search(r'Welcome to (\w+ \d+) Team 8 League', welcome_text)
         if match:
             season_info['session'] = match.group(1)
-        
-        # Get update timestamp
-        match = re.search(r'Updated on (.*)', title_text)
-        if match:
-            season_info['updated'] = match.group(1)
     
     return season_info
 
 def extract_player_stats(soup):
-    """Extract player statistics from all teams in the standings"""
+    """Extract player statistics from the team standings page"""
     all_players = []
     
-    # Find all team tables
-    team_tables = soup.find_all('table', {'class': 'tableteir2'})
+    # Find the main standings table
+    standings_table = soup.find('table', {'class': 'tableteir4'})
+    if not standings_table:
+        print("Could not find main standings table")
+        return []
+    
+    print("Found main standings table, processing divisions...")
     
     current_division = None
     
-    for table in team_tables:
-        # Check if this is a division header
-        division_header = table.find('td', {'bgcolor': re.compile(r'#[A-F0-9]{6}')})
-        if division_header and 'Division' in division_header.get_text():
-            current_division = division_header.get_text().strip()
-            continue
+    # Process all rows in the table
+    for row in standings_table.find_all('tr'):
+        cells = row.find_all('td')
         
-        # Check if this is a team table
-        team_name_cell = table.find('td', {'class': 'data_level_1_nobg', 'style': re.compile('color:#970000')})
-        if not team_name_cell:
-            continue
-        
-        team_name = team_name_cell.text.strip()
-        # Clean team name (remove extra spaces and text like "i" and "b")
-        team_name = re.sub(r'\s+', ' ', team_name)
-        team_name = re.sub(r'<[^>]+>', '', team_name).strip()
-        
-        # Get the rows for each player
-        player_rows = []
-        in_player_section = False
-        for row in table.find_all('tr'):
-            # Skip header rows
-            if row.find('td', {'class': 'data_level_3'}):
-                in_player_section = True
-                continue
+        # Check if this row contains division headers
+        if len(cells) >= 2:
+            # Look for division headers (they have bgcolor and contain "Division")
+            for cell in cells:
+                bgcolor = cell.get('bgcolor', '')
+                cell_text = cell.get_text(strip=True)
                 
-            if in_player_section and not row.find('td', {'colspan': '5'}):  # Not a totals row
-                cells = row.find_all('td')
-                if len(cells) >= 10 and cells[1].text.strip() != "":  # Valid player row
-                    player_rows.append(row)
+                if bgcolor and 'Division' in cell_text:
+                    current_division = cell_text.strip()
+                    print(f"Found division: {current_division}")
+                    break
         
-        # Extract data for each player
-        for row in player_rows:
-            cells = row.find_all('td')
-            if len(cells) < 10:
-                continue
-                
-            player_name = cells[1].text.strip()
-            # Remove <b> tags if present
-            player_name = re.sub(r'<[^>]+>', '', player_name).strip()
+        # Check if this is a team row (contains team links)
+        if len(cells) >= 2:
+            team_links = []
+            for cell in cells:
+                links = cell.find_all('a')
+                for link in links:
+                    href = link.get('href', '')
+                    if 'team_scouting_report.php' in href:
+                        team_name = link.get_text(strip=True)
+                        team_links.append({'name': team_name, 'url': href})
             
-            handicap = cells[2].text.strip()
-            wins = cells[5].text.strip()
-            losses = cells[6].text.strip()
-            total_games = cells[7].text.strip()
-            
-            try:
-                handicap = int(handicap)
-                wins = int(wins)
-                losses = int(losses)
-                total_games = int(total_games)
-                win_percentage = round((wins / total_games) * 100, 1) if total_games > 0 else 0
-            except ValueError:
-                # If conversion fails, skip this row
-                continue
-            
-            player_data = {
-                "team": team_name,
-                "name": player_name,
-                "handicap": handicap,
-                "wins": wins,
-                "losses": losses,
-                "total": total_games,
-                "winPercentage": f"{win_percentage}%",
-                "division": current_division
-            }
-            
-            all_players.append(player_data)
+            # If we found team links in this row, process each team
+            for team_info in team_links:
+                if current_division:
+                    players = extract_team_players(team_info['name'], team_info['url'], current_division)
+                    all_players.extend(players)
+                    print(f"  Added {len(players)} players from {team_info['name']} ({current_division})")
     
+    print(f"Total players extracted: {len(all_players)}")
     return all_players
+
+def extract_team_players(team_name, team_url, division):
+    """Extract individual player stats from a team's scouting report page"""
+    players = []
+    
+    # Convert relative URL to absolute if needed
+    if team_url.startswith('/'):
+        team_url = f"https://leagues3.amsterdambilliards.com{team_url}"
+    
+    try:
+        print(f"    Fetching players for {team_name}...")
+        response = requests.get(team_url, headers=HEADERS)
+        if response.status_code != 200:
+            print(f"    Error accessing team page: {response.status_code}")
+            return []
+        
+        soup = BeautifulSoup(response.text, 'html.parser')
+        
+        # Find player statistics table
+        # Look for tables that contain player data
+        player_tables = soup.find_all('table', {'class': 'tableteir2'})
+        
+        for table in player_tables:
+            # Check if this table contains player stats (look for common headers)
+            header_row = table.find('tr')
+            if header_row:
+                header_text = header_row.get_text().lower()
+                if any(keyword in header_text for keyword in ['player', 'handicap', 'wins', 'losses']):
+                    # This looks like a player stats table
+                    rows = table.find_all('tr')[1:]  # Skip header
+                    
+                    for row in rows:
+                        cells = row.find_all('td')
+                        if len(cells) >= 4:  # Need at least player, handicap, wins, losses
+                            player_name = cells[0].get_text(strip=True)
+                            
+                            # Skip empty rows or total rows
+                            if not player_name or player_name.upper() in ['TOTAL', 'TOTALS', '']:
+                                continue
+                            
+                            # Clean player name (remove HTML tags)
+                            player_name = re.sub(r'<[^>]+>', '', player_name).strip()
+                            
+                            try:
+                                handicap = int(cells[1].get_text(strip=True))
+                                wins = int(cells[2].get_text(strip=True)) if len(cells) > 2 else 0
+                                losses = int(cells[3].get_text(strip=True)) if len(cells) > 3 else 0
+                                total_games = wins + losses
+                                win_percentage = round((wins / total_games) * 100, 1) if total_games > 0 else 0
+                                
+                                player_data = {
+                                    "team": team_name,
+                                    "name": player_name,
+                                    "handicap": handicap,
+                                    "wins": wins,
+                                    "losses": losses,
+                                    "total": total_games,
+                                    "winPercentage": f"{win_percentage}%",
+                                    "division": division
+                                }
+                                
+                                players.append(player_data)
+                                
+                            except (ValueError, IndexError):
+                                # Skip rows with invalid data
+                                continue
+                    
+                    break  # Found the player table, no need to continue
+        
+    except Exception as e:
+        print(f"    Error processing {team_name}: {str(e)}")
+    
+    return players
 
 def main():
     # Create output directory
@@ -214,10 +267,19 @@ def main():
     if not AUTH_COOKIE:
         print("WARNING: Authentication cookie is missing. Results may be limited.")
     
-    # Fetch individual standings page
-    html_content = fetch_individual_standings()
-    if not html_content:
-        print("Failed to fetch individual standings page. Exiting.")
+    # Fetch individual standings page (but we actually want team standings for divisions)
+    print("Fetching team standings page for division information...")
+    standings_url = "https://leagues3.amsterdambilliards.com/8ball/abc/team_standings.php"
+    
+    try:
+        response = requests.get(standings_url, headers=HEADERS)
+        if response.status_code != 200:
+            print(f"Error accessing {standings_url}: Status code {response.status_code}")
+            return
+        
+        html_content = response.text
+    except Exception as e:
+        print(f"Error fetching team standings: {str(e)}")
         return
     
     # Parse HTML
@@ -244,11 +306,18 @@ def main():
     
     # Group players by team
     teams = {}
+    divisions = {}
     for player in players:
         team_name = player.get("team")
+        division_name = player.get("division")
+        
         if team_name not in teams:
             teams[team_name] = []
         teams[team_name].append(player)
+        
+        if division_name not in divisions:
+            divisions[division_name] = []
+        divisions[division_name].append(player)
     
     # Save each team to a separate file (latest version)
     for team_name, team_players in teams.items():
@@ -256,8 +325,29 @@ def main():
         safe_team_name = re.sub(r'[^\w\s-]', '', team_name).strip().replace(' ', '_')
         
         # Latest version
-        with open(f"data/team_{safe_team_name}_stats_latest.json", 'w') as f:
+        team_file = f"public/data/team_{safe_team_name}_stats_latest.json"
+        with open(team_file, 'w') as f:
             json.dump(team_players, f, indent=2)
+    
+    # Save division summary
+    division_summary = {}
+    for division_name, division_players in divisions.items():
+        if division_name:  # Skip None divisions
+            division_teams = {}
+            for player in division_players:
+                team = player['team']
+                if team not in division_teams:
+                    division_teams[team] = []
+                division_teams[team].append(player)
+            
+            division_summary[division_name] = {
+                'teams': list(division_teams.keys()),
+                'total_players': len(division_players),
+                'total_teams': len(division_teams)
+            }
+    
+    with open("public/data/divisions_latest.json", 'w') as f:
+        json.dump(division_summary, f, indent=2)
     
     # Save current season version
     current_season_file = f"public/data/player_stats_{current_season_str}.json"
@@ -267,56 +357,28 @@ def main():
     # Check if the season is ending soon
     if is_season_ending_soon():
         print(f"NOTICE: The {current_season['name']} {current_season['year']} season is ending soon!")
-        print("Creating final season archive...")
         
-        # Create archive directory for this season if it doesn't exist
-        season_archive_dir = f"{archives_dir}/{current_season_str}"
-        os.makedirs(season_archive_dir, exist_ok=True)
+        # Archive current season data
+        archive_filename = f"player_stats_{current_season_str}_final.json"
+        archive_path = os.path.join(archives_dir, archive_filename)
         
-        # Archive the data with FINAL tag
-        archive_file = f"{season_archive_dir}/player_stats_FINAL.json"
-        with open(archive_file, 'w') as f:
+        with open(archive_path, 'w') as f:
             json.dump(players, f, indent=2)
         
-        # Create metadata file with archive info or update if exists
-        metadata_file = f"{season_archive_dir}/metadata.json"
-        if os.path.exists(metadata_file):
-            # Update existing metadata
-            with open(metadata_file, 'r') as f:
-                metadata = json.load(f)
-            metadata['player_stats_archived'] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-        else:
-            # Create new metadata
-            metadata = create_season_archive_info(current_season)
-            metadata['player_stats_archived'] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        # Create archive metadata
+        archive_info = create_season_archive_info(current_season)
+        archive_info_path = os.path.join(archives_dir, f"player_stats_{current_season_str}_info.json")
+        
+        with open(archive_info_path, 'w') as f:
+            json.dump(archive_info, f, indent=2)
             
-        with open(metadata_file, 'w') as f:
-            json.dump(metadata, f, indent=2)
-        
-        print(f"Final season player stats archived to {archive_file}")
-        
-        # Also archive team-specific files in the archive directory
-        for team_name, team_players in teams.items():
-            safe_team_name = re.sub(r'[^\w\s-]', '', team_name).strip().replace(' ', '_')
-            team_archive_file = f"{season_archive_dir}/team_{safe_team_name}_stats_FINAL.json"
-            with open(team_archive_file, 'w') as f:
-                json.dump(team_players, f, indent=2)
+        print(f"✅ Season data archived to: {archive_path}")
     
-    # Print summary
-    print(f"Scraping completed.")
-    print(f"Total players collected: {len(players)}")
-    print(f"Total teams found: {len(teams)}")
-    print(f"Data saved to:")
-    print(f"  - data/player_stats_latest.json")
-    print(f"  - {current_season_file}")
-    
-    for team_name in teams.keys():
-        safe_team_name = re.sub(r'[^\w\s-]', '', team_name).strip().replace(' ', '_')
-        print(f"  - data/team_{safe_team_name}_stats_latest.json")
-        
-    if is_season_ending_soon():
-        print(f"  - {archives_dir}/{current_season_str}/player_stats_FINAL.json (Season Archive)")
-        print(f"  - {archives_dir}/{current_season_str}/metadata.json")
+    print(f"✅ Player statistics updated successfully!")
+    print(f"   - {len(players)} total players")
+    print(f"   - {len(teams)} teams")
+    print(f"   - {len([d for d in divisions.keys() if d])} divisions")
+    print(f"   - Data saved to: public/data/player_stats_latest.json")
 
 if __name__ == "__main__":
     main()
