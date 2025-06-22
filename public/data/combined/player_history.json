@@ -30744,8 +30744,8 @@
     "total_seasons": 2,
     "unique_opponents": 8,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -31202,8 +31202,8 @@
     "total_seasons": 2,
     "unique_opponents": 10,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -31592,8 +31592,8 @@
     "total_seasons": 2,
     "unique_opponents": 7,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -47525,6 +47525,34 @@
     "name": "John Giordano",
     "matches": [
       {
+        "opponent": "Josh Reyes",
+        "player_team": "Alpha Sheep",
+        "opponent_team": "\"Because 7 8 9\"",
+        "player_hcp": 6,
+        "opponent_hcp": 5,
+        "player_score": 7,
+        "opponent_score": 3,
+        "win": true,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Josh Reyes",
+        "player_team": "Alpha Sheep",
+        "opponent_team": "\"Because 7 8 9\"",
+        "player_hcp": 6,
+        "opponent_hcp": 5,
+        "player_score": 7,
+        "opponent_score": 3,
+        "win": true,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
         "opponent": "Amanda Vuong",
         "player_team": "Alpha Sheep",
         "opponent_team": "Catzilla",
@@ -47725,10 +47753,10 @@
       {
         "team": "Alpha Sheep",
         "handicap": 6,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 7,
+        "losses": 3,
+        "total": 10,
+        "win_percentage": "70.0%",
         "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
@@ -47745,12 +47773,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 59,
-    "total_wins": 32,
-    "total_losses": 27,
-    "career_win_rate": 0.5423728813559322,
+    "total_matches": 69,
+    "total_wins": 39,
+    "total_losses": 30,
+    "career_win_rate": 0.5652173913043478,
     "total_seasons": 2,
-    "unique_opponents": 7,
+    "unique_opponents": 8,
     "teams_played_for": [
       "Alpha Sheep"
     ],
@@ -47785,13 +47813,19 @@
         "unique_opponents": 3
       },
       "vs_lower": {
-        "wins": 6,
-        "total": 8,
-        "win_rate": 0.75,
-        "unique_opponents": 4
+        "wins": 8,
+        "total": 10,
+        "win_rate": 0.8,
+        "unique_opponents": 5
       }
     },
     "head_to_head": {
+      "Josh Reyes": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Amanda Vuong": {
         "wins": 2,
         "losses": 0,
@@ -47836,6 +47870,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 6,
+        "team": "Alpha Sheep",
+        "official_record": "7-3"
+      },
       "Spring_2025": {
         "wins": 12,
         "total": 14,
@@ -47847,28 +47889,30 @@
     },
     "team_performance": {
       "Alpha Sheep": {
-        "wins": 12,
-        "total": 14,
-        "win_rate": 0.8571428571428571
+        "wins": 14,
+        "total": 16,
+        "win_rate": 0.875
       }
     },
-    "elo_rating": 1836.949152542373,
+    "elo_rating": 1910.086956521739,
     "rating_history": [
-      1516.949152542373,
-      1548.949152542373,
-      1580.949152542373,
-      1612.949152542373,
-      1644.949152542373,
-      1676.949152542373,
-      1708.949152542373,
-      1740.949152542373,
-      1772.949152542373,
-      1740.949152542373,
-      1772.949152542373,
-      1740.949152542373,
-      1772.949152542373,
-      1804.949152542373,
-      1836.949152542373
+      1526.086956521739,
+      1558.086956521739,
+      1590.086956521739,
+      1622.086956521739,
+      1654.086956521739,
+      1686.086956521739,
+      1718.086956521739,
+      1750.086956521739,
+      1782.086956521739,
+      1814.086956521739,
+      1846.086956521739,
+      1814.086956521739,
+      1846.086956521739,
+      1814.086956521739,
+      1846.086956521739,
+      1878.086956521739,
+      1910.086956521739
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -48157,6 +48201,34 @@
     "name": "Patrick Freed",
     "matches": [
       {
+        "opponent": "Dave Youssef",
+        "player_team": "Alpha Sheep",
+        "opponent_team": "\"Because 7 8 9\"",
+        "player_hcp": 6,
+        "opponent_hcp": 5,
+        "player_score": 7,
+        "opponent_score": 4,
+        "win": true,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Dave Youssef",
+        "player_team": "Alpha Sheep",
+        "opponent_team": "\"Because 7 8 9\"",
+        "player_hcp": 6,
+        "opponent_hcp": 5,
+        "player_score": 7,
+        "opponent_score": 4,
+        "win": true,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
         "opponent": "Artem Belov",
         "player_team": "Alpha Sheep",
         "opponent_team": "Pocketeers",
@@ -48441,10 +48513,10 @@
       {
         "team": "Alpha Sheep",
         "handicap": 6,
-        "wins": 5,
-        "losses": 3,
-        "total": 8,
-        "win_percentage": "62.5%",
+        "wins": 12,
+        "losses": 7,
+        "total": 19,
+        "win_percentage": "63.2%",
         "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
@@ -48461,12 +48533,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 87,
-    "total_wins": 45,
-    "total_losses": 42,
-    "career_win_rate": 0.5172413793103449,
+    "total_matches": 98,
+    "total_wins": 52,
+    "total_losses": 46,
+    "career_win_rate": 0.5306122448979592,
     "total_seasons": 2,
-    "unique_opponents": 10,
+    "unique_opponents": 11,
     "teams_played_for": [
       "Alpha Sheep"
     ],
@@ -48501,13 +48573,19 @@
         "unique_opponents": 1
       },
       "vs_lower": {
-        "wins": 8,
-        "total": 14,
-        "win_rate": 0.5714285714285714,
-        "unique_opponents": 7
+        "wins": 10,
+        "total": 16,
+        "win_rate": 0.625,
+        "unique_opponents": 8
       }
     },
     "head_to_head": {
+      "Dave Youssef": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Artem Belov": {
         "wins": 2,
         "losses": 0,
@@ -48571,12 +48649,12 @@
     },
     "seasonal_performance": {
       "Current_2025": {
-        "wins": 2,
-        "total": 2,
+        "wins": 4,
+        "total": 4,
         "win_rate": 1.0,
         "handicap": 6,
         "team": "Alpha Sheep",
-        "official_record": "5-3"
+        "official_record": "12-7"
       },
       "Spring_2025": {
         "wins": 10,
@@ -48589,34 +48667,36 @@
     },
     "team_performance": {
       "Alpha Sheep": {
-        "wins": 12,
-        "total": 20,
-        "win_rate": 0.6
+        "wins": 14,
+        "total": 22,
+        "win_rate": 0.6363636363636364
       }
     },
-    "elo_rating": 1634.896551724138,
+    "elo_rating": 1704.2448979591836,
     "rating_history": [
-      1506.896551724138,
-      1538.896551724138,
-      1570.896551724138,
-      1538.896551724138,
-      1506.896551724138,
-      1474.896551724138,
-      1442.896551724138,
-      1474.896551724138,
-      1506.896551724138,
-      1538.896551724138,
-      1570.896551724138,
-      1602.896551724138,
-      1570.896551724138,
-      1602.896551724138,
-      1570.896551724138,
-      1538.896551724138,
-      1506.896551724138,
-      1538.896551724138,
-      1570.896551724138,
-      1602.896551724138,
-      1634.896551724138
+      1512.2448979591836,
+      1544.2448979591836,
+      1576.2448979591836,
+      1608.2448979591836,
+      1640.2448979591836,
+      1608.2448979591836,
+      1576.2448979591836,
+      1544.2448979591836,
+      1512.2448979591836,
+      1544.2448979591836,
+      1576.2448979591836,
+      1608.2448979591836,
+      1640.2448979591836,
+      1672.2448979591836,
+      1640.2448979591836,
+      1672.2448979591836,
+      1640.2448979591836,
+      1608.2448979591836,
+      1576.2448979591836,
+      1608.2448979591836,
+      1640.2448979591836,
+      1672.2448979591836,
+      1704.2448979591836
     ],
     "rating_trend": "stable",
     "experience_level": "experienced"
@@ -52192,8 +52272,8 @@
     "total_seasons": 2,
     "unique_opponents": 5,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -52570,8 +52650,8 @@
     "total_seasons": 2,
     "unique_opponents": 8,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -53352,8 +53432,8 @@
     "total_seasons": 2,
     "unique_opponents": 6,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -54352,8 +54432,8 @@
     "total_seasons": 2,
     "unique_opponents": 7,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -56692,8 +56772,8 @@
     "total_seasons": 2,
     "unique_opponents": 8,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -67107,6 +67187,34 @@
     "name": "Nick Bossenbroek",
     "matches": [
       {
+        "opponent": "Matthew Chiaravalloti",
+        "player_team": "\"Because 7 8 9\"",
+        "opponent_team": "Alpha Sheep",
+        "player_hcp": 4,
+        "opponent_hcp": 5,
+        "player_score": 1,
+        "opponent_score": 5,
+        "win": false,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Matthew Chiaravalloti",
+        "player_team": "\"Because 7 8 9\"",
+        "opponent_team": "Alpha Sheep",
+        "player_hcp": 4,
+        "opponent_hcp": 5,
+        "player_score": 1,
+        "opponent_score": 5,
+        "win": false,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
         "opponent": "Yu Hao Chen",
         "player_team": "\"Because 7 8 9\"",
         "opponent_team": "4 Q People",
@@ -67195,10 +67303,10 @@
       {
         "team": "\"Because 7 8 9\"",
         "handicap": 4,
-        "wins": 2,
-        "losses": 5,
-        "total": 7,
-        "win_percentage": "28.6%",
+        "wins": 3,
+        "losses": 10,
+        "total": 13,
+        "win_percentage": "23.1%",
         "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
@@ -67215,15 +67323,15 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 25,
-    "total_wins": 8,
-    "total_losses": 17,
-    "career_win_rate": 0.32,
+    "total_matches": 31,
+    "total_wins": 9,
+    "total_losses": 22,
+    "career_win_rate": 0.2903225806451613,
     "total_seasons": 2,
-    "unique_opponents": 3,
+    "unique_opponents": 4,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.0,
     "recent_form": "poor",
@@ -67245,9 +67353,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 0,
-        "total": 2,
+        "total": 4,
         "win_rate": 0.0,
-        "unique_opponents": 1
+        "unique_opponents": 2
       },
       "vs_equal": {
         "wins": 0,
@@ -67263,6 +67371,12 @@
       }
     },
     "head_to_head": {
+      "Matthew Chiaravalloti": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Yu Hao Chen": {
         "wins": 0,
         "losses": 2,
@@ -67285,11 +67399,11 @@
     "seasonal_performance": {
       "Current_2025": {
         "wins": 0,
-        "total": 2,
+        "total": 4,
         "win_rate": 0.0,
         "handicap": 4,
         "team": "\"Because 7 8 9\"",
-        "official_record": "2-5"
+        "official_record": "3-10"
       },
       "Spring_2025": {
         "wins": 0,
@@ -67303,19 +67417,21 @@
     "team_performance": {
       "\"Because 7 8 9\"": {
         "wins": 0,
-        "total": 6,
+        "total": 8,
         "win_rate": 0.0
       }
     },
-    "elo_rating": 1236.0,
+    "elo_rating": 1160.1290322580646,
     "rating_history": [
-      1428.0,
-      1396.0,
-      1364.0,
-      1332.0,
-      1300.0,
-      1268.0,
-      1236.0
+      1416.1290322580646,
+      1384.1290322580646,
+      1352.1290322580646,
+      1320.1290322580646,
+      1288.1290322580646,
+      1256.1290322580646,
+      1224.1290322580646,
+      1192.1290322580646,
+      1160.1290322580646
     ],
     "rating_trend": "stable",
     "experience_level": "intermediate"
@@ -67323,6 +67439,34 @@
   "Josh Reyes": {
     "name": "Josh Reyes",
     "matches": [
+      {
+        "opponent": "John Giordano",
+        "player_team": "\"Because 7 8 9\"",
+        "opponent_team": "Alpha Sheep",
+        "player_hcp": 5,
+        "opponent_hcp": 6,
+        "player_score": 3,
+        "opponent_score": 7,
+        "win": false,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "John Giordano",
+        "player_team": "\"Because 7 8 9\"",
+        "opponent_team": "Alpha Sheep",
+        "player_hcp": 5,
+        "opponent_hcp": 6,
+        "player_score": 3,
+        "opponent_score": 7,
+        "win": false,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
       {
         "opponent": "Kym Ganade",
         "player_team": "\"Because 7 8 9\"",
@@ -67636,10 +67780,10 @@
       {
         "team": "\"Because 7 8 9\"",
         "handicap": 5,
-        "wins": 11,
-        "losses": 5,
-        "total": 16,
-        "win_percentage": "68.8%",
+        "wins": 14,
+        "losses": 12,
+        "total": 26,
+        "win_percentage": "53.8%",
         "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
@@ -67656,15 +67800,15 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 96,
-    "total_wins": 51,
-    "total_losses": 45,
-    "career_win_rate": 0.53125,
+    "total_matches": 106,
+    "total_wins": 54,
+    "total_losses": 52,
+    "career_win_rate": 0.5094339622641509,
     "total_seasons": 2,
-    "unique_opponents": 11,
+    "unique_opponents": 12,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -67686,9 +67830,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 6,
-        "total": 10,
-        "win_rate": 0.6,
-        "unique_opponents": 5
+        "total": 12,
+        "win_rate": 0.5,
+        "unique_opponents": 6
       },
       "vs_equal": {
         "wins": 6,
@@ -67704,6 +67848,12 @@
       }
     },
     "head_to_head": {
+      "John Giordano": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Kym Ganade": {
         "wins": 2,
         "losses": 0,
@@ -67774,11 +67924,11 @@
     "seasonal_performance": {
       "Current_2025": {
         "wins": 6,
-        "total": 6,
-        "win_rate": 1.0,
+        "total": 8,
+        "win_rate": 0.75,
         "handicap": 5,
         "team": "\"Because 7 8 9\"",
-        "official_record": "11-5"
+        "official_record": "14-12"
       },
       "Spring_2025": {
         "wins": 8,
@@ -67792,35 +67942,37 @@
     "team_performance": {
       "\"Because 7 8 9\"": {
         "wins": 14,
-        "total": 22,
-        "win_rate": 0.6363636363636364
+        "total": 24,
+        "win_rate": 0.5833333333333334
       }
     },
-    "elo_rating": 1704.5,
+    "elo_rating": 1631.7735849056603,
     "rating_history": [
-      1512.5,
-      1544.5,
-      1576.5,
-      1608.5,
-      1640.5,
-      1672.5,
-      1704.5,
-      1672.5,
-      1640.5,
-      1608.5,
-      1576.5,
-      1608.5,
-      1640.5,
-      1672.5,
-      1704.5,
-      1736.5,
-      1768.5,
-      1800.5,
-      1832.5,
-      1800.5,
-      1768.5,
-      1736.5,
-      1704.5
+      1503.7735849056603,
+      1471.7735849056603,
+      1439.7735849056603,
+      1471.7735849056603,
+      1503.7735849056603,
+      1535.7735849056603,
+      1567.7735849056603,
+      1599.7735849056603,
+      1631.7735849056603,
+      1599.7735849056603,
+      1567.7735849056603,
+      1535.7735849056603,
+      1503.7735849056603,
+      1535.7735849056603,
+      1567.7735849056603,
+      1599.7735849056603,
+      1631.7735849056603,
+      1663.7735849056603,
+      1695.7735849056603,
+      1727.7735849056603,
+      1759.7735849056603,
+      1727.7735849056603,
+      1695.7735849056603,
+      1663.7735849056603,
+      1631.7735849056603
     ],
     "rating_trend": "stable",
     "experience_level": "experienced"
@@ -67828,6 +67980,34 @@
   "Zakaria Chakrani": {
     "name": "Zakaria Chakrani",
     "matches": [
+      {
+        "opponent": "Raiden Worley",
+        "player_team": "\"Because 7 8 9\"",
+        "opponent_team": "Alpha Sheep",
+        "player_hcp": 4,
+        "opponent_hcp": 4,
+        "player_score": 5,
+        "opponent_score": 1,
+        "win": true,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Raiden Worley",
+        "player_team": "\"Because 7 8 9\"",
+        "opponent_team": "Alpha Sheep",
+        "player_hcp": 4,
+        "opponent_hcp": 4,
+        "player_score": 5,
+        "opponent_score": 1,
+        "win": true,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
       {
         "opponent": "Yulia Genkina",
         "player_team": "\"Because 7 8 9\"",
@@ -68113,10 +68293,10 @@
       {
         "team": "\"Because 7 8 9\"",
         "handicap": 4,
-        "wins": 9,
-        "losses": 3,
-        "total": 12,
-        "win_percentage": "75.0%",
+        "wins": 14,
+        "losses": 4,
+        "total": 18,
+        "win_percentage": "77.8%",
         "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
@@ -68133,15 +68313,15 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 75,
-    "total_wins": 39,
-    "total_losses": 36,
-    "career_win_rate": 0.52,
+    "total_matches": 81,
+    "total_wins": 44,
+    "total_losses": 37,
+    "career_win_rate": 0.5432098765432098,
     "total_seasons": 2,
-    "unique_opponents": 10,
+    "unique_opponents": 11,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -68168,10 +68348,10 @@
         "unique_opponents": 4
       },
       "vs_equal": {
-        "wins": 4,
-        "total": 8,
-        "win_rate": 0.5,
-        "unique_opponents": 4
+        "wins": 6,
+        "total": 10,
+        "win_rate": 0.6,
+        "unique_opponents": 5
       },
       "vs_lower": {
         "wins": 4,
@@ -68181,6 +68361,12 @@
       }
     },
     "head_to_head": {
+      "Raiden Worley": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Yulia Genkina": {
         "wins": 2,
         "losses": 0,
@@ -68244,12 +68430,12 @@
     },
     "seasonal_performance": {
       "Current_2025": {
-        "wins": 2,
-        "total": 2,
+        "wins": 4,
+        "total": 4,
         "win_rate": 1.0,
         "handicap": 4,
         "team": "\"Because 7 8 9\"",
-        "official_record": "9-3"
+        "official_record": "14-4"
       },
       "Spring_2025": {
         "wins": 10,
@@ -68262,34 +68448,36 @@
     },
     "team_performance": {
       "\"Because 7 8 9\"": {
-        "wins": 12,
-        "total": 20,
-        "win_rate": 0.6
+        "wins": 14,
+        "total": 22,
+        "win_rate": 0.6363636363636364
       }
     },
-    "elo_rating": 1636.0,
+    "elo_rating": 1709.2839506172838,
     "rating_history": [
-      1508.0,
-      1540.0,
-      1572.0,
-      1604.0,
-      1636.0,
-      1668.0,
-      1700.0,
-      1668.0,
-      1636.0,
-      1604.0,
-      1572.0,
-      1540.0,
-      1508.0,
-      1540.0,
-      1572.0,
-      1604.0,
-      1636.0,
-      1668.0,
-      1700.0,
-      1668.0,
-      1636.0
+      1517.2839506172838,
+      1549.2839506172838,
+      1581.2839506172838,
+      1613.2839506172838,
+      1645.2839506172838,
+      1677.2839506172838,
+      1709.2839506172838,
+      1741.2839506172838,
+      1773.2839506172838,
+      1741.2839506172838,
+      1709.2839506172838,
+      1677.2839506172838,
+      1645.2839506172838,
+      1613.2839506172838,
+      1581.2839506172838,
+      1613.2839506172838,
+      1645.2839506172838,
+      1677.2839506172838,
+      1709.2839506172838,
+      1741.2839506172838,
+      1773.2839506172838,
+      1741.2839506172838,
+      1709.2839506172838
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -71270,6 +71458,34 @@
     "name": "Matthew Chiaravalloti",
     "matches": [
       {
+        "opponent": "Nick Bossenbroek",
+        "player_team": "Alpha Sheep",
+        "opponent_team": "\"Because 7 8 9\"",
+        "player_hcp": 5,
+        "opponent_hcp": 4,
+        "player_score": 5,
+        "opponent_score": 1,
+        "win": true,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Nick Bossenbroek",
+        "player_team": "Alpha Sheep",
+        "opponent_team": "\"Because 7 8 9\"",
+        "player_hcp": 5,
+        "opponent_hcp": 4,
+        "player_score": 5,
+        "opponent_score": 1,
+        "win": true,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
         "opponent": "Dominique Maio",
         "player_team": "Alpha Sheep",
         "opponent_team": "Catzilla",
@@ -71498,10 +71714,10 @@
       {
         "team": "Alpha Sheep",
         "handicap": 5,
-        "wins": 0,
-        "losses": 5,
-        "total": 5,
-        "win_percentage": "0.0%",
+        "wins": 5,
+        "losses": 6,
+        "total": 11,
+        "win_percentage": "45.5%",
         "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
@@ -71518,12 +71734,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 67,
-    "total_wins": 30,
-    "total_losses": 37,
-    "career_win_rate": 0.44776119402985076,
+    "total_matches": 73,
+    "total_wins": 35,
+    "total_losses": 38,
+    "career_win_rate": 0.4794520547945205,
     "total_seasons": 2,
-    "unique_opponents": 8,
+    "unique_opponents": 9,
     "teams_played_for": [
       "Alpha Sheep"
     ],
@@ -71558,13 +71774,19 @@
         "unique_opponents": 4
       },
       "vs_lower": {
-        "wins": 0,
-        "total": 6,
-        "win_rate": 0.0,
-        "unique_opponents": 3
+        "wins": 2,
+        "total": 8,
+        "win_rate": 0.25,
+        "unique_opponents": 4
       }
     },
     "head_to_head": {
+      "Nick Bossenbroek": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Dominique Maio": {
         "wins": 2,
         "losses": 0,
@@ -71615,6 +71837,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 5,
+        "team": "Alpha Sheep",
+        "official_record": "5-6"
+      },
       "Spring_2025": {
         "wins": 6,
         "total": 16,
@@ -71626,30 +71856,32 @@
     },
     "team_performance": {
       "Alpha Sheep": {
-        "wins": 6,
-        "total": 16,
-        "win_rate": 0.375
+        "wins": 8,
+        "total": 18,
+        "win_rate": 0.4444444444444444
       }
     },
-    "elo_rating": 1351.1044776119404,
+    "elo_rating": 1427.7808219178082,
     "rating_history": [
-      1479.1044776119404,
-      1511.1044776119404,
-      1543.1044776119404,
-      1511.1044776119404,
-      1479.1044776119404,
-      1447.1044776119404,
-      1415.1044776119404,
-      1383.1044776119404,
-      1351.1044776119404,
-      1383.1044776119404,
-      1415.1044776119404,
-      1447.1044776119404,
-      1479.1044776119404,
-      1447.1044776119404,
-      1415.1044776119404,
-      1383.1044776119404,
-      1351.1044776119404
+      1491.7808219178082,
+      1523.7808219178082,
+      1555.7808219178082,
+      1587.7808219178082,
+      1619.7808219178082,
+      1587.7808219178082,
+      1555.7808219178082,
+      1523.7808219178082,
+      1491.7808219178082,
+      1459.7808219178082,
+      1427.7808219178082,
+      1459.7808219178082,
+      1491.7808219178082,
+      1523.7808219178082,
+      1555.7808219178082,
+      1523.7808219178082,
+      1491.7808219178082,
+      1459.7808219178082,
+      1427.7808219178082
     ],
     "rating_trend": "stable",
     "experience_level": "experienced"
@@ -95015,8 +95247,8 @@
     "total_seasons": 2,
     "unique_opponents": 8,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -95401,8 +95633,8 @@
     "total_seasons": 1,
     "unique_opponents": 8,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -95757,8 +95989,8 @@
     "total_seasons": 2,
     "unique_opponents": 5,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -123854,8 +124086,8 @@
     "total_seasons": 1,
     "unique_opponents": 1,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -124522,8 +124754,8 @@
     "total_seasons": 2,
     "unique_opponents": 3,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.3333333333333333,
     "recent_form": "poor",
@@ -130727,9 +130959,157 @@
     "rating_trend": "stable",
     "experience_level": "intermediate"
   },
+  "Khalid Suliman": {
+    "name": "Khalid Suliman",
+    "matches": [
+      {
+        "opponent": "Spencer Berkman",
+        "player_team": "I'm Chalkin' Over Here",
+        "opponent_team": "Perfect Rack",
+        "player_hcp": 4,
+        "opponent_hcp": 5,
+        "player_score": 3,
+        "opponent_score": 5,
+        "win": false,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Spencer Berkman",
+        "player_team": "I'm Chalkin' Over Here",
+        "opponent_team": "Perfect Rack",
+        "player_hcp": 4,
+        "opponent_hcp": 5,
+        "player_score": 3,
+        "opponent_score": 5,
+        "win": false,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      }
+    ],
+    "stats": [
+      {
+        "team": "I'm Chalkin' Over Here",
+        "handicap": 4,
+        "wins": 3,
+        "losses": 5,
+        "total": 8,
+        "win_percentage": "37.5%",
+        "division": "Greenleaf Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 8,
+    "total_wins": 3,
+    "total_losses": 5,
+    "career_win_rate": 0.375,
+    "total_seasons": 1,
+    "unique_opponents": 1,
+    "teams_played_for": [
+      "I'm Chalkin' Over Here"
+    ],
+    "recent_win_rate": 0.0,
+    "recent_form": "poor",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        4
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 4,
+    "handicap_changed_recently": false,
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "unique_opponents": 1
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      }
+    },
+    "head_to_head": {
+      "Spencer Berkman": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 4,
+        "team": "I'm Chalkin' Over Here",
+        "official_record": "3-5"
+      }
+    },
+    "team_performance": {
+      "I'm Chalkin' Over Here": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "elo_rating": 1386.0,
+    "rating_history": [
+      1450.0,
+      1418.0,
+      1386.0
+    ],
+    "rating_trend": "stable",
+    "experience_level": "novice"
+  },
   "Dave Youssef": {
     "name": "Dave Youssef",
     "matches": [
+      {
+        "opponent": "Patrick Freed",
+        "player_team": "\"Because 7 8 9\"",
+        "opponent_team": "Alpha Sheep",
+        "player_hcp": 5,
+        "opponent_hcp": 6,
+        "player_score": 4,
+        "opponent_score": 7,
+        "win": false,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Patrick Freed",
+        "player_team": "\"Because 7 8 9\"",
+        "opponent_team": "Alpha Sheep",
+        "player_hcp": 5,
+        "opponent_hcp": 6,
+        "player_score": 4,
+        "opponent_score": 7,
+        "win": false,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
       {
         "opponent": "Joseph Kleinman",
         "player_team": "\"Because 7 8 9\"",
@@ -130791,26 +131171,26 @@
       {
         "team": "\"Because 7 8 9\"",
         "handicap": 5,
-        "wins": 9,
-        "losses": 11,
-        "total": 20,
-        "win_percentage": "45.0%",
+        "wins": 13,
+        "losses": 18,
+        "total": 31,
+        "win_percentage": "41.9%",
         "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       }
     ],
-    "total_matches": 20,
-    "total_wins": 9,
-    "total_losses": 11,
-    "career_win_rate": 0.45,
+    "total_matches": 31,
+    "total_wins": 13,
+    "total_losses": 18,
+    "career_win_rate": 0.41935483870967744,
     "total_seasons": 1,
-    "unique_opponents": 2,
+    "unique_opponents": 3,
     "teams_played_for": [
       "\"Because 7 8 9\""
     ],
-    "recent_win_rate": 0.5,
-    "recent_form": "average",
+    "recent_win_rate": 0.3333333333333333,
+    "recent_form": "poor",
     "handicap_history": [
       [
         "Current",
@@ -130824,9 +131204,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 2,
-        "total": 4,
-        "win_rate": 0.5,
-        "unique_opponents": 2
+        "total": 6,
+        "win_rate": 0.3333333333333333,
+        "unique_opponents": 3
       },
       "vs_equal": {
         "wins": 0,
@@ -130842,6 +131222,12 @@
       }
     },
     "head_to_head": {
+      "Patrick Freed": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Joseph Kleinman": {
         "wins": 2,
         "losses": 0,
@@ -130858,27 +131244,29 @@
     "seasonal_performance": {
       "Current_2025": {
         "wins": 2,
-        "total": 4,
-        "win_rate": 0.5,
+        "total": 6,
+        "win_rate": 0.3333333333333333,
         "handicap": 5,
         "team": "\"Because 7 8 9\"",
-        "official_record": "9-11"
+        "official_record": "13-18"
       }
     },
     "team_performance": {
       "\"Because 7 8 9\"": {
         "wins": 2,
-        "total": 4,
-        "win_rate": 0.5
+        "total": 6,
+        "win_rate": 0.3333333333333333
       }
     },
-    "elo_rating": 1480.0,
+    "elo_rating": 1403.741935483871,
     "rating_history": [
-      1480.0,
-      1512.0,
-      1544.0,
-      1512.0,
-      1480.0
+      1467.741935483871,
+      1435.741935483871,
+      1403.741935483871,
+      1435.741935483871,
+      1467.741935483871,
+      1435.741935483871,
+      1403.741935483871
     ],
     "rating_trend": "stable",
     "experience_level": "intermediate"
@@ -131111,6 +131499,162 @@
     "rating_trend": "stable",
     "experience_level": "intermediate"
   },
+  "Raiden Worley": {
+    "name": "Raiden Worley",
+    "matches": [
+      {
+        "opponent": "Zakaria Chakrani",
+        "player_team": "Alpha Sheep",
+        "opponent_team": "\"Because 7 8 9\"",
+        "player_hcp": 4,
+        "opponent_hcp": 4,
+        "player_score": 1,
+        "opponent_score": 5,
+        "win": false,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Zakaria Chakrani",
+        "player_team": "Alpha Sheep",
+        "opponent_team": "\"Because 7 8 9\"",
+        "player_hcp": 4,
+        "opponent_hcp": 4,
+        "player_score": 1,
+        "opponent_score": 5,
+        "win": false,
+        "date": "June 11th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Kristie Lim",
+        "player_team": "Alpha Sheep",
+        "opponent_team": "Pocketeers",
+        "player_hcp": 4,
+        "opponent_hcp": 4,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "May 28th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Kristie Lim",
+        "player_team": "Alpha Sheep",
+        "opponent_team": "Pocketeers",
+        "player_hcp": 4,
+        "opponent_hcp": 4,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "May 28th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      }
+    ],
+    "stats": [
+      {
+        "team": "Alpha Sheep",
+        "handicap": 4,
+        "wins": 4,
+        "losses": 9,
+        "total": 13,
+        "win_percentage": "30.8%",
+        "division": "Caras Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 13,
+    "total_wins": 4,
+    "total_losses": 9,
+    "career_win_rate": 0.3076923076923077,
+    "total_seasons": 1,
+    "unique_opponents": 2,
+    "teams_played_for": [
+      "Alpha Sheep"
+    ],
+    "recent_win_rate": 0.0,
+    "recent_form": "poor",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        4
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 4,
+    "handicap_changed_recently": false,
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 4,
+        "win_rate": 0.0,
+        "unique_opponents": 2
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      }
+    },
+    "head_to_head": {
+      "Zakaria Chakrani": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
+      "Kristie Lim": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 4,
+        "win_rate": 0.0,
+        "handicap": 4,
+        "team": "Alpha Sheep",
+        "official_record": "4-9"
+      }
+    },
+    "team_performance": {
+      "Alpha Sheep": {
+        "wins": 0,
+        "total": 4,
+        "win_rate": 0.0
+      }
+    },
+    "elo_rating": 1295.076923076923,
+    "rating_history": [
+      1423.076923076923,
+      1391.076923076923,
+      1359.076923076923,
+      1327.076923076923,
+      1295.076923076923
+    ],
+    "rating_trend": "stable",
+    "experience_level": "novice"
+  },
   "Colby Tresness": {
     "name": "Colby Tresness",
     "matches": [
@@ -131303,126 +131847,6 @@
     "rating_trend": "stable",
     "experience_level": "intermediate"
   },
-  "Khalid Suliman": {
-    "name": "Khalid Suliman",
-    "matches": [
-      {
-        "opponent": "Spencer Berkman",
-        "player_team": "I'm Chalkin' Over Here",
-        "opponent_team": "Perfect Rack",
-        "player_hcp": 4,
-        "opponent_hcp": 5,
-        "player_score": 3,
-        "opponent_score": 5,
-        "win": false,
-        "date": "June 11th",
-        "season_name": "Current",
-        "season_year": 2025,
-        "season_id": "239"
-      },
-      {
-        "opponent": "Spencer Berkman",
-        "player_team": "I'm Chalkin' Over Here",
-        "opponent_team": "Perfect Rack",
-        "player_hcp": 4,
-        "opponent_hcp": 5,
-        "player_score": 3,
-        "opponent_score": 5,
-        "win": false,
-        "date": "June 11th",
-        "season_name": "Current",
-        "season_year": 2025,
-        "season_id": "239"
-      }
-    ],
-    "stats": [
-      {
-        "team": "I'm Chalkin' Over Here",
-        "handicap": 4,
-        "wins": 3,
-        "losses": 5,
-        "total": 8,
-        "win_percentage": "37.5%",
-        "division": "Greenleaf Division",
-        "season_name": "Current",
-        "season_year": 2025
-      }
-    ],
-    "total_matches": 8,
-    "total_wins": 3,
-    "total_losses": 5,
-    "career_win_rate": 0.375,
-    "total_seasons": 1,
-    "unique_opponents": 1,
-    "teams_played_for": [
-      "I'm Chalkin' Over Here"
-    ],
-    "recent_win_rate": 0.0,
-    "recent_form": "poor",
-    "handicap_history": [
-      [
-        "Current",
-        2025,
-        4
-      ]
-    ],
-    "handicap_trend": "stable",
-    "current_handicap": 4,
-    "handicap_changed_recently": false,
-    "handicap_performance": {
-      "vs_higher": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0,
-        "unique_opponents": 1
-      },
-      "vs_equal": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      },
-      "vs_lower": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      }
-    },
-    "head_to_head": {
-      "Spencer Berkman": {
-        "wins": 0,
-        "losses": 2,
-        "total": 2,
-        "win_rate": 0.0
-      }
-    },
-    "seasonal_performance": {
-      "Current_2025": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0,
-        "handicap": 4,
-        "team": "I'm Chalkin' Over Here",
-        "official_record": "3-5"
-      }
-    },
-    "team_performance": {
-      "I'm Chalkin' Over Here": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0
-      }
-    },
-    "elo_rating": 1386.0,
-    "rating_history": [
-      1450.0,
-      1418.0,
-      1386.0
-    ],
-    "rating_trend": "stable",
-    "experience_level": "novice"
-  },
   "Spencer Campbell": {
     "name": "Spencer Campbell",
     "matches": [
@@ -131558,126 +131982,6 @@
     ],
     "rating_trend": "stable",
     "experience_level": "intermediate"
-  },
-  "Raiden Worley": {
-    "name": "Raiden Worley",
-    "matches": [
-      {
-        "opponent": "Kristie Lim",
-        "player_team": "Alpha Sheep",
-        "opponent_team": "Pocketeers",
-        "player_hcp": 4,
-        "opponent_hcp": 4,
-        "player_score": 3,
-        "opponent_score": 4,
-        "win": false,
-        "date": "May 28th",
-        "season_name": "Current",
-        "season_year": 2025,
-        "season_id": "239"
-      },
-      {
-        "opponent": "Kristie Lim",
-        "player_team": "Alpha Sheep",
-        "opponent_team": "Pocketeers",
-        "player_hcp": 4,
-        "opponent_hcp": 4,
-        "player_score": 3,
-        "opponent_score": 4,
-        "win": false,
-        "date": "May 28th",
-        "season_name": "Current",
-        "season_year": 2025,
-        "season_id": "239"
-      }
-    ],
-    "stats": [
-      {
-        "team": "Alpha Sheep",
-        "handicap": 4,
-        "wins": 3,
-        "losses": 4,
-        "total": 7,
-        "win_percentage": "42.9%",
-        "division": "Caras Division",
-        "season_name": "Current",
-        "season_year": 2025
-      }
-    ],
-    "total_matches": 7,
-    "total_wins": 3,
-    "total_losses": 4,
-    "career_win_rate": 0.42857142857142855,
-    "total_seasons": 1,
-    "unique_opponents": 1,
-    "teams_played_for": [
-      "Alpha Sheep"
-    ],
-    "recent_win_rate": 0.0,
-    "recent_form": "poor",
-    "handicap_history": [
-      [
-        "Current",
-        2025,
-        4
-      ]
-    ],
-    "handicap_trend": "stable",
-    "current_handicap": 4,
-    "handicap_changed_recently": false,
-    "handicap_performance": {
-      "vs_higher": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      },
-      "vs_equal": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0,
-        "unique_opponents": 1
-      },
-      "vs_lower": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      }
-    },
-    "head_to_head": {
-      "Kristie Lim": {
-        "wins": 0,
-        "losses": 2,
-        "total": 2,
-        "win_rate": 0.0
-      }
-    },
-    "seasonal_performance": {
-      "Current_2025": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0,
-        "handicap": 4,
-        "team": "Alpha Sheep",
-        "official_record": "3-4"
-      }
-    },
-    "team_performance": {
-      "Alpha Sheep": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0
-      }
-    },
-    "elo_rating": 1407.4285714285713,
-    "rating_history": [
-      1471.4285714285713,
-      1439.4285714285713,
-      1407.4285714285713
-    ],
-    "rating_trend": "stable",
-    "experience_level": "novice"
   },
   "Jonah Yang": {
     "name": "Jonah Yang",
