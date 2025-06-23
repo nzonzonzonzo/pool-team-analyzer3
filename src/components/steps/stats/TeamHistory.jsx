@@ -214,16 +214,16 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
                   </span>
                 </div>
                 
-                <div className="overflow-x-auto">
-  <table>
+                <div className="overflow-x-auto table-container" style={{contain: 'layout', minWidth:'470'}}>
+  <table className="w-full border-collapse">
     <thead>
       <tr>
-        <th className="text-left">Player</th>
-        <th className="text-center">HCP</th>
-        <th className="text-center">Games</th>
-        <th className="text-left">Opponent</th>
-        <th className="text-center">HCP</th>
-        <th className="text-center">Games</th>
+        <th className="text-left table-cell-padding">Player</th>
+        <th className="text-center table-cell-padding">HCP</th>
+        <th className="text-center table-cell-padding">Games</th>
+        <th className="text-left table-cell-padding">Opponent</th>
+        <th className="text-center table-cell-padding">HCP</th>
+        <th className="text-center table-cell-padding">Games</th>
       </tr>
     </thead>
     <tbody>
@@ -232,37 +232,37 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
           key={index} 
           className={match.won ? 'bg-green-50' : 'bg-red-50'}
         >
-          <td className="font-medium">
+          <td className="font-medium table-cell-text-small">
             {formatName(match.player)}
           </td>
-          <td className="text-center">{match.playerHCP}</td>
-          <td className="text-center font-semibold">
+          <td className="text-center table-cell-text-small">{match.playerHCP}</td>
+          <td className="text-center font-semibold table-cell-text-small">
             {match.playerScore}
           </td>
-          <td className="font-medium">
+          <td className="font-medium table-cell-text-small">
             {formatName(match.opponentPlayer)}
           </td>
-          <td className="text-center">{match.opponentHCP}</td>
-          <td className="text-center font-semibold">
+          <td className="text-center table-cell-text-small">{match.opponentHCP}</td>
+          <td className="text-center font-semibold table-cell-text-small">
             {match.opponentScore}
           </td>
         </tr>
       ))}
       {/* Totals Row */}
       <tr className="bg-neutral-100 border-t-2 border-neutral-300">
-        <td className="text-neutral-700" colSpan="2">
+        <td className="text-neutral-700 font-semibold table-cell-text" colSpan="2">
           TOTAL
         </td>
         <td className="text-center text-neutral-900">
           {calculateTotals(matches).totalPlayerGames}
         </td>
-        <td className="text-neutral-700">
+        <td className="text-neutral-700 font-semibold table-cell-text">
           TOTAL
         </td>
         <td className="text-center">
           {/* Empty cell for opponent HCP column */}
         </td>
-        <td className="text-center text-neutral-900">
+        <td className="text-center text-neutral-900 font-semibold table-cell-text">
           {calculateTotals(matches).totalOpponentGames}
         </td>
       </tr>

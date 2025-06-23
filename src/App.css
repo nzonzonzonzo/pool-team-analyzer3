@@ -1904,6 +1904,15 @@ div[class*="cursor-pointer"].animation-complete {
   transition: all 0.3s;
 }
 
+td.table-mobile-only {
+  display: table-cell !important;
+  transition: all 0.3s;
+}
+th.table-mobile-only {
+  display: table-cell !important;
+  transition: all 0.3s;
+}
+
 .table-desktop-only {
   display: none !important;
   transition: all 0.3s;
@@ -1945,6 +1954,20 @@ div[class*="cursor-pointer"].animation-complete {
     display: table-cell !important;
     transition: all 0.3s;
   }
+  td.table-mobile-only {
+    display: none !important;
+    transition: all 0.3s;
+  }
+
+  th.table-desktop-only {
+      display: table-cell !important;
+      transition: all 0.3s;
+    }
+
+  th.table-mobile-only {
+      display: none !important;
+      transition: all 0.3s;
+    }
   
   /* For flex containers inside table cells */
   .table-desktop-only.flex {
@@ -1987,6 +2010,16 @@ div[class*="cursor-pointer"].animation-complete {
     
     .table-desktop-only.flex {
       display: flex !important;
+    }
+
+    th.table-desktop-only {
+      display: none !important;
+      transition: all 0.3s;
+    }
+
+    th.table-mobile-only {
+      display: table-cell !important;
+      transition: all 0.3s;
     }
   }
 }
