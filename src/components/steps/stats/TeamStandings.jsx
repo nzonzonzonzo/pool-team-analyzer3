@@ -270,11 +270,12 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                 </div>
               </div>
             )}
-            <div className="overflow-x-auto" style={{contain: 'layout'}}>
-            <table className="w-full" >
+
+            <div className="overflow-x-auto" style={{paddingBottom:'30px', maxHeight: '60vh', overflowY: 'auto', contain: 'layout'}}>
+              <table className="w-full" >
                 <thead className="bg-neutral-50 border-b border-neutral-200">
                   <tr>
-                    <th className="px-4 py-3 text-left text-xs font-medium text-neutral-500 uppercase tracking-wider">
+                    <th /*className="px-4 py-3 text-left text-xs font-medium text-neutral-500 uppercase tracking-wider"*/ style={{position:'sticky', top:'0px'}}>
                       Rank
                     </th>
                     <th className="px-4 py-3 text-left text-xs font-medium text-neutral-500 uppercase tracking-wider">
@@ -299,10 +300,6 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                     )}
                   </tr>
                 </thead>
-              </table>
-            </div>
-            <div className="overflow-x-auto" style={{paddingBottom:'30px', maxHeight: '60vh', overflowY: 'auto', contain: 'layout'}}>
-              <table className="w-full" >
                 <tbody className="bg-white divide-y divide-neutral-200">
                   {dataToRender[division].map((team, index) => (
                     <React.Fragment key={`${team.name}-${showCareer ? 'career' : 'current'}`}>
