@@ -1873,7 +1873,9 @@ div[class*="cursor-pointer"].animation-complete {
 }
 
 .table-cell-padding {
-  padding: 0.5rem; /* 8px - narrow container */
+  padding-top: 0.5rem; /* 8px - narrow container */
+  padding-left: 0.1rem; /* 8px - narrow container */
+  padding-right: 0.1rem; /* 8px - narrow container */
   transition: all 0.3s;
 }
 
@@ -1934,7 +1936,9 @@ th.table-mobile-only {
   }
   
   .table-cell-padding {
-    padding: 0.75rem; /* 12px - wide container */
+      padding-top: 0.75rem; /* 8px - narrow container */
+  padding-left: 0.4rem; /* 8px - narrow container */
+  padding-right: 0.4rem; /* 8px - narrow container */
     transition: all 0.3s;
   }
   
@@ -2026,6 +2030,20 @@ th.table-mobile-only {
 
 /* Additional utility classes that were in the original */
 .mx-auto { margin-left: auto; margin-right: auto; }
+/* Negative margin utilities */
+.-mx-1 { margin-left: -0.25rem; margin-right: -0.25rem; }
+.-mx-2 { margin-left: -0.5rem; margin-right: -0.5rem; }
+.-mx-3 { margin-left: -0.75rem; margin-right: -0.75rem; }
+.-mx-4 { margin-left: -1rem; margin-right: -1rem; }
+.-mx-6 { margin-left: -1.5rem; margin-right: -1.5rem; }
+.-mx-8 { margin-left: -2rem; margin-right: -2rem; }
+
+/* Responsive negative margins for mobile/desktop */
+@media (min-width: 555px) {
+  .md\:mx-0 { margin-left: 0; margin-right: 0; }
+  .md\:mx-auto { margin-left: auto; margin-right: auto; }
+}
+
 .p-4 { padding: 1rem; }
 .p-8 { padding: 2rem; }
 .p-2 { padding: 0.5rem; }
