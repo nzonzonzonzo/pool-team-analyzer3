@@ -288,9 +288,10 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                       Players
                     </th>
                     <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase tracking-wider table-cell-padding">
-                      Wins
+                      <div className="table-desktop-only"> Wins </div>
+                      <div className="table-mobile-only"> Record </div>
                     </th>
-                    <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase tracking-wider table-cell-padding">
+                    <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase tracking-wider table-cell-padding table-desktop-only">
                       Losses
                     </th>
                     <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase tracking-wider table-cell-padding">
@@ -322,9 +323,10 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                           {team.playerCount}
                         </td>
                         <td className="px-4 py-3 text-center font-medium text-green-600 table-cell-text-small table-cell-padding">
-                          {team.teamWins}
+                          <div className="table-desktop-only"> {team.teamWins} </div>
+                          <div className="table-mobile-only"> {team.teamWins} - {team.teamLosses} </div>
                         </td>
-                        <td className="px-4 py-3 text-center font-medium text-red-600 table-cell-text-small table-cell-padding">
+                        <td className="px-4 py-3 text-center font-medium text-red-600 table-cell-text-small table-cell-padding table-desktop-only">
                           {team.teamLosses}
                         </td>
                         <td className="px-4 py-3 text-center font-semibold text-neutral-900 table-cell-text-small table-cell-padding">
