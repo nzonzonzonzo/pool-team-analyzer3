@@ -200,7 +200,7 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
       </div>
 
       {selectedTeam && teamHistory.length > 0 && (
-        <div className="container max-w-3xl mx-auto">
+        <div className="-mx-8 md:mx-0" style={{paddingBottom:'30px', maxHeight: '60vh', overflowY: 'auto', contain: 'layout'}}>
          {/* <h3 className="text-center">{selectedTeam}</h3>*/}
           <div className="space-y-6">
             {groupMatchesByDate(teamHistory).map(({ date, opponent, matches }) => (
@@ -214,15 +214,15 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
                   </span>
                 </div>
                 
-                <div className="overflow-x-auto table-container" style={{contain: 'layout', minWidth:'470'}}>
+                <div className="overflow-x-auto table-container schedule-table" style={{contain: 'layout'}}>
   <table className="w-full border-collapse">
     <thead>
       <tr>
         <th className="text-left table-cell-padding">Player</th>
-        <th className="text-center table-cell-padding">HCP</th>
+        <th className="text-center table-cell-padding table-desktop-only">HCP</th>
         <th className="text-center table-cell-padding">Games</th>
         <th className="text-left table-cell-padding">Opponent</th>
-        <th className="text-center table-cell-padding">HCP</th>
+        <th className="text-center table-cell-padding table-desktop-only">HCP</th>
         <th className="text-center table-cell-padding">Games</th>
       </tr>
     </thead>
@@ -233,16 +233,18 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
           className={match.won ? 'bg-green-50' : 'bg-red-50'}
         >
           <td className="font-medium table-cell-text-small">
-            {formatName(match.player)}
+            <div className="table-desktop-only"> {formatName(match.player)} </div>
+            <div className="table-mobile-only"> {formatName(match.player)} ({match.playerHCP}) </div>
           </td>
-          <td className="text-center table-cell-text-small">{match.playerHCP}</td>
+          <td className="text-center table-cell-text-small table-desktop-only">{match.playerHCP}</td>
           <td className="text-center font-semibold table-cell-text-small">
             {match.playerScore}
           </td>
           <td className="font-medium table-cell-text-small">
-            {formatName(match.opponentPlayer)}
+            <div className="table-desktop-only"> {formatName(match.opponentPlayer)}</div>
+            <div className="table-mobile-only"> {formatName(match.opponentPlayer)} ({match.opponentHCP})</div>
           </td>
-          <td className="text-center table-cell-text-small">{match.opponentHCP}</td>
+          <td className="text-center table-cell-text-small table-desktop-only">{match.opponentHCP}</td>
           <td className="text-center font-semibold table-cell-text-small">
             {match.opponentScore}
           </td>
@@ -250,16 +252,19 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
       ))}
       {/* Totals Row */}
       <tr className="bg-neutral-100 border-t-2 border-neutral-300">
-        <td className="text-neutral-700 font-semibold table-cell-text" colSpan="2">
+        <td className="text-neutral-700 font-semibold table-cell-text">
           TOTAL
         </td>
-        <td className="text-center text-neutral-900">
+        <td className="text-center table-desktop-only">
+          {/* Empty cell for opponent HCP column */}
+        </td>
+        <td className="text-center text-neutral-900  font-semibold table-cell-text">
           {calculateTotals(matches).totalPlayerGames}
         </td>
         <td className="text-neutral-700 font-semibold table-cell-text">
           TOTAL
         </td>
-        <td className="text-center">
+        <td className="text-center table-desktop-only">
           {/* Empty cell for opponent HCP column */}
         </td>
         <td className="text-center text-neutral-900 font-semibold table-cell-text">
