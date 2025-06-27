@@ -573,7 +573,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
   };
 
   return (
-    <div className="">
+    <div className="p-4">
       {/* Season Info */}
       
       <div className="flex justify-between table-container -mx-4 md:mx-0">
@@ -581,7 +581,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
       <div className="grid-simple grid-cols-1 md-grid-cols-2" style={{justifyItems:'left'}}>
      
         {/* Divisions Toggle */}
-        <div className="flex items-center justify-between gap-4 space-x-4">
+        <div className="flex items-center">
           <div className="flex items-center text-right">
             <span className="text-sm text-neutral-600">Divisions &nbsp;&nbsp;</span>
             <AvailabilityToggle
@@ -592,8 +592,8 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
         </div>
 
         {/* Teams Toggle */}
-        <div className="flex items-center space-x-4">
-          <div className="flex items-center gap-3 text-right">
+        <div className="flex items-center">
+          <div className="flex items-center text-right">
             <span className="text-sm text-neutral-600">Teams &nbsp;&nbsp;</span>
             <AvailabilityToggle
               isAvailable={showTeams} 
