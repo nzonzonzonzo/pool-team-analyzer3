@@ -576,7 +576,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     <div className="container mx-auto p-4">
       {/* Season Info */}
       
-      <div className="mx-auto p-4 flex justify-between schedule-table table-container -mx-4 .md\:mx-0">
+      <div className="mx-auto p-4 flex justify-between schedule-table table-container -mx-8 md:mx-0">
               {/* Filters */}
       <div className="grid grid-cols-1 md-grid-cols-2" style={{justifyItems:'left'}}>
       {/*<span className="mb-6 flex flex-wrap gap-4 items-center justify-center">*/}
