@@ -1762,9 +1762,9 @@ div[class*="cursor-pointer"].animation-complete {
 
 /* RESPONSIVE GRID CLASSES */
 /* Mobile first - 1 column by default */
-.grid-cols-1 { 
+/*.grid-cols-1 { 
   grid-template-columns: repeat(1, minmax(0, 1fr)); 
-}
+}*/
 
 /* Tablet and up - 2 columns */
 @media (min-width: 768px) {
