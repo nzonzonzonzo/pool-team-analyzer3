@@ -271,7 +271,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
               </div>
             )}
 
-            <div className="overflow-x-auto table-container" style={{paddingBottom:'5vh', overflowY: 'auto', contain: 'layout'}}>
+            <div className="overflow-x-auto table-container" style={{paddingBottom:'20px', overflowY: 'auto', contain: 'layout'}}>
               <table className="w-full">
                 <thead className="bg-neutral-50 border-b border-neutral-200">
                   <tr>
