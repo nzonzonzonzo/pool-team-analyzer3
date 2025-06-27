@@ -573,7 +573,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
   };
 
   return (
-    <div className="container p-4">
+    <div className="">
       {/* Season Info */}
       
       <div className="flex justify-between table-container -mx-4 md:mx-0">
