@@ -2104,8 +2104,8 @@ th.table-mobile-only {
 .space-y-6 > * + * {margin-top: 2rem}
 .justify-center { justify-content: center; }
 .justify-between { justify-content: space-between; }
-.items-center { align-items: safe flex-end; }
-.items-end-safe { align-items: center; }
+.items-end-safe  { align-items: safe flex-end; }
+.items-center { align-items: center; }
 .overflow-x-auto { overflow-x: auto; }
 .overflow-y-auto { overflow-y: auto; }
 .overflow-hidden { overflow: hidden; }
