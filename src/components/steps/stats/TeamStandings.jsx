@@ -361,7 +361,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                                   View Team History
                                 </button>
                               </div>
-                              <div className="overflow-hidden schedule-table -mx-2 md:mx-0" style={{contain: 'layout', alignItems:'center'}}>
+                              <div className="overflow-hidden schedule-table -mx-2 md:mx-0" style={{ alignItems:'center'}}>
                                 <table className="w-full text-xs"  style={{width:'99.5%'}}>
                                   <thead className="bg-neutral-25 border-b border-neutral-100">
                                     <tr>
@@ -460,7 +460,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     const divisions = Object.keys(dataToRender).sort();
 
     return (
-      <div className="overflow-x-auto -mx-4 md:mx-0" style={{maxHeight: '60rem', overflowY: 'auto', contain: 'layout', minWidth:'200px'}}>
+      <div className="overflow-x-auto -mx-4 md:mx-0" style={{maxHeight: '60rem', overflowY: 'auto', minWidth:'200px'}}>
         {divisions.map(division => (
           <div key={division} className="bg-white border border-neutral-200 rounded-lg shadow-sm overflow-hidden">
             {showDivisions && (
@@ -475,7 +475,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
               </div>
             )}
             
-            <div className="overflow-x-auto table-container schedule-table" style={{paddingBottom:'20px', overflowY: 'auto', contain: 'layout'}}>
+            <div className="overflow-x-auto table-container schedule-table" style={{paddingBottom:'20px', overflowY: 'auto'}}>
               <table className="w-full">
                 <thead className="bg-neutral-50 border-b border-neutral-200">
                   <tr>

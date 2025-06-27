@@ -214,7 +214,7 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
                   </div>
                 </div>
                 
-                <div className="overflow-x-auto table-container schedule-table" style={{contain: 'layout'}}>
+                <div className="overflow-x-auto table-container schedule-table">
                   <table className="w-full border-collapse">
                     <thead>
                       <tr>
