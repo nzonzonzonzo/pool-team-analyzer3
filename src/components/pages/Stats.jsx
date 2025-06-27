@@ -244,7 +244,7 @@ const Stats = () => {
   }
 
   return (
-    <div /*className="container"*/>
+    <div className="container">
       <div className="app-title">League Statistics</div>
       
       <div className="relative">
