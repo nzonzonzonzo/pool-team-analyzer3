@@ -244,8 +244,8 @@ const Stats = () => {
   }
 
   return (
-    <div className="container">
-      <div className="app-title mb-8">League Statistics</div>
+    <div /*className="container"*/>
+      <div className="app-title">League Statistics</div>
       
       <div className="relative">
         <div className={`transition-transform duration-300 ease-in-out`}>

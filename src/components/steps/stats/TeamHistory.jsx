@@ -184,96 +184,70 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
 
   return (
     <div className="transition-all duration-300">
-      <div className="mb-6">
-        <div className="p-6 border rounded-lg mb-6 mx-auto" style={{ maxWidth: '50rem', backgroundColor: 'var(--card-bg)' }}>
+      <div>
+        <div className="mx-auto schedule-table table-container" style={{ maxWidth: '50rem', backgroundColor: 'var(--card-bg)' }}>
           <div className="text-right" style={{justifyItems:'right'}}>
              <div className="flex items-center gap-3 text-right">
-            <span className="text-sm text-neutral-600">Current Season &nbsp;&nbsp;</span>
+            <span className="text-sm text-neutral-600"><div className="table-desktop-only"> Current Season &nbsp;&nbsp;</div><div className="table-mobile-only">Season/Career</div></span>
             <AvailabilityToggle
               isAvailable={showAllTime} 
               onChange={() => setShowAllTime(!showAllTime)}
             />
-            <span className="text-sm text-neutral-600">&nbsp;&nbsp;&nbsp;All Time</span>
+            <span className="text-sm text-neutral-600 table-desktop-only">&nbsp;&nbsp;&nbsp;All Time</span>
           </div>
           </div>
         </div>
       </div>
 
       {selectedTeam && teamHistory.length > 0 && (
-        <div className="-mx-8 md:mx-0" style={{paddingBottom:'30px', maxHeight: '60vh', overflowY: 'auto', contain: 'layout'}}>
+        <div className="-mx-8 md:mx-0" style={{paddingBottom:'10vh', maxHeight: '65vh', overflowY: 'auto', contain: 'layout'}}>
          {/* <h3 className="text-center">{selectedTeam}</h3>*/}
-          <div className="space-y-6">
+          <div>
             {groupMatchesByDate(teamHistory).map(({ date, opponent, matches }) => (
-              <div key={`${date}-${opponent}`} className="rounded-lg border border-neutral-200 overflow-hidden shadow">
-                <div className="bg-neutral-100 px-4 py-3 border-b border-neutral-200 flex justify-between">
-                  <span className="font-semibold text-neutral-800">
+              <div key={`${date}-${opponent}`} className="border-neutral-200 overflow-hidden shadow" style={{paddingTop:'5vh'}}>
+                <div className="bg-neutral-100">
+                  <div className="text-neutral-800">
+                    {formatDateWithYear(date)} 
+                  </div>
+                  <div className="font-semibold text-neutral-800 text-left md:text-right">
                     {opponent}
-                  </span>
-                  <span className="font-semibold text-neutral-800">
-                    {formatDateWithYear(date)}
-                  </span>
+                  </div>
                 </div>
                 
                 <div className="overflow-x-auto table-container schedule-table" style={{contain: 'layout'}}>
-  <table className="w-full border-collapse">
-    <thead>
-      <tr>
-        <th className="text-left table-cell-padding">Player</th>
-        <th className="text-center table-cell-padding table-desktop-only">HCP</th>
-        <th className="text-center table-cell-padding">Games</th>
-        <th className="text-left table-cell-padding">Opponent</th>
-        <th className="text-center table-cell-padding table-desktop-only">HCP</th>
-        <th className="text-center table-cell-padding">Games</th>
-      </tr>
-    </thead>
-    <tbody>
-      {matches.map((match, index) => (
-        <tr 
-          key={index} 
-          className={match.won ? 'bg-green-50' : 'bg-red-50'}
-        >
-          <td className="font-medium table-cell-text-small">
-            <div className="table-desktop-only"> {formatName(match.player)} </div>
-            <div className="table-mobile-only"> {formatName(match.player)} ({match.playerHCP}) </div>
-          </td>
-          <td className="text-center table-cell-text-small table-desktop-only">{match.playerHCP}</td>
-          <td className="text-center font-semibold table-cell-text-small">
-            {match.playerScore}
-          </td>
-          <td className="font-medium table-cell-text-small">
-            <div className="table-desktop-only"> {formatName(match.opponentPlayer)}</div>
-            <div className="table-mobile-only"> {formatName(match.opponentPlayer)} ({match.opponentHCP})</div>
-          </td>
-          <td className="text-center table-cell-text-small table-desktop-only">{match.opponentHCP}</td>
-          <td className="text-center font-semibold table-cell-text-small">
-            {match.opponentScore}
-          </td>
-        </tr>
-      ))}
-      {/* Totals Row */}
-      <tr className="bg-neutral-100 border-t-2 border-neutral-300">
-        <td className="text-neutral-700 font-semibold table-cell-text">
-          TOTAL
-        </td>
-        <td className="text-center table-desktop-only">
-          {/* Empty cell for opponent HCP column */}
-        </td>
-        <td className="text-center text-neutral-900  font-semibold table-cell-text">
-          {calculateTotals(matches).totalPlayerGames}
-        </td>
-        <td className="text-neutral-700 font-semibold table-cell-text">
-          TOTAL
-        </td>
-        <td className="text-center table-desktop-only">
-          {/* Empty cell for opponent HCP column */}
-        </td>
-        <td className="text-center text-neutral-900 font-semibold table-cell-text">
-          {calculateTotals(matches).totalOpponentGames}
-        </td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+                  <table className="w-full border-collapse">
+                    <thead>
+                      <tr>
+                        <th className="text-left md" style={{width:'50%'}}>Lineup</th>
+                        <th className="text-right " style={{width:'30%'}}>Score</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {matches.map((match, index) => (
+                        <tr 
+                          key={index} 
+                          className={match.won ? 'bg-green-50' : 'bg-red-50'}
+                        >
+                          <td className="font-medium table-cell-text-small">
+                            {formatName(match.player)} ({match.playerHCP}) vs. {formatName(match.opponentPlayer)} ({match.opponentHCP})
+                          </td>
+                          <td className="text-right font-semibold table-cell-text-small">
+                            {match.playerScore} - {match.opponentScore}
+                          </td>
+                        </tr>
+                      ))}
+                      {/* Totals Row */}
+                      <tr className="bg-neutral-100 border-t-2 border-neutral-300">
+                        <td className="text-neutral-700 font-medium table-cell-text">
+                          TOTAL
+                        </td>
+                        <td className="text-right text-neutral-900 font-medium table-cell-text">
+                          {calculateTotals(matches).totalPlayerGames} - {calculateTotals(matches).totalOpponentGames}
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
               </div>
             ))}
           </div>
