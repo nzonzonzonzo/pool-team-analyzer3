@@ -256,7 +256,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     const divisions = Object.keys(dataToRender).sort();
 
     return (
-      <div className="overflow-x-auto -mx-4 md:mx-0" style={{maxHeight: '65vh', overflowY: 'auto', contain: 'layout', minWidth:'200px'}}>
+      <div className="overflow-x-auto -mx-4 md:mx-0" style={{maxHeight: '60vh'}}>
         {divisions.map(division => (
           <div key={division} className="bg-white rounded-lg shadow-sm border border-neutral-200 overflow-hidden">
             {showDivisions && (
@@ -460,7 +460,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     const divisions = Object.keys(dataToRender).sort();
 
     return (
-      <div className="overflow-x-auto -mx-4 md:mx-0" style={{maxHeight: '65vh', overflowY: 'auto', contain: 'layout', minWidth:'200px'}}>
+      <div className="overflow-x-auto -mx-4 md:mx-0" style={{maxHeight: '60vh', overflowY: 'auto', contain: 'layout', minWidth:'200px'}}>
         {divisions.map(division => (
           <div key={division} className="bg-white border border-neutral-200 rounded-lg shadow-sm overflow-hidden">
             {showDivisions && (
@@ -573,10 +573,10 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
   };
 
   return (
-    <div className="container mx-auto p-4">
+    <div className="container p-4">
       {/* Season Info */}
       
-      <div className="mx-auto p-4 flex justify-between schedule-table table-container -mx-8 md:mx-0">
+      <div className="p-4 flex justify-between schedule-table table-container -mx-8 md:mx-0">
               {/* Filters */}
       <div className="grid grid-cols-1 md-grid-cols-2" style={{justifyItems:'left'}}>
       {/*<span className="mb-6 flex flex-wrap gap-4 items-center justify-center">*/}
