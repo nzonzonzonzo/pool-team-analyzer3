@@ -460,7 +460,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     const divisions = Object.keys(dataToRender).sort();
 
     return (
-      <div className="overflow-x-auto -mx-4 md:mx-0" style={{maxHeight: '60vh', overflowY: 'auto', contain: 'layout', minWidth:'200px'}}>
+      <div className="overflow-x-auto -mx-4 md:mx-0" style={{maxHeight: '60rem', overflowY: 'auto', contain: 'layout', minWidth:'200px'}}>
         {divisions.map(division => (
           <div key={division} className="bg-white border border-neutral-200 rounded-lg shadow-sm overflow-hidden">
             {showDivisions && (
