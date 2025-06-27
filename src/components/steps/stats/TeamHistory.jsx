@@ -200,7 +200,7 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
       </div>
 
       {selectedTeam && teamHistory.length > 0 && (
-        <div className="-mx-8 md:mx-0" style={{paddingBottom:'20px', maxHeight: '65vh', overflowY: 'auto', contain: 'layout'}}>
+        <div className="-mx-8 md:mx-0" style={{paddingBottom:'20px', overflowY: 'auto', contain: 'layout'}}>
          {/* <h3 className="text-center">{selectedTeam}</h3>*/}
           <div>
             {groupMatchesByDate(teamHistory).map(({ date, opponent, matches }) => (
