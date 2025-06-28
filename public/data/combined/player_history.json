@@ -41300,8 +41300,8 @@
     "total_seasons": 2,
     "unique_opponents": 16,
     "teams_played_for": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "recent_win_rate": 0.7,
     "recent_form": "excellent",
@@ -41796,8 +41796,8 @@
     "total_seasons": 2,
     "unique_opponents": 8,
     "teams_played_for": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -42312,8 +42312,8 @@
     "total_seasons": 2,
     "unique_opponents": 12,
     "teams_played_for": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -42830,8 +42830,8 @@
     "total_seasons": 2,
     "unique_opponents": 11,
     "teams_played_for": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -55471,6 +55471,34 @@
         "season_id": "239"
       },
       {
+        "opponent": "Derron Thomas",
+        "player_team": "Bank Run",
+        "opponent_team": "Better Call Sean",
+        "player_hcp": 5,
+        "opponent_hcp": 8,
+        "player_score": 7,
+        "opponent_score": 4,
+        "win": true,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Derron Thomas",
+        "player_team": "Bank Run",
+        "opponent_team": "Better Call Sean",
+        "player_hcp": 5,
+        "opponent_hcp": 8,
+        "player_score": 7,
+        "opponent_score": 4,
+        "win": true,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
         "opponent": "Danny Pensante",
         "player_team": "Bank Run",
         "opponent_team": "Pickpockets",
@@ -55643,10 +55671,10 @@
       {
         "team": "Bank Run",
         "handicap": 5,
-        "wins": 5,
-        "losses": 8,
-        "total": 13,
-        "win_percentage": "38.5%",
+        "wins": 12,
+        "losses": 12,
+        "total": 24,
+        "win_percentage": "50.0%",
         "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
@@ -55663,12 +55691,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 53,
-    "total_wins": 31,
-    "total_losses": 22,
-    "career_win_rate": 0.5849056603773585,
+    "total_matches": 64,
+    "total_wins": 38,
+    "total_losses": 26,
+    "career_win_rate": 0.59375,
     "total_seasons": 2,
-    "unique_opponents": 6,
+    "unique_opponents": 7,
     "teams_played_for": [
       "Bank Run"
     ],
@@ -55691,10 +55719,10 @@
     "handicap_changed_recently": false,
     "handicap_performance": {
       "vs_higher": {
-        "wins": 2,
-        "total": 4,
-        "win_rate": 0.5,
-        "unique_opponents": 2
+        "wins": 4,
+        "total": 6,
+        "win_rate": 0.6666666666666666,
+        "unique_opponents": 3
       },
       "vs_equal": {
         "wins": 2,
@@ -55715,6 +55743,12 @@
         "losses": 4,
         "total": 4,
         "win_rate": 0.0
+      },
+      "Derron Thomas": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
       },
       "Danny Pensante": {
         "wins": 0,
@@ -55749,12 +55783,12 @@
     },
     "seasonal_performance": {
       "Current_2025": {
-        "wins": 0,
-        "total": 4,
-        "win_rate": 0.0,
+        "wins": 2,
+        "total": 6,
+        "win_rate": 0.3333333333333333,
         "handicap": 5,
         "team": "Bank Run",
-        "official_record": "5-8"
+        "official_record": "12-12"
       },
       "Spring_2025": {
         "wins": 6,
@@ -55767,28 +55801,30 @@
     },
     "team_performance": {
       "Bank Run": {
-        "wins": 6,
-        "total": 14,
-        "win_rate": 0.42857142857142855
+        "wins": 8,
+        "total": 16,
+        "win_rate": 0.5
       }
     },
-    "elo_rating": 1469.9622641509434,
+    "elo_rating": 1537.5,
     "rating_history": [
-      1533.9622641509434,
-      1501.9622641509434,
-      1469.9622641509434,
-      1437.9622641509434,
-      1405.9622641509434,
-      1437.9622641509434,
-      1469.9622641509434,
-      1437.9622641509434,
-      1405.9622641509434,
-      1373.9622641509434,
-      1341.9622641509434,
-      1373.9622641509434,
-      1405.9622641509434,
-      1437.9622641509434,
-      1469.9622641509434
+      1537.5,
+      1505.5,
+      1473.5,
+      1505.5,
+      1537.5,
+      1505.5,
+      1473.5,
+      1505.5,
+      1537.5,
+      1505.5,
+      1473.5,
+      1441.5,
+      1409.5,
+      1441.5,
+      1473.5,
+      1505.5,
+      1537.5
     ],
     "rating_trend": "stable",
     "experience_level": "experienced"
@@ -67258,8 +67294,8 @@
     "total_seasons": 2,
     "unique_opponents": 10,
     "teams_played_for": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -75716,6 +75752,62 @@
         "season_id": "239"
       },
       {
+        "opponent": "Vishaal Kumar",
+        "player_team": "Bank Run",
+        "opponent_team": "Better Call Sean",
+        "player_hcp": 5,
+        "opponent_hcp": 3,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Henry Ovalle",
+        "player_team": "Bank Run",
+        "opponent_team": "Better Call Sean",
+        "player_hcp": 5,
+        "opponent_hcp": 3,
+        "player_score": 5,
+        "opponent_score": 4,
+        "win": true,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Vishaal Kumar",
+        "player_team": "Bank Run",
+        "opponent_team": "Better Call Sean",
+        "player_hcp": 5,
+        "opponent_hcp": 3,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Henry Ovalle",
+        "player_team": "Bank Run",
+        "opponent_team": "Better Call Sean",
+        "player_hcp": 5,
+        "opponent_hcp": 3,
+        "player_score": 5,
+        "opponent_score": 4,
+        "win": true,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
         "opponent": "Johnny Osorio",
         "player_team": "Bank Run",
         "opponent_team": "Pickpockets",
@@ -75944,10 +76036,10 @@
       {
         "team": "Bank Run",
         "handicap": 5,
-        "wins": 15,
-        "losses": 10,
-        "total": 25,
-        "win_percentage": "60.0%",
+        "wins": 24,
+        "losses": 17,
+        "total": 41,
+        "win_percentage": "58.5%",
         "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
@@ -75964,12 +76056,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 80,
-    "total_wins": 48,
-    "total_losses": 32,
-    "career_win_rate": 0.6,
+    "total_matches": 96,
+    "total_wins": 57,
+    "total_losses": 39,
+    "career_win_rate": 0.59375,
     "total_seasons": 2,
-    "unique_opponents": 9,
+    "unique_opponents": 11,
     "teams_played_for": [
       "Bank Run"
     ],
@@ -76004,14 +76096,26 @@
         "unique_opponents": 3
       },
       "vs_lower": {
-        "wins": 4,
-        "total": 6,
-        "win_rate": 0.6666666666666666,
-        "unique_opponents": 3
+        "wins": 8,
+        "total": 10,
+        "win_rate": 0.8,
+        "unique_opponents": 5
       }
     },
     "head_to_head": {
       "James Killen": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
+      "Vishaal Kumar": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
+      "Henry Ovalle": {
         "wins": 2,
         "losses": 0,
         "total": 2,
@@ -76068,12 +76172,12 @@
     },
     "seasonal_performance": {
       "Current_2025": {
-        "wins": 4,
-        "total": 6,
-        "win_rate": 0.6666666666666666,
+        "wins": 8,
+        "total": 10,
+        "win_rate": 0.8,
         "handicap": 5,
         "team": "Bank Run",
-        "official_record": "15-10"
+        "official_record": "24-17"
       },
       "Spring_2025": {
         "wins": 8,
@@ -76086,32 +76190,36 @@
     },
     "team_performance": {
       "Bank Run": {
-        "wins": 12,
-        "total": 18,
-        "win_rate": 0.6666666666666666
+        "wins": 16,
+        "total": 22,
+        "win_rate": 0.7272727272727273
       }
     },
-    "elo_rating": 1732.0,
+    "elo_rating": 1857.5,
     "rating_history": [
-      1540.0,
-      1572.0,
-      1604.0,
-      1572.0,
-      1540.0,
-      1572.0,
-      1604.0,
-      1636.0,
-      1668.0,
-      1700.0,
-      1732.0,
-      1764.0,
-      1796.0,
-      1764.0,
-      1732.0,
-      1764.0,
-      1796.0,
-      1764.0,
-      1732.0
+      1537.5,
+      1569.5,
+      1601.5,
+      1633.5,
+      1665.5,
+      1697.5,
+      1729.5,
+      1697.5,
+      1665.5,
+      1697.5,
+      1729.5,
+      1761.5,
+      1793.5,
+      1825.5,
+      1857.5,
+      1889.5,
+      1921.5,
+      1889.5,
+      1857.5,
+      1889.5,
+      1921.5,
+      1889.5,
+      1857.5
     ],
     "rating_trend": "stable",
     "experience_level": "experienced"
@@ -76143,6 +76251,34 @@
         "opponent_score": 5,
         "win": false,
         "date": "June 10th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Derron Thomas",
+        "player_team": "Bank Run",
+        "opponent_team": "Better Call Sean",
+        "player_hcp": 3,
+        "opponent_hcp": 8,
+        "player_score": 4,
+        "opponent_score": 7,
+        "win": false,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Derron Thomas",
+        "player_team": "Bank Run",
+        "opponent_team": "Better Call Sean",
+        "player_hcp": 3,
+        "opponent_hcp": 8,
+        "player_score": 4,
+        "opponent_score": 7,
+        "win": false,
+        "date": "June 24th",
         "season_name": "Current",
         "season_year": 2025,
         "season_id": "239"
@@ -76264,10 +76400,10 @@
       {
         "team": "Bank Run",
         "handicap": 3,
-        "wins": 2,
-        "losses": 10,
-        "total": 12,
-        "win_percentage": "16.7%",
+        "wins": 6,
+        "losses": 17,
+        "total": 23,
+        "win_percentage": "26.1%",
         "division": "Mosconi Division",
         "season_name": "Current",
         "season_year": 2025
@@ -76284,12 +76420,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 39,
-    "total_wins": 12,
-    "total_losses": 27,
-    "career_win_rate": 0.3076923076923077,
+    "total_matches": 50,
+    "total_wins": 16,
+    "total_losses": 34,
+    "career_win_rate": 0.32,
     "total_seasons": 2,
-    "unique_opponents": 5,
+    "unique_opponents": 6,
     "teams_played_for": [
       "Bank Run"
     ],
@@ -76313,9 +76449,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 2,
-        "total": 8,
-        "win_rate": 0.25,
-        "unique_opponents": 4
+        "total": 10,
+        "win_rate": 0.2,
+        "unique_opponents": 5
       },
       "vs_equal": {
         "wins": 0,
@@ -76332,6 +76468,12 @@
     },
     "head_to_head": {
       "Alex Borovik": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
+      "Derron Thomas": {
         "wins": 0,
         "losses": 2,
         "total": 2,
@@ -76365,11 +76507,11 @@
     "seasonal_performance": {
       "Current_2025": {
         "wins": 0,
-        "total": 4,
+        "total": 6,
         "win_rate": 0.0,
         "handicap": 3,
         "team": "Bank Run",
-        "official_record": "2-10"
+        "official_record": "6-17"
       },
       "Spring_2025": {
         "wins": 2,
@@ -76383,26 +76525,28 @@
     "team_performance": {
       "Bank Run": {
         "wins": 2,
-        "total": 10,
-        "win_rate": 0.2
+        "total": 12,
+        "win_rate": 0.16666666666666666
       }
     },
-    "elo_rating": 1231.076923076923,
+    "elo_rating": 1172.0,
     "rating_history": [
-      1423.076923076923,
-      1391.076923076923,
-      1359.076923076923,
-      1327.076923076923,
-      1295.076923076923,
-      1263.076923076923,
-      1231.076923076923,
-      1199.076923076923,
-      1167.076923076923,
-      1199.076923076923,
-      1231.076923076923
+      1428.0,
+      1396.0,
+      1364.0,
+      1332.0,
+      1300.0,
+      1268.0,
+      1236.0,
+      1204.0,
+      1172.0,
+      1140.0,
+      1108.0,
+      1140.0,
+      1172.0
     ],
     "rating_trend": "declining",
-    "experience_level": "intermediate"
+    "experience_level": "experienced"
   },
   "Richard Cole": {
     "name": "Richard Cole",
@@ -94525,8 +94669,8 @@
     "total_seasons": 2,
     "unique_opponents": 6,
     "teams_played_for": [
-      "Better Call Sean",
-      "Chalk Is Cheap"
+      "Chalk Is Cheap",
+      "Better Call Sean"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -108859,6 +109003,62 @@
         "season_id": "239"
       },
       {
+        "opponent": "Noah Stitelman",
+        "player_team": "Better Call Sean",
+        "opponent_team": "Bank Run",
+        "player_hcp": 8,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 7,
+        "win": false,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Sarah Cook",
+        "player_team": "Better Call Sean",
+        "opponent_team": "Bank Run",
+        "player_hcp": 8,
+        "opponent_hcp": 3,
+        "player_score": 7,
+        "opponent_score": 4,
+        "win": true,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Noah Stitelman",
+        "player_team": "Better Call Sean",
+        "opponent_team": "Bank Run",
+        "player_hcp": 8,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 7,
+        "win": false,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Sarah Cook",
+        "player_team": "Better Call Sean",
+        "opponent_team": "Bank Run",
+        "player_hcp": 8,
+        "opponent_hcp": 3,
+        "player_score": 7,
+        "opponent_score": 4,
+        "win": true,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
         "opponent": "Ryan Porter",
         "player_team": "Better Call Sean",
         "opponent_team": "Eight Breakers",
@@ -109115,10 +109315,10 @@
       {
         "team": "Better Call Sean",
         "handicap": 8,
-        "wins": 16,
-        "losses": 14,
-        "total": 30,
-        "win_percentage": "53.3%",
+        "wins": 27,
+        "losses": 25,
+        "total": 52,
+        "win_percentage": "51.9%",
         "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
@@ -109135,12 +109335,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 108,
-    "total_wins": 45,
-    "total_losses": 63,
-    "career_win_rate": 0.4166666666666667,
+    "total_matches": 130,
+    "total_wins": 56,
+    "total_losses": 74,
+    "career_win_rate": 0.4307692307692308,
     "total_seasons": 2,
-    "unique_opponents": 10,
+    "unique_opponents": 12,
     "teams_played_for": [
       "Better Call Sean"
     ],
@@ -109175,10 +109375,10 @@
         "unique_opponents": 0
       },
       "vs_lower": {
-        "wins": 6,
-        "total": 22,
-        "win_rate": 0.2727272727272727,
-        "unique_opponents": 10
+        "wins": 8,
+        "total": 26,
+        "win_rate": 0.3076923076923077,
+        "unique_opponents": 12
       }
     },
     "head_to_head": {
@@ -109193,6 +109393,18 @@
         "losses": 2,
         "total": 4,
         "win_rate": 0.5
+      },
+      "Noah Stitelman": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
+      "Sarah Cook": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
       },
       "Ryan Porter": {
         "wins": 0,
@@ -109245,12 +109457,12 @@
     },
     "seasonal_performance": {
       "Current_2025": {
-        "wins": 4,
-        "total": 6,
-        "win_rate": 0.6666666666666666,
+        "wins": 6,
+        "total": 10,
+        "win_rate": 0.6,
         "handicap": 8,
         "team": "Better Call Sean",
-        "official_record": "16-14"
+        "official_record": "27-25"
       },
       "Spring_2025": {
         "wins": 2,
@@ -109263,36 +109475,40 @@
     },
     "team_performance": {
       "Better Call Sean": {
-        "wins": 6,
-        "total": 22,
-        "win_rate": 0.2727272727272727
+        "wins": 8,
+        "total": 26,
+        "win_rate": 0.3076923076923077
       }
     },
-    "elo_rating": 1146.6666666666667,
+    "elo_rating": 1152.3076923076924,
     "rating_history": [
-      1466.6666666666667,
-      1498.6666666666667,
-      1530.6666666666667,
-      1562.6666666666667,
-      1594.6666666666667,
-      1562.6666666666667,
-      1530.6666666666667,
-      1498.6666666666667,
-      1466.6666666666667,
-      1434.6666666666667,
-      1402.6666666666667,
-      1370.6666666666667,
-      1338.6666666666667,
-      1306.6666666666667,
-      1274.6666666666667,
-      1242.6666666666667,
-      1210.6666666666667,
-      1178.6666666666667,
-      1146.6666666666667,
-      1178.6666666666667,
-      1210.6666666666667,
-      1178.6666666666667,
-      1146.6666666666667
+      1472.3076923076924,
+      1504.3076923076924,
+      1536.3076923076924,
+      1568.3076923076924,
+      1600.3076923076924,
+      1568.3076923076924,
+      1600.3076923076924,
+      1568.3076923076924,
+      1600.3076923076924,
+      1568.3076923076924,
+      1536.3076923076924,
+      1504.3076923076924,
+      1472.3076923076924,
+      1440.3076923076924,
+      1408.3076923076924,
+      1376.3076923076924,
+      1344.3076923076924,
+      1312.3076923076924,
+      1280.3076923076924,
+      1248.3076923076924,
+      1216.3076923076924,
+      1184.3076923076924,
+      1152.3076923076924,
+      1184.3076923076924,
+      1216.3076923076924,
+      1184.3076923076924,
+      1152.3076923076924
     ],
     "rating_trend": "declining",
     "experience_level": "experienced"
@@ -114363,6 +114579,34 @@
         "season_id": "239"
       },
       {
+        "opponent": "David Garner",
+        "player_team": "Better Call Sean",
+        "opponent_team": "Bank Run",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "David Garner",
+        "player_team": "Better Call Sean",
+        "opponent_team": "Bank Run",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
         "opponent": "Kevin Li",
         "player_team": "Better Call Sean",
         "opponent_team": "The Chalking Dead",
@@ -114507,10 +114751,10 @@
       {
         "team": "Better Call Sean",
         "handicap": 3,
-        "wins": 6,
-        "losses": 6,
-        "total": 12,
-        "win_percentage": "50.0%",
+        "wins": 9,
+        "losses": 10,
+        "total": 19,
+        "win_percentage": "47.4%",
         "division": "Lassiter Division",
         "season_name": "Current",
         "season_year": 2025
@@ -114527,12 +114771,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 45,
-    "total_wins": 20,
-    "total_losses": 25,
-    "career_win_rate": 0.4444444444444444,
+    "total_matches": 52,
+    "total_wins": 23,
+    "total_losses": 29,
+    "career_win_rate": 0.4423076923076923,
     "total_seasons": 2,
-    "unique_opponents": 6,
+    "unique_opponents": 7,
     "teams_played_for": [
       "Better Call Sean"
     ],
@@ -114556,9 +114800,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 2,
-        "total": 6,
-        "win_rate": 0.3333333333333333,
-        "unique_opponents": 3
+        "total": 8,
+        "win_rate": 0.25,
+        "unique_opponents": 4
       },
       "vs_equal": {
         "wins": 2,
@@ -114579,6 +114823,12 @@
         "losses": 0,
         "total": 2,
         "win_rate": 1.0
+      },
+      "David Garner": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
       },
       "Kevin Li": {
         "wins": 0,
@@ -114614,11 +114864,11 @@
     "seasonal_performance": {
       "Current_2025": {
         "wins": 2,
-        "total": 4,
-        "win_rate": 0.5,
+        "total": 6,
+        "win_rate": 0.3333333333333333,
         "handicap": 3,
         "team": "Better Call Sean",
-        "official_record": "6-6"
+        "official_record": "9-10"
       },
       "Spring_2025": {
         "wins": 4,
@@ -114632,25 +114882,27 @@
     "team_performance": {
       "Better Call Sean": {
         "wins": 6,
-        "total": 12,
-        "win_rate": 0.5
+        "total": 14,
+        "win_rate": 0.42857142857142855
       }
     },
-    "elo_rating": 1477.7777777777778,
+    "elo_rating": 1412.923076923077,
     "rating_history": [
-      1477.7777777777778,
-      1509.7777777777778,
-      1541.7777777777778,
-      1509.7777777777778,
-      1477.7777777777778,
-      1445.7777777777778,
-      1413.7777777777778,
-      1445.7777777777778,
-      1477.7777777777778,
-      1509.7777777777778,
-      1541.7777777777778,
-      1509.7777777777778,
-      1477.7777777777778
+      1476.923076923077,
+      1508.923076923077,
+      1540.923076923077,
+      1508.923076923077,
+      1476.923076923077,
+      1444.923076923077,
+      1412.923076923077,
+      1380.923076923077,
+      1348.923076923077,
+      1380.923076923077,
+      1412.923076923077,
+      1444.923076923077,
+      1476.923076923077,
+      1444.923076923077,
+      1412.923076923077
     ],
     "rating_trend": "stable",
     "experience_level": "experienced"
@@ -117666,8 +117918,8 @@
     "total_seasons": 2,
     "unique_opponents": 10,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -118107,8 +118359,8 @@
     "total_seasons": 2,
     "unique_opponents": 9,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -118596,8 +118848,8 @@
     "total_seasons": 2,
     "unique_opponents": 10,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -122351,8 +122603,8 @@
     "total_seasons": 2,
     "unique_opponents": 12,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -127864,8 +128116,8 @@
     "total_seasons": 2,
     "unique_opponents": 6,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -129856,8 +130108,8 @@
     "total_seasons": 1,
     "unique_opponents": 1,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -133639,6 +133891,282 @@
     "rating_trend": "stable",
     "experience_level": "intermediate"
   },
+  "Mac Keefe": {
+    "name": "Mac Keefe",
+    "matches": [
+      {
+        "opponent": "Colin Walsh",
+        "player_team": "Bank Run",
+        "opponent_team": "Pickpockets",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 2,
+        "opponent_score": 5,
+        "win": false,
+        "date": "June 3rd",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Colin Walsh",
+        "player_team": "Bank Run",
+        "opponent_team": "Pickpockets",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 2,
+        "opponent_score": 5,
+        "win": false,
+        "date": "June 3rd",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      }
+    ],
+    "stats": [
+      {
+        "team": "Bank Run",
+        "handicap": 3,
+        "wins": 2,
+        "losses": 10,
+        "total": 12,
+        "win_percentage": "16.7%",
+        "division": "Mosconi Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 12,
+    "total_wins": 2,
+    "total_losses": 10,
+    "career_win_rate": 0.16666666666666666,
+    "total_seasons": 1,
+    "unique_opponents": 1,
+    "teams_played_for": [
+      "Bank Run"
+    ],
+    "recent_win_rate": 0.0,
+    "recent_form": "poor",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        3
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 3,
+    "handicap_changed_recently": false,
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "unique_opponents": 1
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      }
+    },
+    "head_to_head": {
+      "Colin Walsh": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 3,
+        "team": "Bank Run",
+        "official_record": "2-10"
+      }
+    },
+    "team_performance": {
+      "Bank Run": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "elo_rating": 1302.6666666666667,
+    "rating_history": [
+      1366.6666666666667,
+      1334.6666666666667,
+      1302.6666666666667
+    ],
+    "rating_trend": "stable",
+    "experience_level": "novice"
+  },
+  "Henry Ovalle": {
+    "name": "Henry Ovalle",
+    "matches": [
+      {
+        "opponent": "David Garner",
+        "player_team": "Better Call Sean",
+        "opponent_team": "Bank Run",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 5,
+        "win": false,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "David Garner",
+        "player_team": "Better Call Sean",
+        "opponent_team": "Bank Run",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 5,
+        "win": false,
+        "date": "June 24th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Satya Prafull",
+        "player_team": "Better Call Sean",
+        "opponent_team": "Eight Breakers",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "May 27th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      },
+      {
+        "opponent": "Satya Prafull",
+        "player_team": "Better Call Sean",
+        "opponent_team": "Eight Breakers",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "May 27th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "239"
+      }
+    ],
+    "stats": [
+      {
+        "team": "Better Call Sean",
+        "handicap": 3,
+        "wins": 13,
+        "losses": 8,
+        "total": 21,
+        "win_percentage": "61.9%",
+        "division": "Lassiter Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 21,
+    "total_wins": 13,
+    "total_losses": 8,
+    "career_win_rate": 0.6190476190476191,
+    "total_seasons": 1,
+    "unique_opponents": 2,
+    "teams_played_for": [
+      "Better Call Sean"
+    ],
+    "recent_win_rate": 0.5,
+    "recent_form": "average",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        3
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 3,
+    "handicap_changed_recently": false,
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 2,
+        "total": 4,
+        "win_rate": 0.5,
+        "unique_opponents": 2
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      }
+    },
+    "head_to_head": {
+      "David Garner": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
+      "Satya Prafull": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      }
+    },
+    "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 4,
+        "win_rate": 0.5,
+        "handicap": 3,
+        "team": "Better Call Sean",
+        "official_record": "13-8"
+      }
+    },
+    "team_performance": {
+      "Better Call Sean": {
+        "wins": 2,
+        "total": 4,
+        "win_rate": 0.5
+      }
+    },
+    "elo_rating": 1547.6190476190477,
+    "rating_history": [
+      1547.6190476190477,
+      1515.6190476190477,
+      1483.6190476190477,
+      1515.6190476190477,
+      1547.6190476190477
+    ],
+    "rating_trend": "stable",
+    "experience_level": "intermediate"
+  },
   "Connor Siebenaler": {
     "name": "Connor Siebenaler",
     "matches": [
@@ -133983,126 +134511,6 @@
       1621.142857142857,
       1653.142857142857,
       1685.142857142857
-    ],
-    "rating_trend": "stable",
-    "experience_level": "novice"
-  },
-  "Mac Keefe": {
-    "name": "Mac Keefe",
-    "matches": [
-      {
-        "opponent": "Colin Walsh",
-        "player_team": "Bank Run",
-        "opponent_team": "Pickpockets",
-        "player_hcp": 3,
-        "opponent_hcp": 5,
-        "player_score": 2,
-        "opponent_score": 5,
-        "win": false,
-        "date": "June 3rd",
-        "season_name": "Current",
-        "season_year": 2025,
-        "season_id": "239"
-      },
-      {
-        "opponent": "Colin Walsh",
-        "player_team": "Bank Run",
-        "opponent_team": "Pickpockets",
-        "player_hcp": 3,
-        "opponent_hcp": 5,
-        "player_score": 2,
-        "opponent_score": 5,
-        "win": false,
-        "date": "June 3rd",
-        "season_name": "Current",
-        "season_year": 2025,
-        "season_id": "239"
-      }
-    ],
-    "stats": [
-      {
-        "team": "Bank Run",
-        "handicap": 3,
-        "wins": 2,
-        "losses": 10,
-        "total": 12,
-        "win_percentage": "16.7%",
-        "division": "Mosconi Division",
-        "season_name": "Current",
-        "season_year": 2025
-      }
-    ],
-    "total_matches": 12,
-    "total_wins": 2,
-    "total_losses": 10,
-    "career_win_rate": 0.16666666666666666,
-    "total_seasons": 1,
-    "unique_opponents": 1,
-    "teams_played_for": [
-      "Bank Run"
-    ],
-    "recent_win_rate": 0.0,
-    "recent_form": "poor",
-    "handicap_history": [
-      [
-        "Current",
-        2025,
-        3
-      ]
-    ],
-    "handicap_trend": "stable",
-    "current_handicap": 3,
-    "handicap_changed_recently": false,
-    "handicap_performance": {
-      "vs_higher": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0,
-        "unique_opponents": 1
-      },
-      "vs_equal": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      },
-      "vs_lower": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      }
-    },
-    "head_to_head": {
-      "Colin Walsh": {
-        "wins": 0,
-        "losses": 2,
-        "total": 2,
-        "win_rate": 0.0
-      }
-    },
-    "seasonal_performance": {
-      "Current_2025": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0,
-        "handicap": 3,
-        "team": "Bank Run",
-        "official_record": "2-10"
-      }
-    },
-    "team_performance": {
-      "Bank Run": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0
-      }
-    },
-    "elo_rating": 1302.6666666666667,
-    "rating_history": [
-      1366.6666666666667,
-      1334.6666666666667,
-      1302.6666666666667
     ],
     "rating_trend": "stable",
     "experience_level": "novice"
@@ -134727,126 +135135,6 @@
       1450.0,
       1418.0,
       1386.0
-    ],
-    "rating_trend": "stable",
-    "experience_level": "novice"
-  },
-  "Henry Ovalle": {
-    "name": "Henry Ovalle",
-    "matches": [
-      {
-        "opponent": "Satya Prafull",
-        "player_team": "Better Call Sean",
-        "opponent_team": "Eight Breakers",
-        "player_hcp": 3,
-        "opponent_hcp": 5,
-        "player_score": 4,
-        "opponent_score": 3,
-        "win": true,
-        "date": "May 27th",
-        "season_name": "Current",
-        "season_year": 2025,
-        "season_id": "239"
-      },
-      {
-        "opponent": "Satya Prafull",
-        "player_team": "Better Call Sean",
-        "opponent_team": "Eight Breakers",
-        "player_hcp": 3,
-        "opponent_hcp": 5,
-        "player_score": 4,
-        "opponent_score": 3,
-        "win": true,
-        "date": "May 27th",
-        "season_name": "Current",
-        "season_year": 2025,
-        "season_id": "239"
-      }
-    ],
-    "stats": [
-      {
-        "team": "Better Call Sean",
-        "handicap": 3,
-        "wins": 9,
-        "losses": 3,
-        "total": 12,
-        "win_percentage": "75.0%",
-        "division": "Lassiter Division",
-        "season_name": "Current",
-        "season_year": 2025
-      }
-    ],
-    "total_matches": 12,
-    "total_wins": 9,
-    "total_losses": 3,
-    "career_win_rate": 0.75,
-    "total_seasons": 1,
-    "unique_opponents": 1,
-    "teams_played_for": [
-      "Better Call Sean"
-    ],
-    "recent_win_rate": 1.0,
-    "recent_form": "excellent",
-    "handicap_history": [
-      [
-        "Current",
-        2025,
-        3
-      ]
-    ],
-    "handicap_trend": "stable",
-    "current_handicap": 3,
-    "handicap_changed_recently": false,
-    "handicap_performance": {
-      "vs_higher": {
-        "wins": 2,
-        "total": 2,
-        "win_rate": 1.0,
-        "unique_opponents": 1
-      },
-      "vs_equal": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      },
-      "vs_lower": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      }
-    },
-    "head_to_head": {
-      "Satya Prafull": {
-        "wins": 2,
-        "losses": 0,
-        "total": 2,
-        "win_rate": 1.0
-      }
-    },
-    "seasonal_performance": {
-      "Current_2025": {
-        "wins": 2,
-        "total": 2,
-        "win_rate": 1.0,
-        "handicap": 3,
-        "team": "Better Call Sean",
-        "official_record": "9-3"
-      }
-    },
-    "team_performance": {
-      "Better Call Sean": {
-        "wins": 2,
-        "total": 2,
-        "win_rate": 1.0
-      }
-    },
-    "elo_rating": 1664.0,
-    "rating_history": [
-      1600.0,
-      1632.0,
-      1664.0
     ],
     "rating_trend": "stable",
     "experience_level": "novice"
