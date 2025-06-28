@@ -3730,7 +3730,7 @@
   },
   "Alex Xie": {
     "name": "Alex Xie",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 7,
     "handicap_trend": "decreasing",
     "handicap_changed_recently": true,
@@ -3742,8 +3742,8 @@
     "total_matches": 159,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3769,7 +3769,7 @@
   },
   "Javier Izarra": {
     "name": "Javier Izarra",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -3781,8 +3781,8 @@
     "total_matches": 88,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3808,7 +3808,7 @@
   },
   "Ana Yin": {
     "name": "Ana Yin",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 4,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -3820,8 +3820,8 @@
     "total_matches": 96,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3847,7 +3847,7 @@
   },
   "Jorge Carrillo": {
     "name": "Jorge Carrillo",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -3859,8 +3859,8 @@
     "total_matches": 113,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -5072,21 +5072,21 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 60.0,
-    "career_win_rate": 0.5849056603773585,
-    "elo_rating": 1469.9622641509434,
+    "career_win_rate": 0.59375,
+    "elo_rating": 1537.5,
     "rating_trend": "stable",
     "seasons_played": 2,
-    "total_matches": 53,
+    "total_matches": 64,
     "experience_level": "experienced",
     "team_history": [
       "Bank Run"
     ],
     "handicap_performance": {
       "vs_higher": {
-        "wins": 2,
-        "total": 4,
-        "win_rate": 0.5,
-        "unique_opponents": 2
+        "wins": 4,
+        "total": 6,
+        "win_rate": 0.6666666666666666,
+        "unique_opponents": 3
       },
       "vs_equal": {
         "wins": 2,
@@ -6247,7 +6247,7 @@
   },
   "Chris Green": {
     "name": "Chris Green",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -6259,8 +6259,8 @@
     "total_matches": 85,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -7054,11 +7054,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 60.0,
-    "career_win_rate": 0.6,
-    "elo_rating": 1732.0,
+    "career_win_rate": 0.59375,
+    "elo_rating": 1857.5,
     "rating_trend": "stable",
     "seasons_played": 2,
-    "total_matches": 80,
+    "total_matches": 96,
     "experience_level": "experienced",
     "team_history": [
       "Bank Run"
@@ -7077,10 +7077,10 @@
         "unique_opponents": 3
       },
       "vs_lower": {
-        "wins": 4,
-        "total": 6,
-        "win_rate": 0.6666666666666666,
-        "unique_opponents": 3
+        "wins": 8,
+        "total": 10,
+        "win_rate": 0.8,
+        "unique_opponents": 5
       }
     },
     "recent_form": "good"
@@ -7092,21 +7092,21 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 20.0,
-    "career_win_rate": 0.3076923076923077,
-    "elo_rating": 1231.076923076923,
+    "career_win_rate": 0.32,
+    "elo_rating": 1172.0,
     "rating_trend": "declining",
     "seasons_played": 2,
-    "total_matches": 39,
-    "experience_level": "intermediate",
+    "total_matches": 50,
+    "experience_level": "experienced",
     "team_history": [
       "Bank Run"
     ],
     "handicap_performance": {
       "vs_higher": {
         "wins": 2,
-        "total": 8,
-        "win_rate": 0.25,
-        "unique_opponents": 4
+        "total": 10,
+        "win_rate": 0.2,
+        "unique_opponents": 5
       },
       "vs_equal": {
         "wins": 0,
@@ -8911,7 +8911,7 @@
   },
   "Jaason Godoy": {
     "name": "Jaason Godoy",
-    "current_team": "Chalk Is Cheap",
+    "current_team": "Better Call Sean",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -8923,8 +8923,8 @@
     "total_matches": 63,
     "experience_level": "experienced",
     "team_history": [
-      "Better Call Sean",
-      "Chalk Is Cheap"
+      "Chalk Is Cheap",
+      "Better Call Sean"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -10402,11 +10402,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 20.0,
-    "career_win_rate": 0.4166666666666667,
-    "elo_rating": 1146.6666666666667,
+    "career_win_rate": 0.4307692307692308,
+    "elo_rating": 1152.3076923076924,
     "rating_trend": "declining",
     "seasons_played": 2,
-    "total_matches": 108,
+    "total_matches": 130,
     "experience_level": "experienced",
     "team_history": [
       "Better Call Sean"
@@ -10425,10 +10425,10 @@
         "unique_opponents": 0
       },
       "vs_lower": {
-        "wins": 6,
-        "total": 22,
-        "win_rate": 0.2727272727272727,
-        "unique_opponents": 10
+        "wins": 8,
+        "total": 26,
+        "win_rate": 0.3076923076923077,
+        "unique_opponents": 12
       }
     },
     "recent_form": "poor"
@@ -11010,11 +11010,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 40.0,
-    "career_win_rate": 0.4444444444444444,
-    "elo_rating": 1477.7777777777778,
+    "career_win_rate": 0.4423076923076923,
+    "elo_rating": 1412.923076923077,
     "rating_trend": "stable",
     "seasons_played": 2,
-    "total_matches": 45,
+    "total_matches": 52,
     "experience_level": "experienced",
     "team_history": [
       "Better Call Sean"
@@ -11022,9 +11022,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 2,
-        "total": 6,
-        "win_rate": 0.3333333333333333,
-        "unique_opponents": 3
+        "total": 8,
+        "win_rate": 0.25,
+        "unique_opponents": 4
       },
       "vs_equal": {
         "wins": 2,
@@ -11385,7 +11385,7 @@
   },
   "Jared Cohen": {
     "name": "Jared Cohen",
-    "current_team": "4 Q People",
+    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11397,8 +11397,8 @@
     "total_matches": 90,
     "experience_level": "experienced",
     "team_history": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11424,7 +11424,7 @@
   },
   "Mark Khaimov": {
     "name": "Mark Khaimov",
-    "current_team": "4 Q People",
+    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11436,8 +11436,8 @@
     "total_matches": 68,
     "experience_level": "experienced",
     "team_history": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11463,7 +11463,7 @@
   },
   "Peter Negron": {
     "name": "Peter Negron",
-    "current_team": "4 Q People",
+    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
     "current_handicap": 4,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11475,8 +11475,8 @@
     "total_matches": 79,
     "experience_level": "experienced",
     "team_history": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11882,7 +11882,7 @@
   },
   "Peter Fisher": {
     "name": "Peter Fisher",
-    "current_team": "4 Q People",
+    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11894,8 +11894,8 @@
     "total_matches": 86,
     "experience_level": "experienced",
     "team_history": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -12605,7 +12605,7 @@
   },
   "Tom Kane": {
     "name": "Tom Kane",
-    "current_team": "4 Q People",
+    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
     "current_handicap": 5,
     "handicap_trend": "increasing",
     "handicap_changed_recently": true,
@@ -12617,8 +12617,8 @@
     "total_matches": 63,
     "experience_level": "experienced",
     "team_history": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -12988,7 +12988,7 @@
   },
   "Scott Van Wye": {
     "name": "Scott Van Wye",
-    "current_team": "4 Q People",
+    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -13000,8 +13000,8 @@
     "total_matches": 13,
     "experience_level": "novice",
     "team_history": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -13861,6 +13861,82 @@
     },
     "recent_form": "good"
   },
+  "Mac Keefe": {
+    "name": "Mac Keefe",
+    "current_team": "Bank Run",
+    "current_handicap": 3,
+    "handicap_trend": "stable",
+    "handicap_changed_recently": false,
+    "recent_win_percentage": 0.0,
+    "career_win_rate": 0.16666666666666666,
+    "elo_rating": 1302.6666666666667,
+    "rating_trend": "stable",
+    "seasons_played": 1,
+    "total_matches": 12,
+    "experience_level": "novice",
+    "team_history": [
+      "Bank Run"
+    ],
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "unique_opponents": 1
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      }
+    },
+    "recent_form": "poor"
+  },
+  "Henry Ovalle": {
+    "name": "Henry Ovalle",
+    "current_team": "Better Call Sean",
+    "current_handicap": 3,
+    "handicap_trend": "stable",
+    "handicap_changed_recently": false,
+    "recent_win_percentage": 50.0,
+    "career_win_rate": 0.6190476190476191,
+    "elo_rating": 1547.6190476190477,
+    "rating_trend": "stable",
+    "seasons_played": 1,
+    "total_matches": 21,
+    "experience_level": "intermediate",
+    "team_history": [
+      "Better Call Sean"
+    ],
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 2,
+        "total": 4,
+        "win_rate": 0.5,
+        "unique_opponents": 2
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      }
+    },
+    "recent_form": "average"
+  },
   "Connor Siebenaler": {
     "name": "Connor Siebenaler",
     "current_team": "Hot Pockets",
@@ -13936,44 +14012,6 @@
       }
     },
     "recent_form": "excellent"
-  },
-  "Mac Keefe": {
-    "name": "Mac Keefe",
-    "current_team": "Bank Run",
-    "current_handicap": 3,
-    "handicap_trend": "stable",
-    "handicap_changed_recently": false,
-    "recent_win_percentage": 0.0,
-    "career_win_rate": 0.16666666666666666,
-    "elo_rating": 1302.6666666666667,
-    "rating_trend": "stable",
-    "seasons_played": 1,
-    "total_matches": 12,
-    "experience_level": "novice",
-    "team_history": [
-      "Bank Run"
-    ],
-    "handicap_performance": {
-      "vs_higher": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0,
-        "unique_opponents": 1
-      },
-      "vs_equal": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      },
-      "vs_lower": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      }
-    },
-    "recent_form": "poor"
   },
   "Faruq Yusuff": {
     "name": "Faruq Yusuff",
@@ -14126,44 +14164,6 @@
       }
     },
     "recent_form": "poor"
-  },
-  "Henry Ovalle": {
-    "name": "Henry Ovalle",
-    "current_team": "Better Call Sean",
-    "current_handicap": 3,
-    "handicap_trend": "stable",
-    "handicap_changed_recently": false,
-    "recent_win_percentage": 100.0,
-    "career_win_rate": 0.75,
-    "elo_rating": 1664.0,
-    "rating_trend": "stable",
-    "seasons_played": 1,
-    "total_matches": 12,
-    "experience_level": "novice",
-    "team_history": [
-      "Better Call Sean"
-    ],
-    "handicap_performance": {
-      "vs_higher": {
-        "wins": 2,
-        "total": 2,
-        "win_rate": 1.0,
-        "unique_opponents": 1
-      },
-      "vs_equal": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      },
-      "vs_lower": {
-        "wins": 0,
-        "total": 0,
-        "win_rate": 0,
-        "unique_opponents": 0
-      }
-    },
-    "recent_form": "excellent"
   },
   "Jay Park": {
     "name": "Jay Park",
