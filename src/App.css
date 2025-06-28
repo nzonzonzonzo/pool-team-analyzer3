@@ -1461,6 +1461,42 @@ div[style*="z-index: 9999"] {
   background: #f28b82;
 }
 
+.win-percent-excellent {
+  color: #82c995;
+}
+
+.win-percent-very-good {
+  color: #96cab5;
+}
+
+.win-percent-good {
+  color: #a5cacc;
+}
+
+.win-percent-slight-good {
+  color: #b2cbdf;
+}
+
+.win-percent-neutral {
+  color: #b9caea;
+}
+
+.win-percent-slight-bad {
+  color: #b9caea;
+}
+
+.win-percent-bad {
+  color: #d2b5c5;
+}
+
+.win-percent-very-bad {
+  color: #e1a5a9;
+}
+
+.win-percent-poor {
+  color: #f28b82;
+}
+
 /* Optimal player highlight animation */
 .bg-green-50 {
   border: 2px solid var(--secondary);
@@ -2080,7 +2116,7 @@ th.table-mobile-only {
 /* Smooth placeholder for preventing content jump */
 .sticky-placeholder {
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  height: 40px; 
+  height: 83px; 
 }
 
 /* Mobile adjustments */
@@ -2138,7 +2174,7 @@ th.table-mobile-only {
 
   .sticky-placeholder {
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    height: 80px; 
+    height: 114px; 
   }
 }
 

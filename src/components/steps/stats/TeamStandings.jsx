@@ -77,6 +77,8 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
   const filtersRef = useRef(null);
   const triggerRef = useRef(null);
 
+
+
   // Monitor scroll to determine when filters should be sticky
   useEffect(() => {
     const handleScroll = () => {
@@ -228,6 +230,20 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
 
     return grouped;
   };
+
+    const getProbabilityClass = (winPercentage) => {
+      const decimal = winPercentage / 100;
+      
+      if (decimal >= 0.65) return 'win-percent-excellent';
+      if (decimal >= 0.59) return 'win-percent-very-good';
+      if (decimal >= 0.54) return 'win-percent-good';
+      if (decimal >= 0.51) return 'win-percent-slight-good';
+      if (decimal >= 0.49) return 'win-percent-neutral';
+      if (decimal >= 0.46) return 'win-percent-slight-bad';
+      if (decimal >= 0.41) return 'win-percent-bad';
+      if (decimal >= 0.35) return 'win-percent-very-bad';
+      return 'win-percent-poor';
+    };
 
   // Handle modal functions
   const openModal = (teamName) => {
@@ -486,12 +502,12 @@ const IndividualStandingsHeader = () => {
                         <td className="px-4 py-3 text-center font-medium text-green-600 table-cell-text-small table-cell-padding" style={{width:'35%'}}>
                           {team.teamWins} - {team.teamLosses} 
                         </td>
-                        <td className="px-4 py-3 text-center font-semibold text-neutral-900 table-cell-text-small table-cell-padding" style={{width:'10%'}}>
-                          <div>
-                      <span className="table-desktop-only text-center">{calculateActualTeamWinPercentage(team, matchDataToUse, showCareer).toFixed(1)}%</span>
-                      <span className="table-mobile-only text-center">{calculateActualTeamWinPercentage(team, matchDataToUse, showCareer).toFixed(0)}%</span>
-                    </div>
-                          
+                        <td className={
+                          `px-4 py-3 text-center font-semibold table-cell-text-small table-cell-padding 
+                          ${getProbabilityClass(calculateActualTeamWinPercentage(team, matchDataToUse, showCareer))}`}
+                          style={{
+                            width:'10%'}}>
+                          {calculateActualTeamWinPercentage(team, matchDataToUse, showCareer).toFixed(1)}%
                         </td>
                         {showCareer && (
                           <td className="px-4 py-3 text-sm text-center text-neutral-600 table-cell-text-small table-cell-padding table-desktop-only" style={{width:'5%'}}>
@@ -561,17 +577,12 @@ const IndividualStandingsHeader = () => {
                                           <td className="px-3 py-2 text-center table-cell-text-small table-cell-padding font-medium text-orange-600">
                                             {individualData.matchesWon} - {individualData.matchesLost}
                                           </td>
-                                          <td className="px-3 py-2 text-center table-cell-text-small table-cell-padding font-semibold text-neutral-900">
+                                          <td className={
+                                            `px-3 py-2 text-center table-cell-text-small table-cell-padding font-semibold 
+                                            ${getProbabilityClass(individualData.originalWinPercentage)}`}
+                                           >
                                             {individualData.originalWinPercentage.toFixed(1)}%
-                                            {/*<div className="block">
-                                              <div>{individualData.winPercentage.toFixed(1)}%</div>
-                                                {individualData.forfeitMatches > 0 && individualData.originalWinPercentage && 
-                                                Math.abs(individualData.originalWinPercentage - individualData.winPercentage) > 0.1 && (
-                                                <div className="text-xs text-neutral-500 mt-1">
-                                                  ({individualData.originalWinPercentage.toFixed(1)}% incl. forfeits)
-                                                </div>
-                                              )}
-                                            </div>*/}
+                                          
                                           </td>
                                                 
                                           {showCareer && (
@@ -614,8 +625,18 @@ const IndividualStandingsHeader = () => {
   };
 
   const renderIndividualStandings = () => {
-    const dataToRender = showDivisions ? groupByDivision(playersWithDivisions) : { 'All Players': playersWithDivisions };
-    const divisions = Object.keys(dataToRender).sort();
+    let sortedPlayers = [...playersWithDivisions];
+  if (!showDivisions) {
+    // When not showing divisions, sort all players by originalWinPercentage
+    sortedPlayers.sort((a, b) => {
+      const aPercent = a.originalWinPercentage !== undefined ? a.originalWinPercentage : a.winPercentage;
+      const bPercent = b.originalWinPercentage !== undefined ? b.originalWinPercentage : b.winPercentage;
+      return bPercent - aPercent;
+    });
+  }
+  
+  const dataToRender = showDivisions ? groupByDivision(playersWithDivisions) : { 'All Players': sortedPlayers };
+  const divisions = Object.keys(dataToRender).sort();
 
     return (
       <div className="overflow-x-auto -mx-3 md:mx-0" /*style={{maxHeight: '60rem', overflowY: 'auto', minWidth:'200px'}}*/>
@@ -702,7 +723,10 @@ const IndividualStandingsHeader = () => {
                       <td className="px-3 py-2 table-cell-text-small table-cell-padding  text-center font-medium text-blue-600" style={{width:'10%'}}>
                         {player.matchesWon} - {player.matchesLost}
                       </td>
-                      <td className="px-4 py-3 table-cell-text-small table-cell-padding text-center font-semibold text-neutral-900" style={{width:'10%'}}>
+                      <td className={
+                        `px-4 py-3 table-cell-text-small table-cell-padding text-center font-semibold  
+                        ${getProbabilityClass(player.originalWinPercentage)}`}
+                       style={{width:'10%'}}>
                         {player.originalWinPercentage.toFixed(1)}%
                         {/*<div className="items-center">
                           <div>{player.winPercentage.toFixed(1)}%</div>
