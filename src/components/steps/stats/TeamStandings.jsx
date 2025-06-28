@@ -576,7 +576,8 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     <div className="container mx-auto">
       {/* Season Info */}
       
-      <div className="mx-auto  -mx-4 md:mx-0">
+      <div className="mx-auto -mx-4 md:mx-0">
+        <div className="flex justify-between table-container">
               {/* Filters */}
       <div className="grid-simple grid-cols-1 md-grid-cols-2" style={{justifyItems:'left'}}>
      
@@ -604,6 +605,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
      
       </div>
 
+
               {/* Season/Career Toggle */}
       <div className="text-right" style={{justifyItems:'right'}}>
         <span className="flex items-center space-x-2">
@@ -616,6 +618,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
             <span className="text-sm text-neutral-600 table-desktop-only">&nbsp;&nbsp;&nbsp;All Time</span>
           </div>
         </span>
+    </div>
     </div>
     </div>
    {/* <div className="flex justify-between">
