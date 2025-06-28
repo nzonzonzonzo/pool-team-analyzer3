@@ -573,10 +573,10 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
   };
 
   return (
-    <div className="p-4">
+    <div className="container mx-auto">
       {/* Season Info */}
       
-      <div className="flex justify-between table-container -mx-4 md:mx-0">
+      <div className="mx-auto flex justify-between table-container -mx-4 md:mx-0">
               {/* Filters */}
       <div className="grid-simple grid-cols-1 md-grid-cols-2" style={{justifyItems:'left'}}>
      
