@@ -245,21 +245,159 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     if (!isOpen) return null;
 
     return (
-    <div className="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-start z-50 info-popup-backdrop overflow-y-auto pt-8" onClick={onClose} style={{backgroundColor:'rgba(42, 42, 42, 0.6)'}}>
-      <div className="bg-neutral-800 p-6 border rounded-lg max-w-3xl max-h-[85vh] overflow-y-auto m-4 w-full info-popup-container" onClick={(e) => e.stopPropagation()}>
-          <div className="flex justify-between items-center">
-            <div className=""><div className="text-xl font-semibold">{modalTeam}</div><div>Team History</div></div>
-            <button className="bg-transparent hover:opacity-80 transition-opacity" onClick={onClose}>
+    <div className="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-start z-50 info-popup-backdrop overflow-y-auto pt-8" onClick={onClose} style={{backgroundColor:'rgba(42, 42, 42, 0.6)', alignItems:'flex-start', backdropFilter:'blur(1px)'}}>
+      <div 
+        className="modal-container"
+        onClick={(e) => e.stopPropagation()}
+        style={{
+          backgroundColor: 'var(--neutral-800)',
+          width: '95%',
+          maxWidth: '48rem',
+          maxHeight: 'calc(100vh - 4rem)',
+          display: 'flex',
+          flexDirection: 'column',
+          overflow: 'hidden',
+          margin: '0 auto',
+          marginTop: '0.3rem' 
+        }}
+      >
+        {/* Fixed Header */}
+        <div 
+          style={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            padding: '.5rem',
+            backgroundColor: 'var(--bg-color)',
+            flexShrink: '0'
+          }}
+        >
+          <div>
+            <div className="text-xl font-semibold text-white">{modalTeam}</div>
+            <div className="text-neutral-400">Team History</div>
+          </div>
+          <button 
+            className="text-neutral-400 hover:text-white transition-colors" 
+            onClick={onClose}
+            style={{
+              background: 'transparent',
+              border: 'none',
+              padding: '0.5rem',
+              cursor: 'pointer'
+            }}
+          >
             <CloseIcon />
           </button>
-          </div>
-          <div className="p-6">
-            {children}
-          </div>
+        </div>
+        
+        {/* Scrollable Content */}
+        <div 
+          style={{
+            flex: '1',
+            overflowY: 'auto',
+            padding: '1.5rem',
+            backgroundColor: 'var(--bg-color)'
+          }}
+        >
+          {children}
         </div>
       </div>
-    );
-  };
+    </div>
+  );
+};
+
+const TeamStandingsHeader = () => {
+  return (
+    <div className="overflow-x-auto table-container schedule-table" style={{marginBottom: '0px'}}>
+      <table className="w-full">
+        <thead className="bg-neutral-50 border-b border-neutral-200">
+          <tr>
+            <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'5%'}}>
+              <div>
+                <span className="table-desktop-only">Rank</span>
+                <span className="table-mobile-only">#</span>
+              </div>
+            </th>
+            <th className="text-left text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'30%'}}>
+              Team
+            </th>
+            <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding table-desktop-only" style={{width:'5%'}}>
+              Players
+            </th>
+            <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'35%'}}>
+              <div className="table-desktop-only">Team Record</div>
+              <div className="table-mobile-only">Record</div>
+            </th>
+            <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'10%'}}>
+              <div>
+                <span className="table-desktop-only text-center">Win %</span>
+                <span className="table-mobile-only text-center">%</span>
+              </div>
+            </th>
+            {showCareer && (
+              <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding table-desktop-only" style={{width:'5%'}}>
+                Seasons
+              </th>
+            )}
+          </tr>
+        </thead>
+      </table>
+    </div>
+  );
+};
+
+const IndividualStandingsHeader = () => {
+  return (
+    <div className="overflow-x-auto table-container schedule-table" style={{marginBottom: '0px'}}>
+      <table className="w-full">
+        <thead className="bg-neutral-50 border-b border-neutral-200">
+          <tr>
+            <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'5%'}}>
+              <div>
+                <span className="table-desktop-only">Rank</span>
+                <span className="table-mobile-only">#</span>
+              </div>
+            </th>
+            <th className="text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'30%'}}>
+              <div className="text-left table-desktop-only" >Player</div>
+              <div className="text-center table-mobile-only">Player</div>
+            </th>
+            <th className="text-left text-xs font-medium text-neutral-500 uppercase table-cell-padding table-desktop-only" style={{width:'20%'}}>
+              Team
+            </th>
+            <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding table-desktop-only" style={{width:'5%'}}>
+              HCP
+            </th>
+            <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'15%'}}>
+              <div>
+                <span className="table-desktop-only text-center">Games</span>
+                <span className="table-mobile-only text-center">G</span>
+              </div>
+            </th>
+            <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'15%'}}>
+              <div>
+                <span className="table-desktop-only text-center">Matches</span>
+                <span className="table-mobile-only text-center">M</span>
+              </div>
+            </th>
+            <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'10%'}}>
+              <div>
+                <span className="table-desktop-only text-center">Win %</span>
+                <span className="table-mobile-only text-center">%</span>
+              </div>
+            </th>
+            {showCareer && (
+              <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding table-desktop-only" style={{width:'10%'}}>
+                Seasons
+              </th>
+            )}
+          </tr>
+        </thead>
+      </table>
+    </div>
+  );
+};
+
 
   const renderTeamStandings = () => {
   // Sort teams properly whether divisions are shown or not
@@ -277,7 +415,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     const divisions = Object.keys(dataToRender).sort();
 
     return (
-      <div className="overflow-x-auto -mx-4 md:mx-0" /*style={{maxHeight: '38rem'}}*/>
+      <div className="overflow-x-auto -mx-3 md:mx-0" /*style={{maxHeight: '38rem'}}*/>
         {divisions.map(division => (
           <div key={division} className="bg-white rounded-lg shadow-sm border border-neutral-200 overflow-hidden">
             {showDivisions && (
@@ -294,9 +432,9 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
 
             <div className="overflow-x-auto table-container" style={{paddingBottom:'20px', overflowY: 'auto', contain: 'layout'}}>
               <table className="w-full">
-                <thead className="bg-neutral-50 border-b border-neutral-200">
+               {/* <thead className="bg-neutral-50 border-b border-neutral-200">
                   <tr>
-                    <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'5%'}}>
+                    <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding " style={{width:'5%'}}>
                       <div>
                       <span className="table-desktop-only"> Rank</span>
                       <span className="table-mobile-only">#</span>
@@ -326,7 +464,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                       </th>
                     )}
                   </tr>
-                </thead>
+                </thead>*/}
                 <tbody className="bg-white divide-y divide-neutral-200">
                   {dataToRender[division].map((team, index) => (
                     <React.Fragment key={`${team.name}-${showCareer ? 'career' : 'current'}`}>
@@ -335,20 +473,20 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                         className="hover:bg-neutral-50 transition-colors cursor-pointer"
                         onClick={() => toggleTeamExpansion(team.name)}
                       >
-                        <td className="px-4 py-3 text-center font-medium text-neutral-900 table-cell-text-small table-cell-padding">
+                        <td className="px-4 py-3 text-center font-medium text-neutral-900 table-cell-text-small table-cell-padding" style={{width:'5%'}}>
                           {index + 1}
                         </td>
-                        <td className="px-4 py-3 font-medium text-neutral-900 table-cell-text-small table-cell-padding">
+                        <td className="px-4 py-3 font-medium text-neutral-900 table-cell-text-small table-cell-padding" style={{width:'30%'}}>
                               {expandedTeams.has(team.name) ? '▼' : '▶'} &nbsp;
                             {team.name}
                         </td>
-                        <td className="px-4 py-3 text-center text-neutral-600 table-cell-text-small table-cell-padding table-desktop-only">
+                        <td className="px-4 py-3 text-center text-neutral-600 table-cell-text-small table-cell-padding table-desktop-only" style={{width:'5%'}}>
                           {team.playerCount}
                         </td>
-                        <td className="px-4 py-3 text-center font-medium text-green-600 table-cell-text-small table-cell-padding">
+                        <td className="px-4 py-3 text-center font-medium text-green-600 table-cell-text-small table-cell-padding" style={{width:'35%'}}>
                           {team.teamWins} - {team.teamLosses} 
                         </td>
-                        <td className="px-4 py-3 text-center font-semibold text-neutral-900 table-cell-text-small table-cell-padding">
+                        <td className="px-4 py-3 text-center font-semibold text-neutral-900 table-cell-text-small table-cell-padding" style={{width:'10%'}}>
                           <div>
                       <span className="table-desktop-only text-center">{calculateActualTeamWinPercentage(team, matchDataToUse, showCareer).toFixed(1)}%</span>
                       <span className="table-mobile-only text-center">{calculateActualTeamWinPercentage(team, matchDataToUse, showCareer).toFixed(0)}%</span>
@@ -356,7 +494,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                           
                         </td>
                         {showCareer && (
-                          <td className="px-4 py-3 text-sm text-center text-neutral-600 table-cell-text-small table-cell-padding table-desktop-only">
+                          <td className="px-4 py-3 text-sm text-center text-neutral-600 table-cell-text-small table-cell-padding table-desktop-only" style={{width:'5%'}}>
                             {team.seasonsActive || 1}
                           </td>
                         )}
@@ -364,43 +502,29 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                       
                       {/* Expanded Player Rows */}
                       {expandedTeams.has(team.name) && (
-                        <tr className="bg-neutral-25">
+                        <tr className="bg-neutral-50">
                           <td colSpan={showCareer ? 7 : 6} className="px-4 py-0">
                             <div className="py-4">
-                              <div className="flex justify-between items-center mb-3">
-                                <h4 className="text-sm font-medium text-neutral-700">
-                                  {team.name} Players
-                                </h4>
-                                <button
-                                  onClick={(e) => {
-                                    e.stopPropagation();
-                                    openModal(team.name);
-                                  }}
-                                  className="px-3 py-1 bg-blue-600 text-white rounded-md text-xs hover:bg-blue-700 transition-colors"
-                                  style={{padding:'4px 2px'}}
-                                >
-                                  View Team History
-                                </button>
-                              </div>
+                              
                               <div className="overflow-hidden schedule-table -mx-2 md:mx-0" style={{ alignItems:'center'}}>
                                 <table className="w-full text-xs"  style={{width:'99.5%'}}>
                                   <thead className="bg-neutral-25 border-b border-neutral-100">
                                     <tr>
-                                      <th className="text-left text-xs font-medium text-neutral-500 uppercase " style={{width:'25%'}}>Player</th>
-                                      <th className="ext-center text-xs font-medium text-neutral-500 uppercase table-desktop-only" style={{width:'5%'}}>HCP</th>
+                                      <th className="text-left text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'25%'}}>Player</th>
+                                      <th className="ext-center text-xs font-medium text-neutral-500 uppercase table-desktop-only table-cell-padding" style={{width:'5%'}}>HCP</th>
                                       
-                                      <th className="text-center text-xs font-medium text-neutral-500 uppercase" style={{width:'15%'}}>
+                                      <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'15%'}}>
                                         <div>
                                           <span className="table-desktop-only text-center">Games</span>
                                           <span className="table-mobile-only text-center">G</span>
                                         </div>
                                       </th>
                  
-                                      <th className="text-center text-xs font-medium text-neutral-500 uppercase" style={{width:'15%'}}><div>
+                                      <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'15%'}}><div>
                                           <span className="table-desktop-only text-center">Matches</span>
                                           <span className="table-mobile-only text-center">M</span>
                                         </div></th>
-                                      <th className="text-center text-xs font-medium text-neutral-500 uppercase" style={{width:'10%'}}>
+                                      <th className="text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'10%'}}>
                                         <div>
                                           <span className="table-desktop-only text-center">Win %</span>
                                           <span className="table-mobile-only text-center">%</span>
@@ -461,6 +585,19 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                                   </tbody>
                                 </table>
                               </div>
+                              <div style={{textAlign:'right', alignItems:'right'}}>
+                              
+                                <button
+                                  onClick={(e) => {
+                                    e.stopPropagation();
+                                    openModal(team.name);
+                                  }}
+                                  className="px-3 py-1 bg-blue-600 text-white rounded-md text-xs hover:bg-blue-700 transition-colors"
+                                  style={{padding:'4px 2px'}}
+                                >
+                                  View Team History
+                                </button>
+                              </div>
                             </div>
                           </td>
                         </tr>
@@ -481,7 +618,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     const divisions = Object.keys(dataToRender).sort();
 
     return (
-      <div className="overflow-x-auto -mx-4 md:mx-0" style={{maxHeight: '60rem', overflowY: 'auto', minWidth:'200px'}}>
+      <div className="overflow-x-auto -mx-3 md:mx-0" /*style={{maxHeight: '60rem', overflowY: 'auto', minWidth:'200px'}}*/>
         {divisions.map(division => (
           <div key={division} className="bg-white border border-neutral-200 rounded-lg shadow-sm overflow-hidden">
             {showDivisions && (
@@ -498,7 +635,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
             
             <div className="overflow-x-auto table-container schedule-table" style={{paddingBottom:'20px', overflowY: 'auto'}}>
               <table className="w-full">
-                <thead className="bg-neutral-50 border-b border-neutral-200">
+              {/*  <thead className="bg-neutral-50 border-b border-neutral-200">
                   <tr>
                      <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'5%'}}>
                       <div>
@@ -510,38 +647,38 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                       <div className="text-left table-desktop-only"  style={{width:'20%'}}> Player</div>
                       <div className="text-center table-mobile-only"  style={{width:'35%'}}> Player</div>
                     </th>
-                    <th className="px-4 py-3 text-left text-xs font-medium text-neutral-500 uppercase tracking-wider table-desktop-only" style={{width:'20%'}}>Team</th>
-                    <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase tracking-wider table-desktop-only" style={{width:'5%'}}>HCP</th>
-                    <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase tracking-wider" style={{width:'15%'}}>
+                    <th className="px-4 py-3 text-left text-xs font-medium text-neutral-500 uppercase table-cell-padding table-desktop-only" style={{width:'20%'}}>Team</th>
+                    <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase table-desktop-only table-cell-padding" style={{width:'5%'}}>HCP</th>
+                    <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding" style={{width:'15%'}}>
                       <div>
                         <span className="table-desktop-only text-center">Games</span>
                         <span className="table-mobile-only text-center">G</span>
                       </div>
                     </th>
-                    <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase tracking-wider"style={{width:'15%'}}>
+                    <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding"style={{width:'15%'}}>
                       <div>
                         <span className="table-desktop-only text-center">Matches</span>
                         <span className="table-mobile-only text-center">M</span>
                       </div>
                     </th>
-                    <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase tracking-wider"style={{width:'10%'}}>
+                    <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase table-cell-padding"style={{width:'10%'}}>
                       <div>
                         <span className="table-desktop-only text-center">Win %</span>
                         <span className="table-mobile-only text-center">%</span>
                       </div>
                     </th>
                     {showCareer && (
-                      <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase tracking-wider table-desktop-only" style={{width:'10%'}}>Seasons</th>
+                      <th className="px-4 py-3 text-center text-xs font-medium text-neutral-500 uppercase table-desktop-only table-cell-padding" style={{width:'10%'}}>Seasons</th>
                     )}
                   </tr>
-                </thead>
+                </thead>*/}
                 <tbody className="bg-white divide-y divide-neutral-200">
                   {dataToRender[division].map((player, index) => (
                     <tr key={player.name} className="hover:bg-neutral-50 transition-colors">
-                      <td className="px-3 py-2 text-center table-cell-text-small table-cell-padding font-medium text-neutral-900">
+                      <td className="px-3 py-2 text-center table-cell-text-small table-cell-padding font-medium text-neutral-900" style={{width:'5%'}}>
                         {index + 1}
                       </td>
-                      <td className="px-3 py-2 table-cell-padding ">
+                      <td className="px-3 py-2 table-cell-padding "  style={{width:'25%'}}>
                        <div className="table-mobile-only">
                           <div className="table-cell-text-small table-cell-padding text-center font-medium text-neutral-900">{player.name} (HCP {player.handicap || '-'})</div>
                           <div className="text-xs text-center text-neutral-600">{player.team}</div>
@@ -551,21 +688,21 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
                         </div>
                      
                       </td>
-                      <td className="px-3 py-2 table-cell-text-small table-cell-padding  text-left text-neutral-600 table-desktop-only">
+                      <td className="px-3 py-2 table-cell-text-small table-cell-padding  text-left text-neutral-600 table-desktop-only" style={{width:'20%'}}>
                         {player.team} 
                       </td>
-                      <td className="px-3 py-2 table-cell-text-small table-cell-padding  text-center font-medium text-neutral-900 table-desktop-only">
+                      <td className="px-3 py-2 table-cell-text-small table-cell-padding  text-center font-medium text-neutral-900 table-desktop-only" style={{width:'5%'}}>
                         {player.handicap || '-'}
                       </td>
 
-                      <td className="px-3 py-2 table-cell-text-small table-cell-padding  text-center font-medium text-green-600">
+                      <td className="px-3 py-2 table-cell-text-small table-cell-padding  text-center font-medium text-green-600" style={{width:'15%'}}>
                         {player.gamesWon} - {player.gamesLost}
                       </td>
 
-                      <td className="px-3 py-2 table-cell-text-small table-cell-padding  text-center font-medium text-blue-600">
+                      <td className="px-3 py-2 table-cell-text-small table-cell-padding  text-center font-medium text-blue-600" style={{width:'10%'}}>
                         {player.matchesWon} - {player.matchesLost}
                       </td>
-                      <td className="px-4 py-3 table-cell-text-small table-cell-padding text-center font-semibold text-neutral-900">
+                      <td className="px-4 py-3 table-cell-text-small table-cell-padding text-center font-semibold text-neutral-900" style={{width:'10%'}}>
                         {player.originalWinPercentage.toFixed(1)}%
                         {/*<div className="items-center">
                           <div>{player.winPercentage.toFixed(1)}%</div>
@@ -600,8 +737,8 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
       {/* Season Info */}
 
        {/* Invisible trigger element - when this hits the header, filters become sticky */}
-      <div ref={triggerRef} className="sticky-trigger" style={{ 
-        height: '-60px', marginBottom: '-61px' }} />
+      <div ref={triggerRef} style={{ 
+        height: '-65px', marginBottom: '-66px' }} />
 
       {/* Sticky Filters Container */}
       <div 
@@ -654,6 +791,9 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     </div>
     </div>
     </div>
+    <div style={{paddingTop:'1.25rem'}}>
+    {showTeams ? <TeamStandingsHeader /> : <IndividualStandingsHeader />}
+  </div>
 </div>
 {isFiltersSticky && <div className="sticky-placeholder" />}
    {/* <div className="flex justify-between">

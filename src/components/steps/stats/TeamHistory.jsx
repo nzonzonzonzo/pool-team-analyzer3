@@ -185,7 +185,7 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
   return (
     <div className="transition-all duration-300">
       <div>
-        <div className="mx-auto schedule-table table-container" style={{ maxWidth: '50rem', backgroundColor: 'var(--card-bg)' }}>
+        <div className="mx-auto schedule-table table-container" style={{ maxWidth: '50rem', backgroundColor: 'var(--bg-color)' }}>
           <div className="text-right" style={{justifyItems:'right'}}>
              <div className="flex items-center gap-3 text-right">
             <span className="text-sm text-neutral-600"><div className="table-desktop-only"> Current Season &nbsp;&nbsp;</div><div className="table-mobile-only">Season/Career</div></span>
@@ -200,7 +200,7 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
       </div>
 
       {selectedTeam && teamHistory.length > 0 && (
-        <div className="-mx-8 md:mx-0" style={{paddingBottom:'20px', overflowY: 'auto', contain: 'layout'}}>
+        <div className="-mx-4 md:mx-0" style={{paddingBottom:'20px', overflowY: 'auto', contain: 'layout'}}>
          {/* <h3 className="text-center">{selectedTeam}</h3>*/}
           <div>
             {groupMatchesByDate(teamHistory).map(({ date, opponent, matches }) => (
