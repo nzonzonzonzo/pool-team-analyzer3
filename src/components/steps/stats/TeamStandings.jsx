@@ -1,7 +1,8 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { loadStatsData } from '../../../utils/StatsDataLoader';
 import AvailabilityToggle from '../../shared/AvailabilityToggle';
 import TeamHistory from './TeamHistory';
+
 
 
 const CloseIcon = () => (
@@ -71,6 +72,26 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
   // New toggles
   const [showDivisions, setShowDivisions] = useState(false);
   const [showTeams, setShowTeams] = useState(true);
+
+    const [isFiltersSticky, setIsFiltersSticky] = useState(false);
+  const filtersRef = useRef(null);
+  const triggerRef = useRef(null);
+
+  // Monitor scroll to determine when filters should be sticky
+  useEffect(() => {
+    const handleScroll = () => {
+      if (triggerRef.current) {
+        const triggerRect = triggerRef.current.getBoundingClientRect();
+        const headerHeight = 150; // Your fixed header height
+        
+        // Make sticky when the trigger element reaches the header
+        setIsFiltersSticky(triggerRect.top <= headerHeight);
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   useEffect(() => {
     loadData();
@@ -256,7 +277,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     const divisions = Object.keys(dataToRender).sort();
 
     return (
-      <div className="overflow-x-auto -mx-4 md:mx-0" style={{maxHeight: '38rem'}}>
+      <div className="overflow-x-auto -mx-4 md:mx-0" /*style={{maxHeight: '38rem'}}*/>
         {divisions.map(division => (
           <div key={division} className="bg-white rounded-lg shadow-sm border border-neutral-200 overflow-hidden">
             {showDivisions && (
@@ -572,12 +593,24 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     );
   };
 
+
+
   return (
     <div className="container mx-auto">
       {/* Season Info */}
+
+       {/* Invisible trigger element - when this hits the header, filters become sticky */}
+      <div ref={triggerRef} className="sticky-trigger" style={{ 
+        height: '-60px', marginBottom: '-61px' }} />
+
+      {/* Sticky Filters Container */}
+      <div 
+        ref={filtersRef}
+        className={`filters-sticky-container ${isFiltersSticky ? 'is-sticky' : ''}`}
+      >
       
-      <div className="mx-auto table-container -mx-4 md:mx-0">
-        <div className="flex justify-between ">
+      <div className="mx-auto table-container" style={{maxWidth:'1125px'}}>
+        <div className="flex justify-between">
               {/* Filters */}
       <div className="grid-simple grid-cols-1 md-grid-cols-2" style={{justifyItems:'left'}}>
      
@@ -621,6 +654,8 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
     </div>
     </div>
     </div>
+</div>
+{isFiltersSticky && <div className="sticky-placeholder" />}
    {/* <div className="flex justify-between">
         <span className="text-sm font-semibold text-neutral-800">
           {showCareer 
