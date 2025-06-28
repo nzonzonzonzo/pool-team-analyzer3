@@ -70,7 +70,7 @@ const UnifiedStandings = ({ currentSeasonData, allTimeData, allHistoricalMatches
   const [modalTeam, setModalTeam] = useState('');
   
   // New toggles
-  const [showDivisions, setShowDivisions] = useState(false);
+  const [showDivisions, setShowDivisions] = useState(true);
   const [showTeams, setShowTeams] = useState(true);
 
     const [isFiltersSticky, setIsFiltersSticky] = useState(false);
