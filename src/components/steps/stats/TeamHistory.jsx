@@ -205,7 +205,7 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
           <div>
             {groupMatchesByDate(teamHistory).map(({ date, opponent, matches }) => (
               <div key={`${date}-${opponent}`} className="border-neutral-200 overflow-hidden shadow" style={{paddingTop:'15px'}}>
-                <div className="bg-neutral-100">
+                <div className="bg-color px-2 mb-1">
                   <div className="text-neutral-800">
                     {formatDateWithYear(date)} 
                   </div>
