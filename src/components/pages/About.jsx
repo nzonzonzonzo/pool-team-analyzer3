@@ -76,7 +76,7 @@ const AccordionSection = ({ id, title, children }) => {
   };
 
   return (
-    <div className="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-start z-50 info-popup-backdrop overflow-y-auto pt-8">
+    <div className="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-start z-50 info-popup-backdrop overflow-y-auto pt-8" style={{alignItems:'start'}}>
       <div className="bg-neutral-800 p-6 border rounded-lg max-w-3xl max-h-[85vh] overflow-y-auto m-4 w-full info-popup-container" onClick={(e) => e.stopPropagation()}>
         <div className="flex justify-between items-start mb-6">
           <h2 className="text-2xl font-semibold text-neutral-700">How the Pool Team Stats Analyzer Works</h2>
