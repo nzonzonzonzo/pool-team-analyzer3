@@ -1,4 +1,4 @@
-name: FULL SCHEDULE SCRAPER
+name: "FULL SCHEDULE SCRAPER"
 
 on:
   schedule:
@@ -41,47 +41,47 @@ jobs:
           elif [ -f "public/data/season_schedule_latest.json" ]; then
             # Check if the existing schedule is for the current season
             python3 -c "
-          import json
-          import datetime
-          
-          def determine_current_season():
-              today = datetime.datetime.now()
-              month = today.month
-              year = today.year
-              
-              if 1 <= month <= 5:
-                  if month == 1 and today.day < 15:
-                      return {'name': 'Fall', 'year': year - 1}
-                  else:
-                      return {'name': 'Spring', 'year': year}
-              elif 5 <= month <= 9:
-                  if month == 5 and today.day < 21:
-                      return {'name': 'Spring', 'year': year}
-                  elif month == 9 and today.day < 19:
-                      return {'name': 'Summer', 'year': year}
-                  else:
-                      return {'name': 'Fall', 'year': year} if month == 9 else {'name': 'Summer', 'year': year}
-              else:
-                  return {'name': 'Fall', 'year': year}
-          
-          try:
-              with open('public/data/season_schedule_latest.json', 'r') as f:
-                  data = json.load(f)
-              
-              current_season = determine_current_season()
-              existing_season = data.get('season', {})
-              
-              if (existing_season.get('name') == current_season['name'] and 
-                  existing_season.get('year') == current_season['year']):
-                  print('SCHEDULE_EXISTS=true')
-                  exit(0)
-              else:
-                  print('SCHEDULE_EXISTS=false')
-                  exit(1)
-          except:
-              print('SCHEDULE_EXISTS=false')
-              exit(1)
-          " && echo "schedule_exists=true" >> $GITHUB_OUTPUT || echo "schedule_exists=false" >> $GITHUB_OUTPUT
+import json
+import datetime
+
+def determine_current_season():
+    today = datetime.datetime.now()
+    month = today.month
+    year = today.year
+    
+    if 1 <= month <= 5:
+        if month == 1 and today.day < 15:
+            return {'name': 'Fall', 'year': year - 1}
+        else:
+            return {'name': 'Spring', 'year': year}
+    elif 5 <= month <= 9:
+        if month == 5 and today.day < 21:
+            return {'name': 'Spring', 'year': year}
+        elif month == 9 and today.day < 19:
+            return {'name': 'Summer', 'year': year}
+        else:
+            return {'name': 'Fall', 'year': year} if month == 9 else {'name': 'Summer', 'year': year}
+    else:
+        return {'name': 'Fall', 'year': year}
+
+try:
+    with open('public/data/season_schedule_latest.json', 'r') as f:
+        data = json.load(f)
+    
+    current_season = determine_current_season()
+    existing_season = data.get('season', {})
+    
+    if (existing_season.get('name') == current_season['name'] and 
+        existing_season.get('year') == current_season['year']):
+        print('SCHEDULE_EXISTS=true')
+        exit(0)
+    else:
+        print('SCHEDULE_EXISTS=false')
+        exit(1)
+except:
+    print('SCHEDULE_EXISTS=false')
+    exit(1)
+" && echo "schedule_exists=true" >> $GITHUB_OUTPUT || echo "schedule_exists=false" >> $GITHUB_OUTPUT
           else
             echo "schedule_exists=false" >> $GITHUB_OUTPUT
           fi
@@ -105,15 +105,15 @@ jobs:
           else
             # Get season info from the generated file for commit message
             SEASON_INFO=$(python3 -c "
-            import json
-            try:
-                with open('public/data/season_schedule_latest.json', 'r') as f:
-                    data = json.load(f)
-                season = data.get('season', {})
-                print(f\"{season.get('name', 'Unknown')} {season.get('year', 'Unknown')}\")
-            except:
-                print('New Season')
-            ")
+import json
+try:
+    with open('public/data/season_schedule_latest.json', 'r') as f:
+        data = json.load(f)
+    season = data.get('season', {})
+    print(f\"{season.get('name', 'Unknown')} {season.get('year', 'Unknown')}\")
+except:
+    print('New Season')
+")
             git commit -m "Add full schedule data for $SEASON_INFO season: $(date)"
             git push
           fi
