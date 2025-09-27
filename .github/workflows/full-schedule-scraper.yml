@@ -91,7 +91,7 @@ except:
         env:
           AUTH_COOKIE: ${{ secrets.AUTH_COOKIE }}
         run: |
-          echo "Running full schedule scraper for new season..."
+          echo "🏆 Running full schedule scraper for new season..."
           python ./scrapers/full_schedule_scraper.py
           
       - name: Commit and push new schedule data
@@ -121,5 +121,5 @@ except:
       - name: Skip message
         if: steps.check_schedule.outputs.schedule_exists == 'true' && steps.check_schedule.outputs.force_run != 'true'
         run: |
-          echo "Schedule for current season already exists. Skipping scrape."
+          echo "✅ Schedule for current season already exists. Skipping scrape."
           echo "Use 'force_run: true' in manual trigger to override."
