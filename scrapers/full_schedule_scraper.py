@@ -10,7 +10,8 @@ import time
 import os
 from datetime import datetime
 
-
+# Get authentication cookie from environment variable
+AUTH_COOKIE = os.environ.get('AUTH_COOKIE', '')
 
 # Headers with authentication
 HEADERS = {
