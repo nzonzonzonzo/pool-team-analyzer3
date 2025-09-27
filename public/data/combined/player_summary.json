@@ -837,7 +837,7 @@
   },
   "John Bates": {
     "name": "John Bates",
-    "current_team": "Pocketeers",
+    "current_team": "Ball So Hard",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -849,8 +849,8 @@
     "total_matches": 56,
     "experience_level": "experienced",
     "team_history": [
-      "Ball So Hard",
-      "Pocketeers"
+      "Pocketeers",
+      "Ball So Hard"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -876,7 +876,7 @@
   },
   "Artem Belov": {
     "name": "Artem Belov",
-    "current_team": "Pocketeers",
+    "current_team": "Ball So Hard",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -888,8 +888,8 @@
     "total_matches": 122,
     "experience_level": "experienced",
     "team_history": [
-      "Ball So Hard",
-      "Pocketeers"
+      "Pocketeers",
+      "Ball So Hard"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -2815,7 +2815,7 @@
   },
   "Jonathan Lee": {
     "name": "Jonathan Lee",
-    "current_team": "Japanese Break Fast",
+    "current_team": "MonGods",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -2827,8 +2827,8 @@
     "total_matches": 53,
     "experience_level": "experienced",
     "team_history": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -2854,7 +2854,7 @@
   },
   "Paul Aldana": {
     "name": "Paul Aldana",
-    "current_team": "Japanese Break Fast",
+    "current_team": "MonGods",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -2866,8 +2866,8 @@
     "total_matches": 64,
     "experience_level": "experienced",
     "team_history": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -2893,7 +2893,7 @@
   },
   "Andrew Chen": {
     "name": "Andrew Chen",
-    "current_team": "Japanese Break Fast",
+    "current_team": "MonGods",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -2905,8 +2905,8 @@
     "total_matches": 40,
     "experience_level": "experienced",
     "team_history": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3730,7 +3730,7 @@
   },
   "Alex Xie": {
     "name": "Alex Xie",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 7,
     "handicap_trend": "decreasing",
     "handicap_changed_recently": true,
@@ -3742,8 +3742,8 @@
     "total_matches": 113,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3769,7 +3769,7 @@
   },
   "Javier Izarra": {
     "name": "Javier Izarra",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -3781,8 +3781,8 @@
     "total_matches": 68,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3808,7 +3808,7 @@
   },
   "Ana Yin": {
     "name": "Ana Yin",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 4,
     "handicap_trend": "decreasing",
     "handicap_changed_recently": true,
@@ -3820,8 +3820,8 @@
     "total_matches": 77,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3847,7 +3847,7 @@
   },
   "Jorge Carrillo": {
     "name": "Jorge Carrillo",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -3859,8 +3859,8 @@
     "total_matches": 84,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3888,8 +3888,8 @@
     "name": "Darrell Beirne",
     "current_team": "Chalk -N- Bourbon",
     "current_handicap": 5,
-    "handicap_trend": "stable",
-    "handicap_changed_recently": false,
+    "handicap_trend": "decreasing",
+    "handicap_changed_recently": true,
     "recent_win_percentage": 60.0,
     "career_win_rate": 0.5945945945945946,
     "elo_rating": 1793.837837837838,
@@ -4608,7 +4608,7 @@
   },
   "Eric Chapdelaine": {
     "name": "Eric Chapdelaine",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 9,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -4620,8 +4620,8 @@
     "total_matches": 71,
     "experience_level": "experienced",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -4685,7 +4685,7 @@
   },
   "Don Close": {
     "name": "Don Close",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -4697,8 +4697,8 @@
     "total_matches": 82,
     "experience_level": "experienced",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -4724,7 +4724,7 @@
   },
   "Carlos Zarzuela": {
     "name": "Carlos Zarzuela",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 8,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -4736,8 +4736,8 @@
     "total_matches": 82,
     "experience_level": "experienced",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -4877,7 +4877,7 @@
   },
   "Natalie Tsvetkova": {
     "name": "Natalie Tsvetkova",
-    "current_team": "Japanese Break Fast",
+    "current_team": "MonGods",
     "current_handicap": 4,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -4889,8 +4889,8 @@
     "total_matches": 28,
     "experience_level": "intermediate",
     "team_history": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -4916,7 +4916,7 @@
   },
   "Anik Zingariello": {
     "name": "Anik Zingariello",
-    "current_team": "Japanese Break Fast",
+    "current_team": "MonGods",
     "current_handicap": 3,
     "handicap_trend": "decreasing",
     "handicap_changed_recently": true,
@@ -4928,8 +4928,8 @@
     "total_matches": 40,
     "experience_level": "experienced",
     "team_history": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -5031,7 +5031,7 @@
   },
   "Thomas Tran": {
     "name": "Thomas Tran",
-    "current_team": "Japanese Break Fast",
+    "current_team": "MonGods",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -5043,8 +5043,8 @@
     "total_matches": 30,
     "experience_level": "intermediate",
     "team_history": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -5146,7 +5146,7 @@
   },
   "Brian Ge": {
     "name": "Brian Ge",
-    "current_team": "Japanese Break Fast",
+    "current_team": "MonGods",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -5158,8 +5158,8 @@
     "total_matches": 48,
     "experience_level": "experienced",
     "team_history": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -5413,10 +5413,10 @@
   },
   "Ted Yoo": {
     "name": "Ted Yoo",
-    "current_team": "Japanese Break Fast",
+    "current_team": "MonGods",
     "current_handicap": 5,
-    "handicap_trend": "stable",
-    "handicap_changed_recently": false,
+    "handicap_trend": "decreasing",
+    "handicap_changed_recently": true,
     "recent_win_percentage": 80.0,
     "career_win_rate": 0.625,
     "elo_rating": 1870.0,
@@ -5425,8 +5425,8 @@
     "total_matches": 40,
     "experience_level": "experienced",
     "team_history": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -6250,7 +6250,7 @@
   },
   "Chris Green": {
     "name": "Chris Green",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -6262,8 +6262,8 @@
     "total_matches": 50,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -6441,7 +6441,7 @@
   },
   "Jason Dumond": {
     "name": "Jason Dumond",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -6453,8 +6453,8 @@
     "total_matches": 48,
     "experience_level": "experienced",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -6792,8 +6792,8 @@
     "name": "Michael Schneider",
     "current_team": "Perfect Rack",
     "current_handicap": 2,
-    "handicap_trend": "stable",
-    "handicap_changed_recently": false,
+    "handicap_trend": "decreasing",
+    "handicap_changed_recently": true,
     "recent_win_percentage": 60.0,
     "career_win_rate": 0.4838709677419355,
     "elo_rating": 1557.5483870967741,
@@ -6982,8 +6982,8 @@
     "name": "Jonathan Lindsay",
     "current_team": "Chalk -N- Bourbon",
     "current_handicap": 5,
-    "handicap_trend": "stable",
-    "handicap_changed_recently": false,
+    "handicap_trend": "decreasing",
+    "handicap_changed_recently": true,
     "recent_win_percentage": 60.0,
     "career_win_rate": 0.5471698113207547,
     "elo_rating": 1710.867924528302,
@@ -7020,8 +7020,8 @@
     "name": "Craig Kamenitz",
     "current_team": "Chalk -N- Bourbon",
     "current_handicap": 4,
-    "handicap_trend": "stable",
-    "handicap_changed_recently": false,
+    "handicap_trend": "decreasing",
+    "handicap_changed_recently": true,
     "recent_win_percentage": 60.0,
     "career_win_rate": 0.6774193548387096,
     "elo_rating": 2018.967741935484,
@@ -9418,7 +9418,7 @@
   },
   "Aldana Rodriguez": {
     "name": "Aldana Rodriguez",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 2,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -9430,8 +9430,8 @@
     "total_matches": 19,
     "experience_level": "intermediate",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11395,7 +11395,7 @@
   },
   "Jared Cohen": {
     "name": "Jared Cohen",
-    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
+    "current_team": "4 Q People",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11407,8 +11407,8 @@
     "total_matches": 70,
     "experience_level": "experienced",
     "team_history": [
-      "4 Q People",
-      "Lock,Chalk & 2 Smoking Ferrules"
+      "Lock,Chalk & 2 Smoking Ferrules",
+      "4 Q People"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11434,7 +11434,7 @@
   },
   "Mark Khaimov": {
     "name": "Mark Khaimov",
-    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
+    "current_team": "4 Q People",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11446,8 +11446,8 @@
     "total_matches": 56,
     "experience_level": "experienced",
     "team_history": [
-      "4 Q People",
-      "Lock,Chalk & 2 Smoking Ferrules"
+      "Lock,Chalk & 2 Smoking Ferrules",
+      "4 Q People"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11473,7 +11473,7 @@
   },
   "Peter Negron": {
     "name": "Peter Negron",
-    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
+    "current_team": "4 Q People",
     "current_handicap": 4,
     "handicap_trend": "decreasing",
     "handicap_changed_recently": true,
@@ -11485,8 +11485,8 @@
     "total_matches": 69,
     "experience_level": "experienced",
     "team_history": [
-      "4 Q People",
-      "Lock,Chalk & 2 Smoking Ferrules"
+      "Lock,Chalk & 2 Smoking Ferrules",
+      "4 Q People"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11892,7 +11892,7 @@
   },
   "Peter Fisher": {
     "name": "Peter Fisher",
-    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
+    "current_team": "4 Q People",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11904,8 +11904,8 @@
     "total_matches": 71,
     "experience_level": "experienced",
     "team_history": [
-      "4 Q People",
-      "Lock,Chalk & 2 Smoking Ferrules"
+      "Lock,Chalk & 2 Smoking Ferrules",
+      "4 Q People"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -12615,7 +12615,7 @@
   },
   "Tom Kane": {
     "name": "Tom Kane",
-    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
+    "current_team": "4 Q People",
     "current_handicap": 5,
     "handicap_trend": "increasing",
     "handicap_changed_recently": true,
@@ -12627,8 +12627,8 @@
     "total_matches": 48,
     "experience_level": "experienced",
     "team_history": [
-      "4 Q People",
-      "Lock,Chalk & 2 Smoking Ferrules"
+      "Lock,Chalk & 2 Smoking Ferrules",
+      "4 Q People"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -12999,7 +12999,7 @@
   },
   "Scott Van Wye": {
     "name": "Scott Van Wye",
-    "current_team": "Lock,Chalk & 2 Smoking Ferrules",
+    "current_team": "4 Q People",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -13011,8 +13011,8 @@
     "total_matches": 13,
     "experience_level": "novice",
     "team_history": [
-      "4 Q People",
-      "Lock,Chalk & 2 Smoking Ferrules"
+      "Lock,Chalk & 2 Smoking Ferrules",
+      "4 Q People"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -14330,7 +14330,7 @@
   },
   "Kat Pearl": {
     "name": "Kat Pearl",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -14342,8 +14342,8 @@
     "total_matches": 0,
     "experience_level": "novice",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -15245,7 +15245,7 @@
   },
   "Eric Close": {
     "name": "Eric Close",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -15257,8 +15257,8 @@
     "total_matches": 0,
     "experience_level": "novice",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
