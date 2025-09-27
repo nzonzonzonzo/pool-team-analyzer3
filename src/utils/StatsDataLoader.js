@@ -69,6 +69,7 @@ async function loadHistoricalData(basePath) {
   
   // Known historical seasons to try loading
   const seasonsToLoad = [
+    { name: 'summer', year: 2025 }
     { name: 'spring', year: 2025 }
   ];
   
