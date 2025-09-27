@@ -2583,17 +2583,6 @@
       {
         "team": "Always Going For The Nine",
         "handicap": 6,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
-        "division": "Mizerak Division",
-        "season_name": "Current",
-        "season_year": 2025
-      },
-      {
-        "team": "Always Going For The Nine",
-        "handicap": 6,
         "wins": 26,
         "losses": 37,
         "total": 63,
@@ -2607,7 +2596,7 @@
     "total_wins": 26,
     "total_losses": 37,
     "career_win_rate": 0.4126984126984127,
-    "total_seasons": 2,
+    "total_seasons": 1,
     "unique_opponents": 8,
     "teams_played_for": [
       "Always Going For The Nine"
@@ -2615,11 +2604,6 @@
     "recent_win_rate": 0.0,
     "recent_form": "poor",
     "handicap_history": [
-      [
-        "Current",
-        2025,
-        6
-      ],
       [
         "Spring",
         2025,
@@ -3449,6 +3433,17 @@
       {
         "team": "Always Going For The Nine",
         "handicap": 5,
+        "wins": 0,
+        "losses": 0,
+        "total": 0,
+        "win_percentage": "0%",
+        "division": "Mizerak Division",
+        "season_name": "Current",
+        "season_year": 2025
+      },
+      {
+        "team": "Always Going For The Nine",
+        "handicap": 5,
         "wins": 37,
         "losses": 31,
         "total": 68,
@@ -3462,7 +3457,7 @@
     "total_wins": 37,
     "total_losses": 31,
     "career_win_rate": 0.5441176470588235,
-    "total_seasons": 1,
+    "total_seasons": 2,
     "unique_opponents": 8,
     "teams_played_for": [
       "Always Going For The Nine"
@@ -3470,6 +3465,11 @@
     "recent_win_rate": 0.7,
     "recent_form": "excellent",
     "handicap_history": [
+      [
+        "Current",
+        2025,
+        5
+      ],
       [
         "Spring",
         2025,
@@ -12529,8 +12529,8 @@
     "total_seasons": 3,
     "unique_opponents": 14,
     "teams_played_for": [
-      "Ball So Hard",
-      "Pocketeers"
+      "Pocketeers",
+      "Ball So Hard"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -13359,8 +13359,8 @@
     "total_seasons": 3,
     "unique_opponents": 16,
     "teams_played_for": [
-      "Ball So Hard",
-      "Pocketeers"
+      "Pocketeers",
+      "Ball So Hard"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -16502,7 +16502,7 @@
     "stats": [
       {
         "team": "Continue Break",
-        "handicap": 7,
+        "handicap": 6,
         "wins": 0,
         "losses": 0,
         "total": 0,
@@ -16549,7 +16549,7 @@
       [
         "Current",
         2025,
-        7
+        6
       ],
       [
         "Spring",
@@ -16562,7 +16562,7 @@
         7
       ]
     ],
-    "handicap_trend": "stable",
+    "handicap_trend": "increasing",
     "current_handicap": 7,
     "handicap_changed_recently": false,
     "handicap_performance": {
@@ -36289,7 +36289,7 @@
     ],
     "stats": [
       {
-        "team": "Shanking Redemptions",
+        "team": "Fleetwood Rack",
         "handicap": 4,
         "wins": 0,
         "losses": 0,
@@ -36329,6 +36329,7 @@
     "total_seasons": 3,
     "unique_opponents": 15,
     "teams_played_for": [
+      "Fleetwood Rack",
       "Shanking Redemptions"
     ],
     "recent_win_rate": 0.4,
@@ -42357,8 +42358,8 @@
     "total_seasons": 3,
     "unique_opponents": 16,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -42951,8 +42952,8 @@
     "total_seasons": 3,
     "unique_opponents": 12,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.5,
     "recent_form": "average",
@@ -43541,8 +43542,8 @@
     "total_seasons": 3,
     "unique_opponents": 13,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -55935,8 +55936,8 @@
     "total_seasons": 3,
     "unique_opponents": 24,
     "teams_played_for": [
-      "Lafayette St.",
-      "Instinct Void"
+      "Instinct Void",
+      "Lafayette St."
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -56681,8 +56682,8 @@
     "total_seasons": 3,
     "unique_opponents": 14,
     "teams_played_for": [
-      "Lafayette St.",
-      "Instinct Void"
+      "Instinct Void",
+      "Lafayette St."
     ],
     "recent_win_rate": 0.5,
     "recent_form": "average",
@@ -57373,8 +57374,8 @@
     "total_seasons": 3,
     "unique_opponents": 15,
     "teams_played_for": [
-      "Lafayette St.",
-      "Instinct Void"
+      "Instinct Void",
+      "Lafayette St."
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -58213,8 +58214,8 @@
     "total_seasons": 3,
     "unique_opponents": 20,
     "teams_played_for": [
-      "Lafayette St.",
-      "Instinct Void"
+      "Instinct Void",
+      "Lafayette St."
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -73474,8 +73475,8 @@
     "total_seasons": 3,
     "unique_opponents": 9,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -73984,8 +73985,8 @@
     "total_seasons": 3,
     "unique_opponents": 11,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -74850,8 +74851,8 @@
     "total_seasons": 3,
     "unique_opponents": 7,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -76210,8 +76211,8 @@
     "total_seasons": 3,
     "unique_opponents": 10,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -76716,7 +76717,7 @@
     ],
     "stats": [
       {
-        "team": "Shanking Redemptions",
+        "team": "Fleetwood Rack",
         "handicap": 5,
         "wins": 0,
         "losses": 0,
@@ -76756,6 +76757,7 @@
     "total_seasons": 3,
     "unique_opponents": 12,
     "teams_played_for": [
+      "Fleetwood Rack",
       "Shanking Redemptions"
     ],
     "recent_win_rate": 0.4,
@@ -77216,7 +77218,7 @@
     ],
     "stats": [
       {
-        "team": "Shanking Redemptions",
+        "team": "Fleetwood Rack",
         "handicap": 5,
         "wins": 0,
         "losses": 0,
@@ -77256,6 +77258,7 @@
     "total_seasons": 3,
     "unique_opponents": 10,
     "teams_played_for": [
+      "Fleetwood Rack",
       "Shanking Redemptions"
     ],
     "recent_win_rate": 0.4,
@@ -77560,7 +77563,7 @@
     ],
     "stats": [
       {
-        "team": "Shanking Redemptions",
+        "team": "Fleetwood Rack",
         "handicap": 2,
         "wins": 0,
         "losses": 0,
@@ -77600,6 +77603,7 @@
     "total_seasons": 3,
     "unique_opponents": 5,
     "teams_played_for": [
+      "Fleetwood Rack",
       "Shanking Redemptions"
     ],
     "recent_win_rate": 0.6,
@@ -78256,7 +78260,7 @@
     ],
     "stats": [
       {
-        "team": "Shanking Redemptions",
+        "team": "Fleetwood Rack",
         "handicap": 6,
         "wins": 0,
         "losses": 0,
@@ -78296,6 +78300,7 @@
     "total_seasons": 3,
     "unique_opponents": 18,
     "teams_played_for": [
+      "Fleetwood Rack",
       "Shanking Redemptions"
     ],
     "recent_win_rate": 0.4,
@@ -79438,8 +79443,8 @@
     "total_seasons": 3,
     "unique_opponents": 11,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -91078,8 +91083,8 @@
     "total_seasons": 3,
     "unique_opponents": 15,
     "teams_played_for": [
-      "Lafayette St.",
-      "Instinct Void"
+      "Instinct Void",
+      "Lafayette St."
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -93981,9 +93986,9 @@
     "total_seasons": 3,
     "unique_opponents": 5,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
       "Shooting Willy Nilly",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.0,
     "recent_form": "poor",
@@ -94567,9 +94572,9 @@
     "total_seasons": 3,
     "unique_opponents": 15,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
       "Shooting Willy Nilly",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -95177,9 +95182,9 @@
     "total_seasons": 3,
     "unique_opponents": 13,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
       "Shooting Willy Nilly",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -122393,7 +122398,7 @@
     ],
     "stats": [
       {
-        "team": "Shanking Redemptions",
+        "team": "Fleetwood Rack",
         "handicap": 4,
         "wins": 0,
         "losses": 0,
@@ -122433,6 +122438,7 @@
     "total_seasons": 3,
     "unique_opponents": 11,
     "teams_played_for": [
+      "Fleetwood Rack",
       "Shanking Redemptions"
     ],
     "recent_win_rate": 0.4,
@@ -126519,7 +126525,7 @@
     ],
     "stats": [
       {
-        "team": "Shanking Redemptions",
+        "team": "Fleetwood Rack",
         "handicap": 4,
         "wins": 0,
         "losses": 0,
@@ -126559,6 +126565,7 @@
     "total_seasons": 3,
     "unique_opponents": 8,
     "teams_played_for": [
+      "Fleetwood Rack",
       "Shanking Redemptions"
     ],
     "recent_win_rate": 0.0,
@@ -133795,9 +133802,9 @@
     "total_seasons": 3,
     "unique_opponents": 14,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
       "Shooting Willy Nilly",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -134235,8 +134242,8 @@
     "total_seasons": 1,
     "unique_opponents": 8,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -134686,9 +134693,9 @@
     "total_seasons": 3,
     "unique_opponents": 8,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
       "Shooting Willy Nilly",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -160125,8 +160132,8 @@
     "total_seasons": 3,
     "unique_opponents": 16,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -160798,8 +160805,8 @@
     "total_seasons": 3,
     "unique_opponents": 14,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -161625,8 +161632,8 @@
     "total_seasons": 3,
     "unique_opponents": 18,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -166966,8 +166973,8 @@
     "total_seasons": 3,
     "unique_opponents": 15,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -174619,8 +174626,8 @@
     "total_seasons": 3,
     "unique_opponents": 11,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -174838,8 +174845,8 @@
     "total_seasons": 1,
     "unique_opponents": 1,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -175769,9 +175776,9 @@
     "total_seasons": 3,
     "unique_opponents": 5,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
       "Shooting Willy Nilly",
-      "Because 7 8 9"
+      "Because 7 8 9",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -177233,8 +177240,8 @@
     "total_seasons": 1,
     "unique_opponents": 1,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -179366,17 +179373,6 @@
       {
         "team": "Always Going For The Nine",
         "handicap": 7,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
-        "division": "Mizerak Division",
-        "season_name": "Current",
-        "season_year": 2025
-      },
-      {
-        "team": "Always Going For The Nine",
-        "handicap": 7,
         "wins": 42,
         "losses": 30,
         "total": 72,
@@ -179390,7 +179386,7 @@
     "total_wins": 42,
     "total_losses": 30,
     "career_win_rate": 0.5833333333333334,
-    "total_seasons": 2,
+    "total_seasons": 1,
     "unique_opponents": 7,
     "teams_played_for": [
       "Always Going For The Nine"
@@ -179398,11 +179394,6 @@
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
     "handicap_history": [
-      [
-        "Current",
-        2025,
-        7
-      ],
       [
         "Summer",
         2025,
@@ -191568,8 +191559,8 @@
     "total_seasons": 2,
     "unique_opponents": 3,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Shooting Willy Nilly"
+      "Shooting Willy Nilly",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.3333333333333333,
     "recent_form": "poor",
@@ -191889,8 +191880,8 @@
     "total_seasons": 2,
     "unique_opponents": 7,
     "teams_played_for": [
-      "\"Because 7 8 9\"",
-      "Shooting Willy Nilly"
+      "Shooting Willy Nilly",
+      "\"Because 7 8 9\""
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -195944,7 +195935,7 @@
     ],
     "stats": [
       {
-        "team": "Shanking Redemptions",
+        "team": "Fleetwood Rack",
         "handicap": 3,
         "wins": 0,
         "losses": 0,
@@ -195973,6 +195964,7 @@
     "total_seasons": 2,
     "unique_opponents": 3,
     "teams_played_for": [
+      "Fleetwood Rack",
       "Shanking Redemptions"
     ],
     "recent_win_rate": 0.3333333333333333,
