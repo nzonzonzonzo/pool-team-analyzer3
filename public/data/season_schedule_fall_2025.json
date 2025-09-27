@@ -1,0 +1,5100 @@
+{
+  "season": {
+    "name": "Fall",
+    "year": 2025
+  },
+  "extracted_at": "2025-09-27T18:50:32.583295",
+  "total_teams": 48,
+  "successful_extractions": 48,
+  "failed_extractions": 0,
+  "team_schedules": {
+    "Always Going For The Nine": {
+      "team": "Always Going For The Nine",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "Silent Predators",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Instinct Void",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Doom",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Snookers And Blow",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "I'm Chalkin' Over Here",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "I'd Hit That",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "7:45pm",
+          "opponent": "Perfect Rack",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "The Ballers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Es - Cue - Me",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Shooting Willy Nilly",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "Cue Tang Clan",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "UES Pintsmen": {
+      "team": "UES Pintsmen",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "7:45pm",
+          "opponent": "Pickpockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Seal Team 8-Ball",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "Japanese Break Fast",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "7:45pm",
+          "opponent": "Lock,Chalk & 2 Smoking Ferrules",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Rack N Rollers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "Stroke Masters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "The Cousins Greg",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "No Safeties",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "MYOB",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "Better Call Sean",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "Eight Breakers",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Wild Nine West": {
+      "team": "Wild Nine West",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "Cue Tang Clan",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Catzilla",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Es - Cue - Me",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Continue Break",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "Ball In Hand",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "Ballz 2 The Wall",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "Chalk -N- Bourbon",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Instinct Void",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "7:45pm",
+          "opponent": "The Ballers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "I'd Hit That",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "7:45pm",
+          "opponent": "Perfect Rack",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Seal Team 8-Ball": {
+      "team": "Seal Team 8-Ball",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "UES Pintsmen",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "7:45pm",
+          "opponent": "Rack N Rollers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "7:45pm",
+          "opponent": "Pickpockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Shanking Redemptions",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Lock,Chalk & 2 Smoking Ferrules",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "Straight Shooters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "The Chalking Dead",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "The Cousins Greg",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "Shotskis",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Team Buckets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "MYOB",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "Cue Tang Clan": {
+      "team": "Cue Tang Clan",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "Wild Nine West",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Chalk -N- Bourbon",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Catzilla",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "Continue Break",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "Ball In Hand",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "I NEED A SHOT!",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Snookers And Blow",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "The Ballers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Silent Predators",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Es - Cue - Me",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "Always Going For The Nine",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Rack N Rollers": {
+      "team": "Rack N Rollers",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "Chalk Is Cheap",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Japanese Break Fast",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "7:45pm",
+          "opponent": "Seal Team 8-Ball",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "UES Pintsmen",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "7:45pm",
+          "opponent": "Pickpockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "7:45pm",
+          "opponent": "Lock,Chalk & 2 Smoking Ferrules",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "7:45pm",
+          "opponent": "Stroke Masters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "Eight Breakers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "7:45pm",
+          "opponent": "Tight Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "7:45pm",
+          "opponent": "Shanking Redemptions",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "7:45pm",
+          "opponent": "Demon Time",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Continue Break": {
+      "team": "Continue Break",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "Chalk -N- Bourbon",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Ball In Hand",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Catzilla",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Wild Nine West",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Doom",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "Cue Tang Clan",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "Pocketeers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "7:45pm",
+          "opponent": "The Ballers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Silent Predators",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "I NEED A SHOT!",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "7:45pm",
+          "opponent": "Grace Cue Crew",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Pickpockets": {
+      "team": "Pickpockets",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "7:45pm",
+          "opponent": "UES Pintsmen",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "7:45pm",
+          "opponent": "Chalk Is Cheap",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "7:45pm",
+          "opponent": "Seal Team 8-Ball",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "7:45pm",
+          "opponent": "Lock,Chalk & 2 Smoking Ferrules",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "7:45pm",
+          "opponent": "MYOB",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "7:45pm",
+          "opponent": "Rack N Rollers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "Tight Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "7:45pm",
+          "opponent": "FRED",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Japanese Break Fast",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "No Safeties",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "The Chalking Dead",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Chalk -N- Bourbon": {
+      "team": "Chalk -N- Bourbon",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "Continue Break",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Ballz 2 The Wall",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Cue Tang Clan",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Ball In Hand",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "Catzilla",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "Hot Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "Wild Nine West",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Silent Predators",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "7:45pm",
+          "opponent": "Grace Cue Crew",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Breaking Badly",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "7:45pm",
+          "opponent": "Shooting Willy Nilly",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Lock,Chalk & 2 Smoking Ferrules": {
+      "team": "Lock,Chalk & 2 Smoking Ferrules",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "7:45pm",
+          "opponent": "UES Pintsmen",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "7:45pm",
+          "opponent": "Pickpockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Seal Team 8-Ball",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "Japanese Break Fast",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "7:45pm",
+          "opponent": "Rack N Rollers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "7:45pm",
+          "opponent": "Shotskis",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "7:45pm",
+          "opponent": "Team Buckets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "Stick Talk",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Shanking Redemptions",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "7:45pm",
+          "opponent": "Shots!!!!",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "7:45pm",
+          "opponent": "Chalk Is Cheap",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Catzilla": {
+      "team": "Catzilla",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "Ball In Hand",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Wild Nine West",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Continue Break",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Cue Tang Clan",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "Chalk -N- Bourbon",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Es - Cue - Me",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "Grace Cue Crew",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "Snookers And Blow",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Breaking Badly",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Perfect Rack",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "I NEED A SHOT!",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Japanese Break Fast": {
+      "team": "Japanese Break Fast",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Rack N Rollers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "UES Pintsmen",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "Shots!!!!",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "7:45pm",
+          "opponent": "Demon Time",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Eight Breakers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "Lock,Chalk & 2 Smoking Ferrules",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "Stroke Masters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "FRED",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "Off The Rail",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Pickpockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "Tight Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "Ball In Hand": {
+      "team": "Ball In Hand",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "Catzilla",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Continue Break",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Chalk -N- Bourbon",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "Wild Nine West",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "The Ballers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "Instinct Void",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "Cue Tang Clan",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "I'm Chalkin' Over Here",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Es - Cue - Me",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "4 Q People",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "7:45pm",
+          "opponent": "Doom",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "The Chalking Dead": {
+      "team": "The Chalking Dead",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "7:45pm",
+          "opponent": "The Cousins Greg",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Better Call Sean",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "Shotskis",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "Stick Talk",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "Eight Breakers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "Seal Team 8-Ball",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "Shots!!!!",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "No Safeties",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "Straight Shooters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "Off The Rail",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "Pickpockets",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Perfect Rack": {
+      "team": "Perfect Rack",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "7:45pm",
+          "opponent": "Pocketeers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Silent Predators",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Ballz 2 The Wall",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "7:45pm",
+          "opponent": "I NEED A SHOT!",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "7:45pm",
+          "opponent": "Breaking Badly",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "7:45pm",
+          "opponent": "I'm Chalkin' Over Here",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "7:45pm",
+          "opponent": "Always Going For The Nine",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "7:45pm",
+          "opponent": "Grace Cue Crew",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Catzilla",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "7:45pm",
+          "opponent": "Doom",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "7:45pm",
+          "opponent": "Wild Nine West",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 3,
+      "bye_weeks": 3
+    },
+    "Stick Talk": {
+      "team": "Stick Talk",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "Shotskis",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "Eight Breakers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "The Chalking Dead",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "7:45pm",
+          "opponent": "The Cousins Greg",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Straight Shooters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "No Safeties",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "Shots!!!!",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "7:45pm",
+          "opponent": "Demon Time",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "Lock,Chalk & 2 Smoking Ferrules",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Better Call Sean",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "MYOB",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "I'm Chalkin' Over Here": {
+      "team": "I'm Chalkin' Over Here",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "Es - Cue - Me",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Shooting Willy Nilly",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Breaking Badly",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "I NEED A SHOT!",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Always Going For The Nine",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "7:45pm",
+          "opponent": "The Ballers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "7:45pm",
+          "opponent": "Perfect Rack",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "Ball In Hand",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "4 Q People",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Ballz 2 The Wall",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "Pocketeers",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Shotskis": {
+      "team": "Shotskis",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "Stick Talk",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Eight Breakers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "The Chalking Dead",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "No Safeties",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Better Call Sean",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "Tight Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "7:45pm",
+          "opponent": "Lock,Chalk & 2 Smoking Ferrules",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "Seal Team 8-Ball",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "MYOB",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "Stroke Masters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "Off The Rail",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Es - Cue - Me": {
+      "team": "Es - Cue - Me",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "I'm Chalkin' Over Here",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Breaking Badly",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Wild Nine West",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "I NEED A SHOT!",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Catzilla",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "Snookers And Blow",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Ball In Hand",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Shooting Willy Nilly",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Always Going For The Nine",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Cue Tang Clan",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "Silent Predators",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "No Safeties": {
+      "team": "No Safeties",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "Better Call Sean",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "Chalk Is Cheap",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "Eight Breakers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Shotskis",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "Stick Talk",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "7:45pm",
+          "opponent": "Demon Time",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "UES Pintsmen",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "The Chalking Dead",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "FRED",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "Pickpockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "Straight Shooters",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Breaking Badly": {
+      "team": "Breaking Badly",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Es - Cue - Me",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "I NEED A SHOT!",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "I'm Chalkin' Over Here",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "Shooting Willy Nilly",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "7:45pm",
+          "opponent": "Perfect Rack",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "Ballz 2 The Wall",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Catzilla",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Hot Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Chalk -N- Bourbon",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Snookers And Blow",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "I'd Hit That",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Eight Breakers": {
+      "team": "Eight Breakers",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Shotskis",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "Stick Talk",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "No Safeties",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Better Call Sean",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Japanese Break Fast",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "The Chalking Dead",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "Tight Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "Team Buckets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "Rack N Rollers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "FRED",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "UES Pintsmen",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "I NEED A SHOT!": {
+      "team": "I NEED A SHOT!",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "7:45pm",
+          "opponent": "Shooting Willy Nilly",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Breaking Badly",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Es - Cue - Me",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "I'm Chalkin' Over Here",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "7:45pm",
+          "opponent": "Perfect Rack",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "Cue Tang Clan",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "7:45pm",
+          "opponent": "4 Q People",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "I'd Hit That",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Continue Break",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Catzilla",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "The Ballers",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Better Call Sean": {
+      "team": "Better Call Sean",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "No Safeties",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "The Chalking Dead",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "Off The Rail",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "MYOB",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Eight Breakers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Shotskis",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "Demon Time",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "Stroke Masters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Stick Talk",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "UES Pintsmen",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "FRED",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Shooting Willy Nilly": {
+      "team": "Shooting Willy Nilly",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "7:45pm",
+          "opponent": "I NEED A SHOT!",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "I'm Chalkin' Over Here",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "Breaking Badly",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "7:45pm",
+          "opponent": "4 Q People",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "7:45pm",
+          "opponent": "Doom",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "7:45pm",
+          "opponent": "Instinct Void",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "I'd Hit That",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Es - Cue - Me",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Snookers And Blow",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Always Going For The Nine",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "7:45pm",
+          "opponent": "Chalk -N- Bourbon",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "Tight Pockets": {
+      "team": "Tight Pockets",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "7:45pm",
+          "opponent": "Demon Time",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Shots!!!!",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "Stroke Masters",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Straight Shooters",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "The Cousins Greg",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "Shotskis",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "Eight Breakers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "Pickpockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "Shanking Redemptions",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "7:45pm",
+          "opponent": "Rack N Rollers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "Japanese Break Fast",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Grace Cue Crew": {
+      "team": "Grace Cue Crew",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "7:45pm",
+          "opponent": "4 Q People",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "7:45pm",
+          "opponent": "The Ballers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Ballz 2 The Wall",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "Hot Pockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Instinct Void",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "7:45pm",
+          "opponent": "Pocketeers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "Catzilla",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "7:45pm",
+          "opponent": "Perfect Rack",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "7:45pm",
+          "opponent": "Chalk -N- Bourbon",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "7:45pm",
+          "opponent": "Doom",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "7:45pm",
+          "opponent": "Continue Break",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "The Cousins Greg": {
+      "team": "The Cousins Greg",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "7:45pm",
+          "opponent": "The Chalking Dead",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "7:45pm",
+          "opponent": "Straight Shooters",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "7:45pm",
+          "opponent": "Demon Time",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "7:45pm",
+          "opponent": "Stick Talk",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Tight Pockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "Shots!!!!",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "UES Pintsmen",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "Seal Team 8-Ball",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "7:45pm",
+          "opponent": "Off The Rail",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "Chalk Is Cheap",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "Shanking Redemptions",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "The Ballers": {
+      "team": "The Ballers",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "7:45pm",
+          "opponent": "Grace Cue Crew",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "7:45pm",
+          "opponent": "4 Q People",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Ball In Hand",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "7:45pm",
+          "opponent": "I'm Chalkin' Over Here",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "7:45pm",
+          "opponent": "Hot Pockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "7:45pm",
+          "opponent": "Continue Break",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Always Going For The Nine",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Cue Tang Clan",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "7:45pm",
+          "opponent": "Wild Nine West",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "7:45pm",
+          "opponent": "Pocketeers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "I NEED A SHOT!",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "Stroke Masters": {
+      "team": "Stroke Masters",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "Straight Shooters",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "7:45pm",
+          "opponent": "Demon Time",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "Tight Pockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Team Buckets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Shots!!!!",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "UES Pintsmen",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "Japanese Break Fast",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "7:45pm",
+          "opponent": "Rack N Rollers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "Better Call Sean",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Off The Rail",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "Shotskis",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "Pocketeers": {
+      "team": "Pocketeers",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "7:45pm",
+          "opponent": "Perfect Rack",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Hot Pockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "7:45pm",
+          "opponent": "4 Q People",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "7:45pm",
+          "opponent": "Grace Cue Crew",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "Continue Break",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "Silent Predators",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Ballz 2 The Wall",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Snookers And Blow",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "I'd Hit That",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "7:45pm",
+          "opponent": "The Ballers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "I'm Chalkin' Over Here",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Straight Shooters": {
+      "team": "Straight Shooters",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "Stroke Masters",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Demon Time",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "7:45pm",
+          "opponent": "The Cousins Greg",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Tight Pockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Stick Talk",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "Seal Team 8-Ball",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "Chalk Is Cheap",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "The Chalking Dead",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Shots!!!!",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "Team Buckets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "No Safeties",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Hot Pockets": {
+      "team": "Hot Pockets",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Pocketeers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "7:45pm",
+          "opponent": "4 Q People",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "I'd Hit That",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "Grace Cue Crew",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Ballz 2 The Wall",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "Chalk -N- Bourbon",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "7:45pm",
+          "opponent": "The Ballers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Instinct Void",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Breaking Badly",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Silent Predators",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "Snookers And Blow",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Shots!!!!": {
+      "team": "Shots!!!!",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Tight Pockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "Team Buckets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "Japanese Break Fast",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Stroke Masters",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "The Cousins Greg",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "Stick Talk",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "The Chalking Dead",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "FRED",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "Demon Time",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Straight Shooters",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "7:45pm",
+          "opponent": "Lock,Chalk & 2 Smoking Ferrules",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Ballz 2 The Wall": {
+      "team": "Ballz 2 The Wall",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Chalk -N- Bourbon",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Perfect Rack",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Grace Cue Crew",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "Doom",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Hot Pockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "Wild Nine West",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "Breaking Badly",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "7:45pm",
+          "opponent": "4 Q People",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Pocketeers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Instinct Void",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "I'm Chalkin' Over Here",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "Demon Time": {
+      "team": "Demon Time",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "7:45pm",
+          "opponent": "Tight Pockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Straight Shooters",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "7:45pm",
+          "opponent": "Stroke Masters",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "7:45pm",
+          "opponent": "The Cousins Greg",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "7:45pm",
+          "opponent": "Japanese Break Fast",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "7:45pm",
+          "opponent": "Shanking Redemptions",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "7:45pm",
+          "opponent": "No Safeties",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "7:45pm",
+          "opponent": "Stick Talk",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "Better Call Sean",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "Shots!!!!",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "7:45pm",
+          "opponent": "Rack N Rollers",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "4 Q People": {
+      "team": "4 Q People",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "7:45pm",
+          "opponent": "Grace Cue Crew",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "I'd Hit That",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "7:45pm",
+          "opponent": "Hot Pockets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "7:45pm",
+          "opponent": "The Ballers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "7:45pm",
+          "opponent": "Pocketeers",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "7:45pm",
+          "opponent": "Shooting Willy Nilly",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "7:45pm",
+          "opponent": "Ballz 2 The Wall",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "7:45pm",
+          "opponent": "I NEED A SHOT!",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "I'm Chalkin' Over Here",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Ball In Hand",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Instinct Void",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Team Buckets": {
+      "team": "Team Buckets",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "FRED",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Shanking Redemptions",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "Shots!!!!",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "Off The Rail",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Stroke Masters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Chalk Is Cheap",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "MYOB",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "Eight Breakers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "7:45pm",
+          "opponent": "Lock,Chalk & 2 Smoking Ferrules",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Seal Team 8-Ball",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "Straight Shooters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Snookers And Blow": {
+      "team": "Snookers And Blow",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "I'd Hit That",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Doom",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Always Going For The Nine",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Silent Predators",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "Es - Cue - Me",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "Catzilla",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Cue Tang Clan",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Pocketeers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Shooting Willy Nilly",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Breaking Badly",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "Hot Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "Shanking Redemptions": {
+      "team": "Shanking Redemptions",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "Off The Rail",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Team Buckets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "FRED",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "Chalk Is Cheap",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Seal Team 8-Ball",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "7:45pm",
+          "opponent": "Demon Time",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "MYOB",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "Tight Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Lock,Chalk & 2 Smoking Ferrules",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "7:45pm",
+          "opponent": "Rack N Rollers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "The Cousins Greg",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Silent Predators": {
+      "team": "Silent Predators",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "Always Going For The Nine",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Perfect Rack",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Instinct Void",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Snookers And Blow",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "Doom",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "Pocketeers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Chalk -N- Bourbon",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Continue Break",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Cue Tang Clan",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Hot Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "Es - Cue - Me",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "Off The Rail": {
+      "team": "Off The Rail",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "Shanking Redemptions",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "MYOB",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "Better Call Sean",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "Team Buckets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Chalk Is Cheap",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "FRED",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "Japanese Break Fast",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "7:45pm",
+          "opponent": "The Cousins Greg",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Stroke Masters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "The Chalking Dead",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "Shotskis",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Instinct Void": {
+      "team": "Instinct Void",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "7:45pm",
+          "opponent": "Doom",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Always Going For The Nine",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Silent Predators",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Grace Cue Crew",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "Ball In Hand",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "I'd Hit That",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "7:45pm",
+          "opponent": "Shooting Willy Nilly",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Hot Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "Wild Nine West",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Ballz 2 The Wall",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "4 Q People",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "MYOB": {
+      "team": "MYOB",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "Off The Rail",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "Better Call Sean",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "7:45pm",
+          "opponent": "Pickpockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "FRED",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "Team Buckets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "Shanking Redemptions",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "UES Pintsmen",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "Shotskis",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "Chalk Is Cheap",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "Seal Team 8-Ball",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "Stick Talk",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "I'd Hit That": {
+      "team": "I'd Hit That",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "6:00pm",
+          "opponent": "Snookers And Blow",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "4 Q People",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "6:00pm",
+          "opponent": "Hot Pockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "Always Going For The Nine",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "6:00pm",
+          "opponent": "Instinct Void",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "Doom",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "6:00pm",
+          "opponent": "Shooting Willy Nilly",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "6:00pm",
+          "opponent": "I NEED A SHOT!",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "6:00pm",
+          "opponent": "Pocketeers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "6:00pm",
+          "opponent": "Wild Nine West",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "6:00pm",
+          "opponent": "Breaking Badly",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 4,
+      "bye_weeks": 3
+    },
+    "FRED": {
+      "team": "FRED",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "Team Buckets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "Shanking Redemptions",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Off The Rail",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "MYOB",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "Chalk Is Cheap",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "Japanese Break Fast",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "Shots!!!!",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "7:45pm",
+          "opponent": "Pickpockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "No Safeties",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "Eight Breakers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "6:00pm",
+          "opponent": "Better Call Sean",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Doom": {
+      "team": "Doom",
+      "schedule": [
+        {
+          "date": "Wednesday, October 1st",
+          "time": "7:45pm",
+          "opponent": "Instinct Void",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 8th",
+          "time": "6:00pm",
+          "opponent": "Snookers And Blow",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 15th",
+          "time": "6:00pm",
+          "opponent": "Always Going For The Nine",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, October 22nd",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, October 29th",
+          "time": "6:00pm",
+          "opponent": "Ballz 2 The Wall",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 5th",
+          "time": "6:00pm",
+          "opponent": "Continue Break",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 12th",
+          "time": "6:00pm",
+          "opponent": "Silent Predators",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, November 19th",
+          "time": "7:45pm",
+          "opponent": "Shooting Willy Nilly",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, November 26th",
+          "time": "6:00pm",
+          "opponent": "I'd Hit That",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Wednesday, December 3rd",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 10th",
+          "time": "7:45pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 17th",
+          "time": "7:45pm",
+          "opponent": "Grace Cue Crew",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 24th",
+          "time": "7:45pm",
+          "opponent": "Perfect Rack",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Wednesday, December 31st",
+          "time": "7:45pm",
+          "opponent": "Ball In Hand",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    },
+    "Chalk Is Cheap": {
+      "team": "Chalk Is Cheap",
+      "schedule": [
+        {
+          "date": "Tuesday, September 30th",
+          "time": "6:00pm",
+          "opponent": "Rack N Rollers",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 7th",
+          "time": "7:45pm",
+          "opponent": "Pickpockets",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 14th",
+          "time": "6:00pm",
+          "opponent": "No Safeties",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, October 21st",
+          "time": "6:00pm",
+          "opponent": "Shanking Redemptions",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, October 28th",
+          "time": "6:00pm",
+          "opponent": "Off The Rail",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 4th",
+          "time": "6:00pm",
+          "opponent": "Team Buckets",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 11th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, November 18th",
+          "time": "6:00pm",
+          "opponent": "FRED",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, November 25th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 2nd",
+          "time": "6:00pm",
+          "opponent": "Straight Shooters",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 9th",
+          "time": "6:00pm",
+          "opponent": "BYE",
+          "is_bye": true,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 16th",
+          "time": "6:00pm",
+          "opponent": "MYOB",
+          "is_bye": false,
+          "is_division_match": true
+        },
+        {
+          "date": "Tuesday, December 23rd",
+          "time": "6:00pm",
+          "opponent": "The Cousins Greg",
+          "is_bye": false,
+          "is_division_match": false
+        },
+        {
+          "date": "Tuesday, December 30th",
+          "time": "7:45pm",
+          "opponent": "Lock,Chalk & 2 Smoking Ferrules",
+          "is_bye": false,
+          "is_division_match": false
+        }
+      ],
+      "total_matches": 11,
+      "division_matches": 5,
+      "bye_weeks": 3
+    }
+  }
+}
