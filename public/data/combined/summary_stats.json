@@ -1,13 +1,19 @@
 {
-  "total_players": 403,
-  "total_seasons": 2,
-  "generated": "2025-06-29 15:57:23",
+  "total_players": 408,
+  "total_seasons": 3,
+  "generated": "2025-09-25 15:12:57",
   "seasons_included": [
     {
       "name": "Spring",
       "year": 2025,
       "has_matches": true,
       "has_stats": true
+    },
+    {
+      "name": "Summer",
+      "year": 2025,
+      "has_matches": true,
+      "has_stats": false
     },
     {
       "name": "Current",
