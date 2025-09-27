@@ -23,14 +23,14 @@ HEADERS = {
 
 def get_all_team_links():
     """Get all team links from the standings page"""
-    print("🔍 Getting all team links from standings page...")
+    print("Getting all team links from standings page...")
     
     url = "https://leagues3.amsterdambilliards.com/8ball/abc/team_standings.php"
     
     try:
         response = requests.get(url, headers=HEADERS)
         if response.status_code != 200:
-            print(f"❌ Failed to access standings page: {response.status_code}")
+            print(f"Failed to access standings page: {response.status_code}")
             return []
         
         soup = BeautifulSoup(response.text, 'html.parser')
@@ -55,16 +55,16 @@ def get_all_team_links():
                 "url": team_url
             })
         
-        print(f"✅ Found {len(teams)} unique teams")
+        print(f"Found {len(teams)} unique teams")
         return teams
         
     except Exception as e:
-        print(f"❌ Error getting team links: {e}")
+        print(f"Error getting team links: {e}")
         return []
 
 def extract_season_info():
     """Try to extract season name and year from the standings page"""
-    print("📅 Extracting season information...")
+    print("Extracting season information...")
     
     url = "https://leagues3.amsterdambilliards.com/8ball/abc/team_standings.php"
     
@@ -87,7 +87,7 @@ def extract_season_info():
             if season_match:
                 season_name = season_match.group(1).title()
                 season_year = int(season_match.group(2))
-                print(f"✅ Found season info: {season_name} {season_year}")
+                print(f"Found season info: {season_name} {season_year}")
                 return {"name": season_name, "year": season_year}
         
         # If we can't find it, make a reasonable guess based on current date
@@ -101,16 +101,16 @@ def extract_season_info():
         else:
             season_name = "Fall"
         
-        print(f"⚠️  Season info not found, guessing: {season_name} {current_year}")
+        print(f"Season info not found, guessing: {season_name} {current_year}")
         return {"name": season_name, "year": current_year}
         
     except Exception as e:
-        print(f"❌ Error extracting season info: {e}")
+        print(f"Error extracting season info: {e}")
         return {"name": "Unknown", "year": datetime.now().year}
 
 def extract_team_schedule(team_name, team_url):
     """Extract schedule for a single team"""
-    print(f"  📋 Extracting: {team_name}")
+    print(f"  Extracting: {team_name}")
     
     try:
         # Make sure URL is absolute
@@ -123,7 +123,7 @@ def extract_team_schedule(team_name, team_url):
         response = requests.get(team_url, headers=HEADERS)
         
         if response.status_code != 200:
-            print(f"    ❌ Failed to fetch: {response.status_code}")
+            print(f"    Failed to fetch: {response.status_code}")
             return None
         
         soup = BeautifulSoup(response.text, 'html.parser')
@@ -138,7 +138,7 @@ def extract_team_schedule(team_name, team_url):
                 break
         
         if not schedule_headers:
-            print(f"    ❌ No schedule header found")
+            print(f"    No schedule header found")
             return None
         
         # Get the table
@@ -149,7 +149,7 @@ def extract_team_schedule(team_name, team_url):
             schedule_table = schedule_header.find_next('table')
         
         if not schedule_table:
-            print(f"    ❌ No schedule table found")
+            print(f"    No schedule table found")
             return None
         
         # Extract matches
@@ -195,21 +195,21 @@ def extract_team_schedule(team_name, team_url):
             "bye_weeks": len([m for m in matches if m["is_bye"]])
         }
         
-        print(f"    ✅ {team_schedule['total_matches']} matches, {team_schedule['division_matches']} division, {team_schedule['bye_weeks']} byes")
+        print(f"    Success: {team_schedule['total_matches']} matches, {team_schedule['division_matches']} division, {team_schedule['bye_weeks']} byes")
         return team_schedule
         
     except Exception as e:
-        print(f"    ❌ Error: {e}")
+        print(f"    Error: {e}")
         return None
 
 def main():
-    print("🏆 FULL SCHEDULE SCRAPER")
+    print("FULL SCHEDULE SCRAPER")
     print("=" * 60)
     
     # Create output directory
     output_dir = "public/data"
     os.makedirs(output_dir, exist_ok=True)
-    print(f"📁 Output directory: {output_dir}")
+    print(f"Output directory: {output_dir}")
     
     # Step 1: Get season info
     season_info = extract_season_info()
@@ -218,11 +218,11 @@ def main():
     teams = get_all_team_links()
     
     if not teams:
-        print("❌ No teams found. Exiting.")
+        print("No teams found. Exiting.")
         return
     
-    print(f"\n🎯 Starting to scrape {len(teams)} teams...")
-    print("⏱️  This will take a few minutes (being nice to the server)...")
+    print(f"\nStarting to scrape {len(teams)} teams...")
+    print("This will take a few minutes (being nice to the server)...")
     
     # Step 3: Extract schedules for all teams
     all_schedules = {}
@@ -269,14 +269,14 @@ def main():
         json.dump(complete_data, f, indent=2)
     
     print(f"\n" + "=" * 60)
-    print(f"🎉 SCRAPING COMPLETE!")
+    print(f"SCRAPING COMPLETE!")
     print(f"=" * 60)
     print(f"Season: {season_info['name']} {season_info['year']}")
     print(f"Teams processed: {len(teams)}")
     print(f"Successful: {successful_teams}")
     print(f"Failed: {failed_teams}")
     print(f"")
-    print(f"📄 Files saved:")
+    print(f"Files saved:")
     print(f"  • {latest_filename}")
     print(f"  • {season_filename}")
     
@@ -287,13 +287,13 @@ def main():
         total_byes = sum(schedule['bye_weeks'] for schedule in all_schedules.values())
         
         print(f"")
-        print(f"📊 League Summary:")
+        print(f"League Summary:")
         print(f"  • Total matches across all teams: {total_matches}")
         print(f"  • Total division matches: {total_division_matches}")
         print(f"  • Total bye weeks: {total_byes}")
         print(f"  • Average matches per team: {total_matches / successful_teams:.1f}")
     
-    print(f"\n🚀 Ready to integrate with your React app!")
+    print(f"\nReady to integrate with your React app!")
 
 if __name__ == "__main__":
     main()
