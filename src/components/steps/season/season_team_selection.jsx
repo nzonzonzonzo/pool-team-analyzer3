@@ -1,8 +1,7 @@
-// Enhanced season_team_selection.jsx with player ignore functionality
-
 import React, { useEffect, useState } from 'react';
 import { useSeasonScheduler } from '../../../context/SeasonSchedulerContext';
 import SearchableDropdown from '../../shared/SearchableDropdown';
+import AvailabilityToggle from '../../shared/AvailabilityToggle';
 import { formatName } from '../../../utils/formatters';
 
 const SeasonTeamSelection = () => {
@@ -26,10 +25,9 @@ const SeasonTeamSelection = () => {
 
   // Filter out ignored players from the active roster
   const activePlayers = teamPlayers.filter(player => !ignoredPlayers.has(player.name));
-  const inactivePlayers = teamPlayers.filter(player => ignoredPlayers.has(player.name));
 
   // Toggle player ignore status
-  const togglePlayerIgnore = (playerName) => {
+  const togglePlayerActive = (playerName) => {
     const newIgnoredPlayers = new Set(ignoredPlayers);
     if (newIgnoredPlayers.has(playerName)) {
       newIgnoredPlayers.delete(playerName);
@@ -39,22 +37,26 @@ const SeasonTeamSelection = () => {
     setIgnoredPlayers(newIgnoredPlayers);
   };
 
+  // Check if player is active (not ignored)
+  const isPlayerActive = (playerName) => {
+    return !ignoredPlayers.has(playerName);
+  };
+
   // Bulk actions
-  const ignoreAllInactive = () => {
-    // You can customize this logic based on your criteria for "inactive"
-    // For example, players with very low win percentages or no recent games
+  const activateAllPlayers = () => {
+    setIgnoredPlayers(new Set());
+  };
+
+  const deactivateInactivePlayers = () => {
+    // Players with very low win percentages or no recent games
     const playersToIgnore = teamPlayers.filter(player => {
       const winPct = parseFloat(player.winPercentage) || 0;
-      return winPct < 20 || (player.wins + player.losses) < 3; // Example criteria
+      return winPct < 20 || (player.wins + player.losses) < 3;
     });
     
     const newIgnoredPlayers = new Set(ignoredPlayers);
     playersToIgnore.forEach(player => newIgnoredPlayers.add(player.name));
     setIgnoredPlayers(newIgnoredPlayers);
-  };
-
-  const restoreAllPlayers = () => {
-    setIgnoredPlayers(new Set());
   };
 
   return (
@@ -90,115 +92,73 @@ const SeasonTeamSelection = () => {
         {selectedTeam && teamPlayers.length > 0 && (
           <div className="mt-6">
             <div className="flex justify-between items-center mb-4">
-              <h3 className="font-medium text-neutral-800">Team Roster Management</h3>
-              <div className="flex gap-2">
+              <div>
+                <h3 className="font-medium text-neutral-800">Team Roster</h3>
+                {/*<p className="text-sm text-neutral-600">
+                  Toggle off players who are no longer on the team
+                </p>*/}
+              </div>
+              {/*<div className="flex gap-2">
                 <button
-                  onClick={ignoreAllInactive}
+                  onClick={deactivateInactivePlayers}
                   className="px-3 py-1 text-xs bg-warning text-neutral-800 rounded hover:opacity-80"
-                  title="Ignore players with low activity or poor performance"
+                  title="Deactivate players with low activity"
                 >
                   Hide Inactive
                 </button>
                 <button
-                  onClick={restoreAllPlayers}
+                  onClick={activateAllPlayers}
                   className="px-3 py-1 text-xs bg-secondary text-white rounded hover:opacity-80"
-                  title="Restore all players to active roster"
+                  title="Activate all players"
                 >
-                  Restore All
+                  Show All
                 </button>
-              </div>
+              </div>*/}
             </div>
 
-            {/* Active Players Section */}
-            <div className="mb-6">
-              <div className="flex items-center gap-2 mb-3">
-                <h4 className="font-medium text-secondary">
-                  Active Players ({activePlayers.length})
-                </h4>
-                <span className="text-xs text-neutral-500">
-                  (These players will be included in lineup planning)
-                </span>
-              </div>
-              
-              <div className="p-4 rounded-lg" style={{ backgroundColor: 'rgba(129, 201, 149, 0.1)', borderColor: 'rgba(129, 201, 149, 0.3)' }}>
-                {activePlayers.length > 0 ? (
-                  <div className="grid grid-cols-1 gap-3">
-                    {activePlayers.map(player => (
-                      <div key={player.name} className="flex justify-between items-center p-3 rounded" style={{ backgroundColor: 'var(--card-bg)' }}>
-                        <div className="flex-1">
-                          <div className="font-medium text-sm text-neutral-800">
-                            {formatName(player.name)}
-                          </div>
-                          <div className="text-xs text-neutral-600">
-                            {player.wins}-{player.losses} ({player.winPercentage}) • HCP: {player.handicap}
-                          </div>
-                        </div>
-                        <button
-                          onClick={() => togglePlayerIgnore(player.name)}
-                          className="px-2 py-1 text-xs bg-danger text-white rounded hover:opacity-80"
-                          title={`Remove ${formatName(player.name)} from active roster`}
-                        >
-                          Ignore
-                        </button>
+            {/* Player List */}
+            <div className="space-y-4 mb-4">
+              {teamPlayers.map(player => {
+                const isActive = isPlayerActive(player.name);
+                return (
+                  <div key={player.name} className={`flex flex-start gap-4 items-center p-2 rounded border transition-all ${
+                    isActive 
+                      ? 'bg-neutral-100 border-neutral-200' 
+                      : 'bg-neutral-50 border-neutral-200 opacity-60'
+                  }`}>
+                  <div className="flex items-center gap-3">
+                      {/*<span className={`text-xs font-medium ${isActive ? 'text-secondary' : 'text-neutral-400'}`}>
+                        {isActive ? 'Active' : 'Inactive'}
+                      </span>*/}
+                      <AvailabilityToggle
+                        isAvailable={isActive}
+                        onChange={() => togglePlayerActive(player.name)}
+                      />
+                    </div>
+                    <div className="flex flex-start gap-4">
+                      <div className={`font-medium text-sm ${isActive ? 'text-neutral-800' : 'text-neutral-500'}`}>
+                        {formatName(player.name)}
                       </div>
-                    ))}
+                      <div className={`text-xs ${isActive ? 'text-neutral-600' : 'text-neutral-400'}`}>
+                        {player.wins}-{player.losses} ({player.winPercentage}) • HCP: {player.handicap}
+                      </div>
+                    </div>
+                    
                   </div>
-                ) : (
-                  <div className="text-center text-neutral-500 py-4">
-                    No active players. Use "Restore All" to bring back ignored players.
-                  </div>
-                )}
-              </div>
+                );
+              })}
             </div>
-
-            {/* Ignored Players Section */}
-            {inactivePlayers.length > 0 && (
-              <div className="mb-4">
-                <div className="flex items-center gap-2 mb-3">
-                  <h4 className="font-medium text-neutral-600">
-                    Ignored Players ({inactivePlayers.length})
-                  </h4>
-                  <span className="text-xs text-neutral-500">
-                    (These players are excluded from lineup planning)
-                  </span>
-                </div>
-                
-                <div className="p-4 rounded-lg" style={{ backgroundColor: 'rgba(139, 139, 139, 0.1)', borderColor: 'rgba(139, 139, 139, 0.3)' }}>
-                  <div className="grid grid-cols-1 gap-3">
-                    {inactivePlayers.map(player => (
-                      <div key={player.name} className="flex justify-between items-center p-3 rounded opacity-75" style={{ backgroundColor: 'var(--card-bg)' }}>
-                        <div className="flex-1">
-                          <div className="font-medium text-sm text-neutral-600">
-                            {formatName(player.name)}
-                          </div>
-                          <div className="text-xs text-neutral-500">
-                            {player.wins}-{player.losses} ({player.winPercentage}) • HCP: {player.handicap}
-                          </div>
-                        </div>
-                        <button
-                          onClick={() => togglePlayerIgnore(player.name)}
-                          className="px-2 py-1 text-xs bg-secondary text-white rounded hover:opacity-80"
-                          title={`Restore ${formatName(player.name)} to active roster`}
-                        >
-                          Restore
-                        </button>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            )}
 
             {/* Summary Stats */}
-            <div className="p-3 rounded-lg" style={{ backgroundColor: 'rgba(138, 180, 248, 0.1)', borderColor: 'rgba(138, 180, 248, 0.3)' }}>
+            <div className="p-3 rounded-lg border" style={{ backgroundColor: 'rgba(138, 180, 248, 0.1)', borderColor: 'rgba(138, 180, 248, 0.3)' }}>
               <div className="grid grid-cols-3 gap-4 text-center text-sm">
                 <div>
                   <div className="font-bold text-secondary text-lg">{activePlayers.length}</div>
                   <div className="text-neutral-600">Active</div>
                 </div>
                 <div>
-                  <div className="font-bold text-neutral-600 text-lg">{inactivePlayers.length}</div>
-                  <div className="text-neutral-600">Ignored</div>
+                  <div className="font-bold text-neutral-600 text-lg">{teamPlayers.length - activePlayers.length}</div>
+                  <div className="text-neutral-600">Inactive</div>
                 </div>
                 <div>
                   <div className="font-bold text-primary text-lg">{teamPlayers.length}</div>
@@ -215,7 +175,7 @@ const SeasonTeamSelection = () => {
           if (!schedule) return null;
           
           return (
-            <div className="mt-6 p-4 rounded-lg" style={{ backgroundColor: 'rgba(138, 180, 248, 0.1)', borderColor: 'rgba(138, 180, 248, 0.3)' }}>
+            <div className="mt-6 p-4 rounded-lg border" style={{ backgroundColor: 'rgba(138, 180, 248, 0.1)', borderColor: 'rgba(138, 180, 248, 0.3)' }}>
               <h4 className="font-medium mb-3 text-neutral-800">Season Overview</h4>
               <div className="grid grid-cols-2 gap-4 text-center">
                 <div>
