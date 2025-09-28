@@ -42,13 +42,8 @@ const SeasonTeamSelection = () => {
     return !ignoredPlayers.has(playerName);
   };
 
-  // Bulk actions
-  const activateAllPlayers = () => {
-    setIgnoredPlayers(new Set());
-  };
-
-  const deactivateInactivePlayers = () => {
-    // Players with very low win percentages or no recent games
+  // Helper function for bulk deactivating inactive players
+  /*const handleDeactivateInactive = () => {
     const playersToIgnore = teamPlayers.filter(player => {
       const winPct = parseFloat(player.winPercentage) || 0;
       return winPct < 20 || (player.wins + player.losses) < 3;
@@ -57,7 +52,7 @@ const SeasonTeamSelection = () => {
     const newIgnoredPlayers = new Set(ignoredPlayers);
     playersToIgnore.forEach(player => newIgnoredPlayers.add(player.name));
     setIgnoredPlayers(newIgnoredPlayers);
-  };
+  };*/
 
   return (
     <div className="container mx-auto p-4">
@@ -100,14 +95,14 @@ const SeasonTeamSelection = () => {
               </div>
               {/*<div className="flex gap-2">
                 <button
-                  onClick={deactivateInactivePlayers}
-                  className="px-3 py-1 text-xs bg-warning text-neutral-800 rounded hover:opacity-80"
+                  onClick={handleDeactivateInactive}
+                  className="px-3 py-1 text-xs bg-warning text-neutral-200 rounded hover:opacity-80"
                   title="Deactivate players with low activity"
                 >
-                  Hide Inactive
+                  Ignore All
                 </button>
                 <button
-                  onClick={activateAllPlayers}
+                  onClick={() => setIgnoredPlayers(new Set())}
                   className="px-3 py-1 text-xs bg-secondary text-white rounded hover:opacity-80"
                   title="Activate all players"
                 >
@@ -121,12 +116,13 @@ const SeasonTeamSelection = () => {
               {teamPlayers.map(player => {
                 const isActive = isPlayerActive(player.name);
                 return (
-                  <div key={player.name} className={`flex flex-start gap-4 items-center p-2 rounded border transition-all ${
+                  <div key={player.name} className={`flex flex-start gap-4 items-center p-3 rounded border transition-all ${
                     isActive 
-                      ? 'bg-neutral-100 border-neutral-200' 
+                      ? 'bg-white border-neutral-200' 
                       : 'bg-neutral-50 border-neutral-200 opacity-60'
                   }`}>
-                  <div className="flex items-center gap-3">
+                    <div className="flex flex-start gap-4">
+                      <div className="flex items-center gap-3">
                       {/*<span className={`text-xs font-medium ${isActive ? 'text-secondary' : 'text-neutral-400'}`}>
                         {isActive ? 'Active' : 'Inactive'}
                       </span>*/}
@@ -135,7 +131,6 @@ const SeasonTeamSelection = () => {
                         onChange={() => togglePlayerActive(player.name)}
                       />
                     </div>
-                    <div className="flex flex-start gap-4">
                       <div className={`font-medium text-sm ${isActive ? 'text-neutral-800' : 'text-neutral-500'}`}>
                         {formatName(player.name)}
                       </div>

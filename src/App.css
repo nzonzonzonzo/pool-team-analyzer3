@@ -2271,6 +2271,7 @@ th.table-mobile-only {
 .gap-6 { gap: 1.5rem; }
 .gap-4 { gap: 1rem; }
 .space-x-4 > * + * { margin-left: 1rem; }
+.space-y-4 > * + * {margin-top: 1rem}
 .space-y-6 > * + * {margin-top: 2rem}
 .justify-center { justify-content: center; }
 .justify-between { justify-content: space-between; }
