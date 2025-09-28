@@ -6,6 +6,8 @@ const initialState = {
   scheduleData: null,
   matchResults: [],
   teamPlayers: [],
+  filteredTeamPlayers: [], // 🆕 ADD THIS LINE - Only active players for lineup calculations
+  ignoredPlayers: new Set(), // 🆕 ADD THIS LINE - Players that are ignored/inactive
   playerAvailability: {},
   
   // Current selections
@@ -28,6 +30,8 @@ const actionTypes = {
   SET_ERROR: 'SET_ERROR',
   SET_SELECTED_TEAM: 'SET_SELECTED_TEAM',
   SET_TEAM_PLAYERS: 'SET_TEAM_PLAYERS',
+  SET_FILTERED_TEAM_PLAYERS: 'SET_FILTERED_TEAM_PLAYERS', // 🆕 ADD THIS LINE
+  SET_IGNORED_PLAYERS: 'SET_IGNORED_PLAYERS', // 🆕 ADD THIS LINE
   SET_PLAYER_AVAILABILITY: 'SET_PLAYER_AVAILABILITY',
   TOGGLE_PLAYER_AVAILABILITY: 'TOGGLE_PLAYER_AVAILABILITY',
   SET_CURRENT_STEP: 'SET_CURRENT_STEP',
@@ -67,11 +71,31 @@ const seasonSchedulerReducer = (state, action) => {
       return {
         ...state,
         teamPlayers: action.payload,
+        filteredTeamPlayers: action.payload, // 🆕 ADD THIS LINE - Initially all players are active
         // Initialize availability for all players
         playerAvailability: action.payload.reduce((acc, player) => {
           acc[player.name] = {};
           return acc;
         }, {}),
+      };
+      
+    // 🆕 ADD THIS ENTIRE NEW CASE - SET_FILTERED_TEAM_PLAYERS
+    case actionTypes.SET_FILTERED_TEAM_PLAYERS:
+      return {
+        ...state,
+        filteredTeamPlayers: action.payload,
+        // Update availability to only include active players
+        playerAvailability: action.payload.reduce((acc, player) => {
+          acc[player.name] = state.playerAvailability[player.name] || {};
+          return acc;
+        }, {}),
+      };
+      
+    // 🆕 ADD THIS ENTIRE NEW CASE - SET_IGNORED_PLAYERS
+    case actionTypes.SET_IGNORED_PLAYERS:
+      return {
+        ...state,
+        ignoredPlayers: action.payload,
       };
       
     case actionTypes.SET_PLAYER_AVAILABILITY:
@@ -120,7 +144,7 @@ const SeasonSchedulerContext = createContext();
 export const SeasonSchedulerProvider = ({ children }) => {
   const [state, dispatch] = useReducer(seasonSchedulerReducer, initialState);
   
-  // Action creators
+  // Action creators - ADD THE NEW ACTIONS HERE
   const actions = {
     // Data loading
     setScheduleData: useCallback((data) => {
@@ -152,6 +176,15 @@ export const SeasonSchedulerProvider = ({ children }) => {
       dispatch({ type: actionTypes.SET_TEAM_PLAYERS, payload: players });
     }, []),
     
+    // 🆕 ADD THESE TWO NEW ACTION CREATORS
+    setFilteredTeamPlayers: useCallback((players) => {
+      dispatch({ type: actionTypes.SET_FILTERED_TEAM_PLAYERS, payload: players });
+    }, []),
+    
+    setIgnoredPlayers: useCallback((ignoredSet) => {
+      dispatch({ type: actionTypes.SET_IGNORED_PLAYERS, payload: ignoredSet });
+    }, []),
+    
     // Availability management
     togglePlayerAvailability: useCallback((playerName, matchDate) => {
       dispatch({ 
@@ -171,24 +204,15 @@ export const SeasonSchedulerProvider = ({ children }) => {
         return;
       }
       
-      dispatch({ type: actionTypes.SET_TRANSITIONING, payload: true });
-      
-      setTimeout(() => {
-        dispatch({ type: actionTypes.SET_CURRENT_STEP, payload: "availability-management" });
-        dispatch({ type: actionTypes.SET_TRANSITIONING, payload: false });
-      }, 300);
+      // Navigate to availability management
+      dispatch({ type: actionTypes.SET_CURRENT_STEP, payload: "availability-management" });
     }, [state.selectedTeam]),
     
-    handleAvailabilityComplete: useCallback(() => {
-      dispatch({ type: actionTypes.SET_TRANSITIONING, payload: true });
-      
-      setTimeout(() => {
-        dispatch({ type: actionTypes.SET_CURRENT_STEP, payload: "lineup-recommendations" });
-        dispatch({ type: actionTypes.SET_TRANSITIONING, payload: false });
-      }, 300);
+    handleAvailabilityManagement: useCallback(() => {
+      // Navigate to lineup recommendations
+      dispatch({ type: actionTypes.SET_CURRENT_STEP, payload: "lineup-recommendations" });
     }, []),
     
-    // Reset
     handleReset: useCallback(() => {
       dispatch({ type: actionTypes.RESET_SCHEDULER });
     }, []),
@@ -240,7 +264,7 @@ export const SeasonSchedulerProvider = ({ children }) => {
   };
   
   // Helper functions that components might need
-  const isPlayerAvailable = useCallback((playerName, matchDate) => {
+ const isPlayerAvailable = useCallback((playerName, matchDate) => {
     return state.playerAvailability[playerName]?.[matchDate] ?? true;
   }, [state.playerAvailability]);
   
@@ -258,15 +282,24 @@ export const SeasonSchedulerProvider = ({ children }) => {
     return schedule ? schedule.schedule.filter(match => !match.is_bye) : [];
   }, [getSelectedTeamSchedule]);
   
+  // 🆕 MODIFY THIS EXISTING HELPER TO USE FILTERED PLAYERS
   const getAvailablePlayersForDate = useCallback((matchDate) => {
-    return state.teamPlayers.filter(player => 
+    // Use filtered players if available, otherwise fall back to all team players
+    const playersToCheck = state.filteredTeamPlayers.length > 0 ? state.filteredTeamPlayers : state.teamPlayers;
+    return playersToCheck.filter(player => 
       isPlayerAvailable(player.name, matchDate)
     );
-  }, [state.teamPlayers, isPlayerAvailable]);
+  }, [state.filteredTeamPlayers, state.teamPlayers, isPlayerAvailable]);
+  
+  // 🆕 ADD THIS NEW HELPER FUNCTION
+  const getActiveTeamPlayers = useCallback(() => {
+    return state.filteredTeamPlayers.length > 0 ? state.filteredTeamPlayers : state.teamPlayers;
+  }, [state.filteredTeamPlayers, state.teamPlayers]);
   
   const helpers = {
     isPlayerAvailable,
     getAvailablePlayersForDate,
+    getActiveTeamPlayers, // 🆕 ADD THIS LINE
     getTeams,
     getSelectedTeamSchedule,
     getNonByeMatches,
