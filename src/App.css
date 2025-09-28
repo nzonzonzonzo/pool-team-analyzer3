@@ -2105,13 +2105,13 @@ th.table-mobile-only {
 }
 
 /* Ensure the container stays at full width when sticky */
-/*.filters-sticky-container.is-sticky > div {
-  max-width: 1125px; 
-  padding-bottom: .75rem;
+.filters-sticky-container.is-sticky > div {
+  max-width: 1169px; 
+  padding-bottom: 0rem;
   margin-left: auto;
   margin-right: auto;
   display: block;
-}*/
+}
 
 /* Smooth placeholder for preventing content jump */
 .sticky-placeholder {
