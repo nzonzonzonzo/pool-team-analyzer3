@@ -604,7 +604,7 @@ const SeasonLineupRecommendations = () => {
                   <div className="space-y-2">
                     {playerDates.map((match, idx) => (
                       <div key={idx} className="flex items-center justify-between text-neutral-600 table-cell-text-small py-1">
-                        <div className="flex items-center gap-2">
+                        <div className="flex items-center gap-4">
                           <span className="font-medium">{match.date}</span>
                           {match.isDivision && (
                             <span className="text-xs bg-danger text-neutral-50 px-1 rounded">DIV</span>
