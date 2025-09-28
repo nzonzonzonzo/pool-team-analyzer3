@@ -8,17 +8,28 @@ const SeasonLineupRecommendations = () => {
   const { state, actions, helpers } = useSeasonScheduler();
   const { 
     selectedTeam, 
-    teamPlayers, 
     playerAvailability, 
     matchResults, 
     scheduleData 
   } = state;
+  
+  // 🆕 FIXED: Use filtered players instead of state.teamPlayers
+  const teamPlayers = helpers.getActiveTeamPlayers();
   
   const [optimizationResults, setOptimizationResults] = useState(null);
   const [isOptimizing, setIsOptimizing] = useState(false);
   const [fullLeagueData, setFullLeagueData] = useState(null);
   
   const nonByeMatches = helpers.getNonByeMatches();
+  
+  // 🆕 DEBUG: Add logging to see what we're working with
+  console.log('🔍 SeasonLineupRecommendations Debug:', {
+    selectedTeam,
+    teamPlayersCount: teamPlayers.length,
+    teamPlayerNames: teamPlayers.map(p => p.name),
+    nonByeMatchesCount: nonByeMatches.length,
+    availabilityKeys: Object.keys(playerAvailability).length
+  });
   
   // Load full league data when component mounts
   useEffect(() => {
@@ -35,33 +46,56 @@ const SeasonLineupRecommendations = () => {
     loadFullData();
   }, []);
   
-  // Memoize the optimization config to prevent unnecessary recalculations
- const optimizationConfig = useMemo(() => {
+  // 🆕 FIXED: Include selectedTeam in optimization config
+  const optimizationConfig = useMemo(() => {
     if (nonByeMatches.length === 0 || teamPlayers.length === 0 || !fullLeagueData) {
+      console.log('🚫 Optimization config not ready:', {
+        nonByeMatchesLength: nonByeMatches.length,
+        teamPlayersLength: teamPlayers.length,
+        hasFullLeagueData: !!fullLeagueData
+      });
       return null;
     }
     
-    return {
+    const config = {
       matches: nonByeMatches,
       players: teamPlayers,           
       availability: playerAvailability,
       matchResults: matchResults || [],
-      teamStats: fullLeagueData.teamStats  
+      teamStats: fullLeagueData.teamStats,
+      selectedTeam: selectedTeam  // 🆕 ADDED: This was missing!
     };
+    
+    console.log('✅ Optimization config ready:', {
+      matches: config.matches.length,
+      players: config.players.length,
+      availabilityKeys: Object.keys(config.availability).length,
+      selectedTeam: config.selectedTeam,
+      teamStatsLength: config.teamStats.length
+    });
+    
+    return config;
   }, [
     nonByeMatches, 
     teamPlayers, 
     playerAvailability, 
     matchResults, 
-    fullLeagueData
+    fullLeagueData,
+    selectedTeam  // 🆕 ADDED: This dependency was missing!
   ]);
   
   // Memoize the optimization function
   const runOptimization = useCallback(async () => {
     if (!optimizationConfig || isOptimizing || optimizationResults) {
+      console.log('🚫 Skipping optimization:', {
+        hasConfig: !!optimizationConfig,
+        isOptimizing,
+        hasResults: !!optimizationResults
+      });
       return;
     }
     
+    console.log('🎯 Starting optimization...');
     setIsOptimizing(true);
     
     setTimeout(() => {
@@ -69,18 +103,18 @@ const SeasonLineupRecommendations = () => {
         console.log('🎯 Running season optimization with config:', {
           matches: optimizationConfig.matches.length,
           players: optimizationConfig.players.length,
+          selectedTeam: optimizationConfig.selectedTeam,
           availabilityKeys: Object.keys(optimizationConfig.availability).length
         });
-console.log('🔍 Teams available:', [...new Set(optimizationConfig.teamStats?.map(p => p.team))]);
-console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.filter(p => 
-  p.team && p.team.toLowerCase().includes('chalk')
-).length);
-
+        
+        console.log('🔍 Player names being used:', optimizationConfig.players.map(p => p.name));
         
         const results = optimizeSeasonLineups(optimizationConfig);
+        console.log('✅ Optimization complete:', results);
         setOptimizationResults(results);
       } catch (error) {
-        console.error('Optimization error:', error);
+        console.error('❌ Optimization error:', error);
+        console.error('Error stack:', error.stack);
       } finally {
         setIsOptimizing(false);
       }
@@ -91,6 +125,12 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
   useEffect(() => {
     runOptimization();
   }, [runOptimization]);
+  
+  // 🆕 RESET optimization results when team players change (ignore/restore functionality)
+  useEffect(() => {
+    console.log('🔄 Team players changed, resetting optimization results');
+    setOptimizationResults(null);
+  }, [teamPlayers]);
   
   // Helper function to calculate game results
   const calculateGameResult = (playedMatch) => {
@@ -158,6 +198,86 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
     }
   };
   
+  // 🆕 EARLY RETURN: Show loading if no team players (filtered out)
+  if (teamPlayers.length === 0) {
+    return (
+      <div className="container mx-auto p-4">
+        <h1 className="app-title">Season Scheduler</h1>
+        <div className="text-center p-8">
+          <p className="text-warning text-lg mb-4">No active players found</p>
+          <p className="text-neutral-600 mb-6">
+            All players may have been ignored, or no team was selected.
+          </p>
+          <button
+            className="px-4 py-2 bg-blue-600 text-white rounded mr-4"
+            onClick={() => actions.goToStep("team-selection")}
+          >
+            Back to Team Selection
+          </button>
+          <button
+            className="px-4 py-2 bg-gray-300 text-gray-800 rounded"
+            onClick={() => actions.goToStep("availability-management")}
+          >
+            Back to Availability
+          </button>
+        </div>
+      </div>
+    );
+  }
+  
+  // Show loading while optimizing
+  if (isOptimizing) {
+    return (
+      <div className="container mx-auto p-4">
+        <h1 className="app-title">Season Scheduler</h1>
+        <div className="text-center p-8">
+          <div className="loading"><div></div><div></div></div>
+          <p className="text-lg text-neutral-800 mt-4">
+            {!fullLeagueData ? 'Loading league data...' : 'Optimizing your season lineups...'}
+          </p>
+          <p className="text-sm text-neutral-600 mt-2">
+            {!fullLeagueData ? 'Getting opponent rosters...' : `Balancing fairness and win probability for ${nonByeMatches.length} matches`}
+          </p>
+          <p className="text-xs text-neutral-500 mt-2">
+            Using {teamPlayers.length} active players
+          </p>
+        </div>
+      </div>
+    );
+  }
+  
+  if (!optimizationResults) {
+    return (
+      <div className="container mx-auto p-4">
+        <h1 className="app-title">Season Scheduler</h1>
+        <div className="text-center p-8">
+          <p className="text-danger">Unable to optimize lineups. Please check your data and try again.</p>
+          <p className="text-sm text-neutral-600 mt-2">
+            Debug: {teamPlayers.length} players, {nonByeMatches.length} matches, {Object.keys(playerAvailability).length} availability entries
+          </p>
+          <button
+            className="px-4 py-2 bg-blue-600 text-white rounded mt-4"
+            onClick={() => actions.goToStep("availability-management")}
+          >
+            Back to Availability
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  // Calculate season win likelihood
+  const calculateSeasonWinLikelihood = () => {
+    if (!optimizationResults) return 0;
+    
+    const upcomingMatches = optimizationResults.recommendations.filter(rec => rec.winProbability != null);
+    if (upcomingMatches.length === 0) return 0;
+    
+    const totalWinProb = upcomingMatches.reduce((sum, rec) => sum + rec.winProbability, 0);
+    return (totalWinProb / upcomingMatches.length) * 100;
+  };
+
+  // Get player schedule dates
   const getPlayerScheduleDates = (playerName) => {
     if (!optimizationResults) return [];
     
@@ -191,22 +311,11 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
     return dates.sort((a, b) => new Date(a.date) - new Date(b.date));
   };
 
-  // Calculate overall season win likelihood
-  const calculateSeasonWinLikelihood = () => {
-    if (!optimizationResults) return 0;
-    
-    const upcomingMatches = optimizationResults.recommendations.filter(rec => rec.winProbability != null);
-    if (upcomingMatches.length === 0) return 0;
-    
-    const totalWinProb = upcomingMatches.reduce((sum, rec) => sum + rec.winProbability, 0);
-    return (totalWinProb / upcomingMatches.length) * 100;
-  };
-
   // Share functions
   const shareSchedule = async () => {
     if (!optimizationResults) return;
     
-    let shareText = `UPCOMING MATCHES:\n\n`;
+    let shareText = `${selectedTeam} UPCOMING MATCHES:\n\n`;
     
     optimizationResults.recommendations.forEach((rec, index) => {
       shareText += `${formatDate(rec.match.date)} vs ${rec.match.opponent}\n`;
@@ -216,125 +325,45 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
       shareText += '\n';
     });
     
-    // Check if Web Share API is supported (mobile devices)
-    if (navigator.share) {
-      try {
+    try {
+      if (navigator.share) {
         await navigator.share({
           title: `${selectedTeam} Season Schedule`,
           text: shareText
         });
-        console.log('Successfully shared via Web Share API');
-        return;
-      } catch (error) {
-        if (error.name !== 'AbortError') {
-          console.log('Web Share API failed, falling back to clipboard');
-        }
+      } else {
+        await navigator.clipboard.writeText(shareText);
+        alert('Schedule copied to clipboard!');
       }
-    }
-    
-    // Fallback to clipboard for desktop
-    try {
-      await navigator.clipboard.writeText(shareText);
-      showShareSuccess('Team schedule copied to clipboard!');
     } catch (error) {
-      console.error('Failed to copy to clipboard:', error);
-      // Fallback for older browsers
-      const textArea = document.createElement('textarea');
-      textArea.value = shareText;
-      document.body.appendChild(textArea);
-      textArea.select();
-      document.execCommand('copy');
-      document.body.removeChild(textArea);
-      showShareSuccess('Team schedule copied to clipboard!');
+      console.error('Failed to share:', error);
     }
   };
 
   const sharePlayerSchedule = async (playerName) => {
     const playerDates = getPlayerScheduleDates(playerName);
     
-    let shareText = `MATCH SCHEDULE (${playerDates.length} total matches):\n\n`;
+    let shareText = `${formatName(playerName)}'s SCHEDULE:\n\n`;
     
-    playerDates.forEach(match => {
-      shareText += `${match.date} vs ${match.opponent}\n`;
+    playerDates.forEach(date => {
+      const status = date.status === 'played' ? '✓' : '○';
+      shareText += `${status} ${date.date} vs ${date.opponent}${date.isDivision ? ' (DIV)' : ''}\n`;
     });
     
-    // Check if Web Share API is supported (mobile devices)
-    if (navigator.share) {
-      try {
+    try {
+      if (navigator.share) {
         await navigator.share({
-          title: `${formatName(playerName)} - ${selectedTeam} Schedule`,
+          title: `${formatName(playerName)}'s Schedule`,
           text: shareText
         });
-        console.log('Successfully shared via Web Share API');
-        return;
-      } catch (error) {
-        if (error.name !== 'AbortError') {
-          console.log('Web Share API failed, falling back to clipboard');
-        }
+      } else {
+        await navigator.clipboard.writeText(shareText);
+        alert(`${formatName(playerName)}'s schedule copied to clipboard!`);
       }
-    }
-    
-    // Fallback to clipboard for desktop
-    try {
-      await navigator.clipboard.writeText(shareText);
-      // Show a brief success message
-      showShareSuccess(`${formatName(playerName)}'s schedule copied to clipboard!`);
     } catch (error) {
-      console.error('Failed to copy to clipboard:', error);
-      // Fallback for older browsers - create a text area and select it
-      const textArea = document.createElement('textarea');
-      textArea.value = shareText;
-      document.body.appendChild(textArea);
-      textArea.select();
-      document.execCommand('copy');
-      document.body.removeChild(textArea);
-      showShareSuccess(`${formatName(playerName)}'s schedule copied to clipboard!`);
+      console.error('Failed to share:', error);
     }
   };
-
-  // Add state for success message
-  const [shareSuccessMessage, setShareSuccessMessage] = useState('');
-
-  // Function to show success message
-  const showShareSuccess = (message) => {
-    setShareSuccessMessage(message);
-    setTimeout(() => setShareSuccessMessage(''), 3000);
-  };
-
-  // Update the loading condition to wait for full data
-  if (isOptimizing || !fullLeagueData) {
-    return (
-      <div className="container mx-auto p-4">
-        <h1 className="app-title">Season Scheduler</h1>
-        <div className="text-center p-8">
-          <div className="loading"><div></div><div></div></div>
-          <p className="mt-4">
-            {!fullLeagueData ? 'Loading league data...' : 'Optimizing your season lineups...'}
-          </p>
-          <p className="text-sm text-neutral-600 mt-2">
-            {!fullLeagueData ? 'Getting opponent rosters...' : `Balancing fairness and win probability for ${nonByeMatches.length} matches`}
-          </p>
-        </div>
-      </div>
-    );
-  }
-  
-  if (!optimizationResults) {
-    return (
-      <div className="container mx-auto p-4">
-        <h1 className="app-title">Season Scheduler</h1>
-        <div className="text-center p-8">
-          <p className="text-danger">Unable to optimize lineups. Please check your data and try again.</p>
-          <button
-            className="px-4 py-2 bg-blue-600 text-white rounded mt-4"
-            onClick={() => actions.goToStep("availability-management")}
-          >
-            Back to Availability
-          </button>
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className="container mx-auto p-4">
@@ -609,14 +638,14 @@ console.log('🔍 Looking for Chalk players:', optimizationConfig.teamStats?.fil
       </div>
 
       {/* Share Success Message */}
-      {shareSuccessMessage && (
+{/*      {shareSuccessMessage && (
         <div className="fixed top-4 right-4 z-999">
           <div className="bg-green-600 text-white px-4 py-2 rounded-lg shadow-lg flex items-center gap-2">
             <span>✓</span>
             <span>{shareSuccessMessage}</span>
           </div>
         </div>
-      )}
+      )}*/}
       
       {/* Action Buttons */}
       <div className="text-center space-x-4">

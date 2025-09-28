@@ -4,7 +4,8 @@ import { formatName } from '../../../utils/formatters';
 
 const SeasonAvailability = () => {
   const { state, actions, helpers } = useSeasonScheduler();
-  const { scheduleData, selectedTeam, teamPlayers, matchResults } = state;
+  const { scheduleData, selectedTeam, matchResults } = state;
+  const teamPlayers = helpers.getActiveTeamPlayers();
   
   const nonByeMatches = helpers.getNonByeMatches();
   
@@ -398,7 +399,7 @@ const SeasonAvailability = () => {
         
         <button
           className="px-6 py-2 bg-blue-600 text-white rounded hover:bg-blue-700"
-          onClick={actions.handleAvailabilityComplete}
+          onClick={actions.handleAvailabilityManagement}
         >
          Recommended Lineup
         </button>
