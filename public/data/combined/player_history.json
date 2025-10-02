@@ -7105,6 +7105,34 @@
     "name": "Nick Franchilli",
     "matches": [
       {
+        "opponent": "Rob Causey",
+        "player_team": "4 Q People",
+        "opponent_team": "Grace Cue Crew",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Rob Causey",
+        "player_team": "4 Q People",
+        "opponent_team": "Grace Cue Crew",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Emmeline Chen",
         "player_team": "4 Q People",
         "opponent_team": "Wild Nine West",
@@ -7445,10 +7473,10 @@
       {
         "team": "4 Q People",
         "handicap": 3,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 4,
+        "losses": 3,
+        "total": 7,
+        "win_percentage": "57.1%",
         "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
@@ -7476,12 +7504,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 83,
-    "total_wins": 34,
-    "total_losses": 49,
-    "career_win_rate": 0.40963855421686746,
+    "total_matches": 90,
+    "total_wins": 38,
+    "total_losses": 52,
+    "career_win_rate": 0.4222222222222222,
     "total_seasons": 3,
-    "unique_opponents": 12,
+    "unique_opponents": 13,
     "teams_played_for": [
       "4 Q People"
     ],
@@ -7509,10 +7537,10 @@
     "handicap_changed_recently": false,
     "handicap_performance": {
       "vs_higher": {
-        "wins": 8,
-        "total": 18,
-        "win_rate": 0.4444444444444444,
-        "unique_opponents": 9
+        "wins": 10,
+        "total": 20,
+        "win_rate": 0.5,
+        "unique_opponents": 10
       },
       "vs_equal": {
         "wins": 2,
@@ -7528,6 +7556,12 @@
       }
     },
     "head_to_head": {
+      "Rob Causey": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Emmeline Chen": {
         "wins": 2,
         "losses": 0,
@@ -7602,6 +7636,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 3,
+        "team": "4 Q People",
+        "official_record": "4-3"
+      },
       "Spring_2025": {
         "wins": 6,
         "total": 18,
@@ -7621,38 +7663,40 @@
     },
     "team_performance": {
       "4 Q People": {
-        "wins": 10,
-        "total": 24,
-        "win_rate": 0.4166666666666667
+        "wins": 12,
+        "total": 26,
+        "win_rate": 0.46153846153846156
       }
     },
-    "elo_rating": 1335.855421686747,
+    "elo_rating": 1404.888888888889,
     "rating_history": [
-      1463.855421686747,
-      1495.855421686747,
-      1527.855421686747,
-      1559.855421686747,
-      1591.855421686747,
-      1559.855421686747,
-      1527.855421686747,
-      1495.855421686747,
-      1463.855421686747,
-      1431.855421686747,
-      1399.855421686747,
-      1367.855421686747,
-      1335.855421686747,
-      1303.855421686747,
-      1271.855421686747,
-      1239.855421686747,
-      1207.855421686747,
-      1239.855421686747,
-      1271.855421686747,
-      1303.855421686747,
-      1335.855421686747,
-      1367.855421686747,
-      1399.855421686747,
-      1367.855421686747,
-      1335.855421686747
+      1468.888888888889,
+      1500.888888888889,
+      1532.888888888889,
+      1564.888888888889,
+      1596.888888888889,
+      1628.888888888889,
+      1660.888888888889,
+      1628.888888888889,
+      1596.888888888889,
+      1564.888888888889,
+      1532.888888888889,
+      1500.888888888889,
+      1468.888888888889,
+      1436.888888888889,
+      1404.888888888889,
+      1372.888888888889,
+      1340.888888888889,
+      1308.888888888889,
+      1276.888888888889,
+      1308.888888888889,
+      1340.888888888889,
+      1372.888888888889,
+      1404.888888888889,
+      1436.888888888889,
+      1468.888888888889,
+      1436.888888888889,
+      1404.888888888889
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -10758,9 +10802,9 @@
         "team": "Doom",
         "handicap": 4,
         "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "losses": 5,
+        "total": 5,
+        "win_percentage": "0.0%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -10788,10 +10832,10 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 91,
+    "total_matches": 96,
     "total_wins": 46,
-    "total_losses": 45,
-    "career_win_rate": 0.5054945054945055,
+    "total_losses": 50,
+    "career_win_rate": 0.4791666666666667,
     "total_seasons": 3,
     "unique_opponents": 11,
     "teams_played_for": [
@@ -10932,33 +10976,33 @@
         "win_rate": 0.5
       }
     },
-    "elo_rating": 1502.1978021978023,
+    "elo_rating": 1491.6666666666667,
     "rating_history": [
-      1502.1978021978023,
-      1470.1978021978023,
-      1438.1978021978023,
-      1406.1978021978023,
-      1374.1978021978023,
-      1406.1978021978023,
-      1438.1978021978023,
-      1406.1978021978023,
-      1374.1978021978023,
-      1342.1978021978023,
-      1310.1978021978023,
-      1342.1978021978023,
-      1374.1978021978023,
-      1406.1978021978023,
-      1438.1978021978023,
-      1470.1978021978023,
-      1502.1978021978023,
-      1470.1978021978023,
-      1438.1978021978023,
-      1406.1978021978023,
-      1374.1978021978023,
-      1406.1978021978023,
-      1438.1978021978023,
-      1470.1978021978023,
-      1502.1978021978023
+      1491.6666666666667,
+      1459.6666666666667,
+      1427.6666666666667,
+      1395.6666666666667,
+      1363.6666666666667,
+      1395.6666666666667,
+      1427.6666666666667,
+      1395.6666666666667,
+      1363.6666666666667,
+      1331.6666666666667,
+      1299.6666666666667,
+      1331.6666666666667,
+      1363.6666666666667,
+      1395.6666666666667,
+      1427.6666666666667,
+      1459.6666666666667,
+      1491.6666666666667,
+      1459.6666666666667,
+      1427.6666666666667,
+      1395.6666666666667,
+      1363.6666666666667,
+      1395.6666666666667,
+      1427.6666666666667,
+      1459.6666666666667,
+      1491.6666666666667
     ],
     "rating_trend": "stable",
     "experience_level": "experienced"
@@ -10966,6 +11010,34 @@
   "John Goodwin": {
     "name": "John Goodwin",
     "matches": [
+      {
+        "opponent": "Alex Xie",
+        "player_team": "Doom",
+        "opponent_team": "Instinct Void",
+        "player_hcp": 7,
+        "opponent_hcp": 9,
+        "player_score": 4,
+        "opponent_score": 7,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Alex Xie",
+        "player_team": "Doom",
+        "opponent_team": "Instinct Void",
+        "player_hcp": 7,
+        "opponent_hcp": 9,
+        "player_score": 4,
+        "opponent_score": 7,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
       {
         "opponent": "Jerry Teicht",
         "player_team": "Doom",
@@ -11419,10 +11491,10 @@
       {
         "team": "Doom",
         "handicap": 7,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 4,
+        "losses": 7,
+        "total": 11,
+        "win_percentage": "36.4%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -11450,12 +11522,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 150,
-    "total_wins": 82,
-    "total_losses": 68,
-    "career_win_rate": 0.5466666666666666,
+    "total_matches": 161,
+    "total_wins": 86,
+    "total_losses": 75,
+    "career_win_rate": 0.5341614906832298,
     "total_seasons": 3,
-    "unique_opponents": 16,
+    "unique_opponents": 17,
     "teams_played_for": [
       "Doom"
     ],
@@ -11484,9 +11556,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 2,
-        "total": 2,
-        "win_rate": 1.0,
-        "unique_opponents": 1
+        "total": 4,
+        "win_rate": 0.5,
+        "unique_opponents": 2
       },
       "vs_equal": {
         "wins": 6,
@@ -11502,6 +11574,12 @@
       }
     },
     "head_to_head": {
+      "Alex Xie": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Jerry Teicht": {
         "wins": 2,
         "losses": 0,
@@ -11600,6 +11678,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 7,
+        "team": "Doom",
+        "official_record": "4-7"
+      },
       "Spring_2025": {
         "wins": 6,
         "total": 14,
@@ -11620,45 +11706,47 @@
     "team_performance": {
       "Doom": {
         "wins": 14,
-        "total": 32,
-        "win_rate": 0.4375
+        "total": 34,
+        "win_rate": 0.4117647058823529
       }
     },
-    "elo_rating": 1390.6666666666667,
+    "elo_rating": 1321.6645962732919,
     "rating_history": [
-      1518.6666666666667,
-      1550.6666666666667,
-      1582.6666666666667,
-      1550.6666666666667,
-      1518.6666666666667,
-      1550.6666666666667,
-      1582.6666666666667,
-      1614.6666666666667,
-      1582.6666666666667,
-      1614.6666666666667,
-      1582.6666666666667,
-      1550.6666666666667,
-      1518.6666666666667,
-      1486.6666666666667,
-      1454.6666666666667,
-      1486.6666666666667,
-      1518.6666666666667,
-      1486.6666666666667,
-      1454.6666666666667,
-      1422.6666666666667,
-      1390.6666666666667,
-      1358.6666666666667,
-      1326.6666666666667,
-      1294.6666666666667,
-      1262.6666666666667,
-      1294.6666666666667,
-      1326.6666666666667,
-      1358.6666666666667,
-      1390.6666666666667,
-      1358.6666666666667,
-      1326.6666666666667,
-      1358.6666666666667,
-      1390.6666666666667
+      1513.6645962732919,
+      1481.6645962732919,
+      1449.6645962732919,
+      1481.6645962732919,
+      1513.6645962732919,
+      1481.6645962732919,
+      1449.6645962732919,
+      1481.6645962732919,
+      1513.6645962732919,
+      1545.6645962732919,
+      1513.6645962732919,
+      1545.6645962732919,
+      1513.6645962732919,
+      1481.6645962732919,
+      1449.6645962732919,
+      1417.6645962732919,
+      1385.6645962732919,
+      1417.6645962732919,
+      1449.6645962732919,
+      1417.6645962732919,
+      1385.6645962732919,
+      1353.6645962732919,
+      1321.6645962732919,
+      1289.6645962732919,
+      1257.6645962732919,
+      1225.6645962732919,
+      1193.6645962732919,
+      1225.6645962732919,
+      1257.6645962732919,
+      1289.6645962732919,
+      1321.6645962732919,
+      1289.6645962732919,
+      1257.6645962732919,
+      1289.6645962732919,
+      1321.6645962732919
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -11666,6 +11754,34 @@
   "Daniel Rapp": {
     "name": "Daniel Rapp",
     "matches": [
+      {
+        "opponent": "Ana Yin",
+        "player_team": "Doom",
+        "opponent_team": "Instinct Void",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Ana Yin",
+        "player_team": "Doom",
+        "opponent_team": "Instinct Void",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
       {
         "opponent": "Josh Reyes",
         "player_team": "Doom",
@@ -12147,10 +12263,10 @@
       {
         "team": "Doom",
         "handicap": 5,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 4,
+        "losses": 3,
+        "total": 7,
+        "win_percentage": "57.1%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -12178,12 +12294,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 133,
-    "total_wins": 71,
-    "total_losses": 62,
-    "career_win_rate": 0.5338345864661654,
+    "total_matches": 140,
+    "total_wins": 75,
+    "total_losses": 65,
+    "career_win_rate": 0.5357142857142857,
     "total_seasons": 3,
-    "unique_opponents": 16,
+    "unique_opponents": 17,
     "teams_played_for": [
       "Doom"
     ],
@@ -12217,10 +12333,10 @@
         "unique_opponents": 3
       },
       "vs_equal": {
-        "wins": 4,
-        "total": 8,
-        "win_rate": 0.5,
-        "unique_opponents": 4
+        "wins": 6,
+        "total": 10,
+        "win_rate": 0.6,
+        "unique_opponents": 5
       },
       "vs_lower": {
         "wins": 8,
@@ -12230,6 +12346,12 @@
       }
     },
     "head_to_head": {
+      "Ana Yin": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Josh Reyes": {
         "wins": 2,
         "losses": 0,
@@ -12328,6 +12450,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 5,
+        "team": "Doom",
+        "official_record": "4-3"
+      },
       "Spring_2025": {
         "wins": 14,
         "total": 22,
@@ -12347,48 +12477,50 @@
     },
     "team_performance": {
       "Doom": {
-        "wins": 16,
-        "total": 34,
-        "win_rate": 0.47058823529411764
+        "wins": 18,
+        "total": 36,
+        "win_rate": 0.5
       }
     },
-    "elo_rating": 1449.5338345864661,
+    "elo_rating": 1514.2857142857142,
     "rating_history": [
-      1513.5338345864661,
-      1545.5338345864661,
-      1577.5338345864661,
-      1609.5338345864661,
-      1641.5338345864661,
-      1673.5338345864661,
-      1705.5338345864661,
-      1673.5338345864661,
-      1641.5338345864661,
-      1609.5338345864661,
-      1577.5338345864661,
-      1609.5338345864661,
-      1641.5338345864661,
-      1673.5338345864661,
-      1705.5338345864661,
-      1673.5338345864661,
-      1641.5338345864661,
-      1673.5338345864661,
-      1705.5338345864661,
-      1737.5338345864661,
-      1769.5338345864661,
-      1737.5338345864661,
-      1705.5338345864661,
-      1673.5338345864661,
-      1641.5338345864661,
-      1609.5338345864661,
-      1577.5338345864661,
-      1545.5338345864661,
-      1513.5338345864661,
-      1481.5338345864661,
-      1449.5338345864661,
-      1417.5338345864661,
-      1385.5338345864661,
-      1417.5338345864661,
-      1449.5338345864661
+      1514.2857142857142,
+      1546.2857142857142,
+      1578.2857142857142,
+      1610.2857142857142,
+      1642.2857142857142,
+      1674.2857142857142,
+      1706.2857142857142,
+      1738.2857142857142,
+      1770.2857142857142,
+      1738.2857142857142,
+      1706.2857142857142,
+      1674.2857142857142,
+      1642.2857142857142,
+      1674.2857142857142,
+      1706.2857142857142,
+      1738.2857142857142,
+      1770.2857142857142,
+      1738.2857142857142,
+      1706.2857142857142,
+      1738.2857142857142,
+      1770.2857142857142,
+      1802.2857142857142,
+      1834.2857142857142,
+      1802.2857142857142,
+      1770.2857142857142,
+      1738.2857142857142,
+      1706.2857142857142,
+      1674.2857142857142,
+      1642.2857142857142,
+      1610.2857142857142,
+      1578.2857142857142,
+      1546.2857142857142,
+      1514.2857142857142,
+      1482.2857142857142,
+      1450.2857142857142,
+      1482.2857142857142,
+      1514.2857142857142
     ],
     "rating_trend": "declining",
     "experience_level": "experienced"
@@ -12831,8 +12963,8 @@
     "total_seasons": 3,
     "unique_opponents": 14,
     "teams_played_for": [
-      "Pocketeers",
-      "Ball So Hard"
+      "Ball So Hard",
+      "Pocketeers"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -13689,8 +13821,8 @@
     "total_seasons": 3,
     "unique_opponents": 17,
     "teams_played_for": [
-      "Pocketeers",
-      "Ball So Hard"
+      "Ball So Hard",
+      "Pocketeers"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -14675,6 +14807,34 @@
     "name": "John Nijhawan",
     "matches": [
       {
+        "opponent": "Anne Kao",
+        "player_team": "Cue Tang Clan",
+        "opponent_team": "Wild Nine West",
+        "player_hcp": 4,
+        "opponent_hcp": 2,
+        "player_score": 2,
+        "opponent_score": 5,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Anne Kao",
+        "player_team": "Cue Tang Clan",
+        "opponent_team": "Wild Nine West",
+        "player_hcp": 4,
+        "opponent_hcp": 2,
+        "player_score": 2,
+        "opponent_score": 5,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Jeffrey Kramer",
         "player_team": "Cue Tang Clan",
         "opponent_team": "Ball In Hand",
@@ -14875,10 +15035,10 @@
       {
         "team": "Cue Tang Clan",
         "handicap": 4,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 2,
+        "losses": 5,
+        "total": 7,
+        "win_percentage": "28.6%",
         "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
@@ -14906,12 +15066,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 43,
-    "total_wins": 17,
-    "total_losses": 26,
-    "career_win_rate": 0.3953488372093023,
+    "total_matches": 50,
+    "total_wins": 19,
+    "total_losses": 31,
+    "career_win_rate": 0.38,
     "total_seasons": 3,
-    "unique_opponents": 7,
+    "unique_opponents": 8,
     "teams_played_for": [
       "Cue Tang Clan"
     ],
@@ -14952,12 +15112,18 @@
       },
       "vs_lower": {
         "wins": 0,
-        "total": 2,
+        "total": 4,
         "win_rate": 0.0,
-        "unique_opponents": 1
+        "unique_opponents": 2
       }
     },
     "head_to_head": {
+      "Anne Kao": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Jeffrey Kramer": {
         "wins": 0,
         "losses": 2,
@@ -15002,6 +15168,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 4,
+        "team": "Cue Tang Clan",
+        "official_record": "2-5"
+      },
       "Spring_2025": {
         "wins": 4,
         "total": 10,
@@ -15022,27 +15196,29 @@
     "team_performance": {
       "Cue Tang Clan": {
         "wins": 4,
-        "total": 14,
-        "win_rate": 0.2857142857142857
+        "total": 16,
+        "win_rate": 0.25
       }
     },
-    "elo_rating": 1266.139534883721,
+    "elo_rating": 1196.0,
     "rating_history": [
-      1458.139534883721,
-      1426.139534883721,
-      1394.139534883721,
-      1426.139534883721,
-      1458.139534883721,
-      1426.139534883721,
-      1394.139534883721,
-      1362.139534883721,
-      1330.139534883721,
-      1362.139534883721,
-      1394.139534883721,
-      1362.139534883721,
-      1330.139534883721,
-      1298.139534883721,
-      1266.139534883721
+      1452.0,
+      1420.0,
+      1388.0,
+      1356.0,
+      1324.0,
+      1356.0,
+      1388.0,
+      1356.0,
+      1324.0,
+      1292.0,
+      1260.0,
+      1292.0,
+      1324.0,
+      1292.0,
+      1260.0,
+      1228.0,
+      1196.0
     ],
     "rating_trend": "declining",
     "experience_level": "experienced"
@@ -15745,6 +15921,34 @@
     "name": "Tom Galante",
     "matches": [
       {
+        "opponent": "Jason Zhong",
+        "player_team": "Cue Tang Clan",
+        "opponent_team": "Wild Nine West",
+        "player_hcp": 6,
+        "opponent_hcp": 7,
+        "player_score": 7,
+        "opponent_score": 2,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Jason Zhong",
+        "player_team": "Cue Tang Clan",
+        "opponent_team": "Wild Nine West",
+        "player_hcp": 6,
+        "opponent_hcp": 7,
+        "player_score": 7,
+        "opponent_score": 2,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "JD Smurthwaite",
         "player_team": "Cue Tang Clan",
         "opponent_team": "The Ballers",
@@ -16141,10 +16345,10 @@
       {
         "team": "Cue Tang Clan",
         "handicap": 6,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 7,
+        "losses": 2,
+        "total": 9,
+        "win_percentage": "77.8%",
         "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
@@ -16172,12 +16376,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 118,
-    "total_wins": 56,
-    "total_losses": 62,
-    "career_win_rate": 0.4745762711864407,
+    "total_matches": 127,
+    "total_wins": 63,
+    "total_losses": 64,
+    "career_win_rate": 0.49606299212598426,
     "total_seasons": 3,
-    "unique_opponents": 14,
+    "unique_opponents": 15,
     "teams_played_for": [
       "Cue Tang Clan"
     ],
@@ -16205,10 +16409,10 @@
     "handicap_changed_recently": false,
     "handicap_performance": {
       "vs_higher": {
-        "wins": 2,
-        "total": 6,
-        "win_rate": 0.3333333333333333,
-        "unique_opponents": 3
+        "wins": 4,
+        "total": 8,
+        "win_rate": 0.5,
+        "unique_opponents": 4
       },
       "vs_equal": {
         "wins": 0,
@@ -16224,6 +16428,12 @@
       }
     },
     "head_to_head": {
+      "Jason Zhong": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "JD Smurthwaite": {
         "wins": 2,
         "losses": 0,
@@ -16310,6 +16520,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 6,
+        "team": "Cue Tang Clan",
+        "official_record": "7-2"
+      },
       "Spring_2025": {
         "wins": 10,
         "total": 18,
@@ -16329,42 +16547,44 @@
     },
     "team_performance": {
       "Cue Tang Clan": {
-        "wins": 14,
-        "total": 28,
-        "win_rate": 0.5
+        "wins": 16,
+        "total": 30,
+        "win_rate": 0.5333333333333333
       }
     },
-    "elo_rating": 1489.8305084745762,
+    "elo_rating": 1562.4251968503936,
     "rating_history": [
-      1489.8305084745762,
-      1521.8305084745762,
-      1553.8305084745762,
-      1521.8305084745762,
-      1489.8305084745762,
-      1457.8305084745762,
-      1425.8305084745762,
-      1457.8305084745762,
-      1489.8305084745762,
-      1457.8305084745762,
-      1425.8305084745762,
-      1457.8305084745762,
-      1489.8305084745762,
-      1457.8305084745762,
-      1489.8305084745762,
-      1457.8305084745762,
-      1489.8305084745762,
-      1521.8305084745762,
-      1553.8305084745762,
-      1585.8305084745762,
-      1617.8305084745762,
-      1585.8305084745762,
-      1553.8305084745762,
-      1585.8305084745762,
-      1617.8305084745762,
-      1585.8305084745762,
-      1553.8305084745762,
-      1521.8305084745762,
-      1489.8305084745762
+      1498.4251968503936,
+      1530.4251968503936,
+      1562.4251968503936,
+      1594.4251968503936,
+      1626.4251968503936,
+      1594.4251968503936,
+      1562.4251968503936,
+      1530.4251968503936,
+      1498.4251968503936,
+      1530.4251968503936,
+      1562.4251968503936,
+      1530.4251968503936,
+      1498.4251968503936,
+      1530.4251968503936,
+      1562.4251968503936,
+      1530.4251968503936,
+      1562.4251968503936,
+      1530.4251968503936,
+      1562.4251968503936,
+      1594.4251968503936,
+      1626.4251968503936,
+      1658.4251968503936,
+      1690.4251968503936,
+      1658.4251968503936,
+      1626.4251968503936,
+      1658.4251968503936,
+      1690.4251968503936,
+      1658.4251968503936,
+      1626.4251968503936,
+      1594.4251968503936,
+      1562.4251968503936
     ],
     "rating_trend": "declining",
     "experience_level": "experienced"
@@ -43361,8 +43581,8 @@
     "total_seasons": 3,
     "unique_opponents": 16,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -43955,8 +44175,8 @@
     "total_seasons": 3,
     "unique_opponents": 12,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.5,
     "recent_form": "average",
@@ -44545,8 +44765,8 @@
     "total_seasons": 3,
     "unique_opponents": 13,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -56537,6 +56757,34 @@
     "name": "Alex Xie",
     "matches": [
       {
+        "opponent": "John Goodwin",
+        "player_team": "Instinct Void",
+        "opponent_team": "Doom",
+        "player_hcp": 9,
+        "opponent_hcp": 7,
+        "player_score": 7,
+        "opponent_score": 4,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "John Goodwin",
+        "player_team": "Instinct Void",
+        "opponent_team": "Doom",
+        "player_hcp": 9,
+        "opponent_hcp": 7,
+        "player_score": 7,
+        "opponent_score": 4,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Paul Berkman",
         "player_team": "Lafayette St.",
         "opponent_team": "Perfect Rack",
@@ -57269,10 +57517,10 @@
       {
         "team": "Instinct Void",
         "handicap": 9,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 7,
+        "losses": 4,
+        "total": 11,
+        "win_percentage": "63.6%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -57300,15 +57548,15 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 260,
-    "total_wins": 167,
-    "total_losses": 93,
-    "career_win_rate": 0.6423076923076924,
+    "total_matches": 271,
+    "total_wins": 174,
+    "total_losses": 97,
+    "career_win_rate": 0.6420664206642066,
     "total_seasons": 3,
-    "unique_opponents": 24,
+    "unique_opponents": 25,
     "teams_played_for": [
-      "Lafayette St.",
-      "Instinct Void"
+      "Instinct Void",
+      "Lafayette St."
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -57346,13 +57594,19 @@
         "unique_opponents": 2
       },
       "vs_lower": {
-        "wins": 30,
-        "total": 42,
-        "win_rate": 0.7142857142857143,
-        "unique_opponents": 20
+        "wins": 32,
+        "total": 44,
+        "win_rate": 0.7272727272727273,
+        "unique_opponents": 21
       }
     },
     "head_to_head": {
+      "John Goodwin": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Paul Berkman": {
         "wins": 2,
         "losses": 0,
@@ -57499,6 +57753,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 9,
+        "team": "Instinct Void",
+        "official_record": "7-4"
+      },
       "Spring_2025": {
         "wins": 16,
         "total": 24,
@@ -57517,72 +57779,74 @@
       }
     },
     "team_performance": {
+      "Instinct Void": {
+        "wins": 24,
+        "total": 30,
+        "win_rate": 0.8
+      },
       "Lafayette St.": {
         "wins": 16,
         "total": 24,
         "win_rate": 0.6666666666666666
-      },
-      "Instinct Void": {
-        "wins": 22,
-        "total": 28,
-        "win_rate": 0.7857142857142857
       }
     },
-    "elo_rating": 2324.923076923077,
+    "elo_rating": 2388.826568265683,
     "rating_history": [
-      1556.923076923077,
-      1588.923076923077,
-      1620.923076923077,
-      1652.923076923077,
-      1684.923076923077,
-      1652.923076923077,
-      1620.923076923077,
-      1652.923076923077,
-      1684.923076923077,
-      1716.923076923077,
-      1748.923076923077,
-      1716.923076923077,
-      1684.923076923077,
-      1716.923076923077,
-      1684.923076923077,
-      1716.923076923077,
-      1684.923076923077,
-      1716.923076923077,
-      1748.923076923077,
-      1780.923076923077,
-      1812.923076923077,
-      1780.923076923077,
-      1748.923076923077,
-      1780.923076923077,
-      1812.923076923077,
-      1780.923076923077,
-      1748.923076923077,
-      1780.923076923077,
-      1812.923076923077,
-      1780.923076923077,
-      1748.923076923077,
-      1780.923076923077,
-      1812.923076923077,
-      1844.923076923077,
-      1876.923076923077,
-      1844.923076923077,
-      1876.923076923077,
-      1844.923076923077,
-      1876.923076923077,
-      1908.923076923077,
-      1940.923076923077,
-      1972.923076923077,
-      2004.923076923077,
-      2036.923076923077,
-      2068.923076923077,
-      2100.923076923077,
-      2132.923076923077,
-      2164.923076923077,
-      2196.923076923077,
-      2228.923076923077,
-      2260.923076923077,
-      2292.923076923077,
-      2324.923076923077
+      1556.8265682656827,
+      1588.8265682656827,
+      1620.8265682656827,
+      1652.8265682656827,
+      1684.8265682656827,
+      1716.8265682656827,
+      1748.8265682656827,
+      1716.8265682656827,
+      1684.8265682656827,
+      1716.8265682656827,
+      1748.8265682656827,
+      1780.8265682656827,
+      1812.8265682656827,
+      1780.8265682656827,
+      1748.8265682656827,
+      1780.8265682656827,
+      1748.8265682656827,
+      1780.8265682656827,
+      1748.8265682656827,
+      1780.8265682656827,
+      1812.8265682656827,
+      1844.8265682656827,
+      1876.8265682656827,
+      1844.8265682656827,
+      1812.8265682656827,
+      1844.8265682656827,
+      1876.8265682656827,
+      1844.8265682656827,
+      1812.8265682656827,
+      1844.8265682656827,
+      1876.8265682656827,
+      1844.8265682656827,
+      1812.8265682656827,
+      1844.8265682656827,
+      1876.8265682656827,
+      1908.8265682656827,
+      1940.8265682656827,
+      1908.8265682656827,
+      1940.8265682656827,
+      1908.8265682656827,
+      1940.8265682656827,
+      1972.8265682656827,
+      2004.8265682656827,
+      2036.8265682656827,
+      2068.826568265683,
+      2100.826568265683,
+      2132.826568265683,
+      2164.826568265683,
+      2196.826568265683,
+      2228.826568265683,
+      2260.826568265683,
+      2292.826568265683,
+      2324.826568265683,
+      2356.826568265683,
+      2388.826568265683
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -58013,17 +58277,6 @@
     ],
     "stats": [
       {
-        "team": "Instinct Void",
-        "handicap": 7,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
-        "division": "Mizerak Division",
-        "season_name": "Current",
-        "season_year": 2025
-      },
-      {
         "team": "Lafayette St.",
         "handicap": 7,
         "wins": 31,
@@ -58050,20 +58303,15 @@
     "total_wins": 78,
     "total_losses": 78,
     "career_win_rate": 0.5,
-    "total_seasons": 3,
+    "total_seasons": 2,
     "unique_opponents": 14,
     "teams_played_for": [
-      "Lafayette St.",
-      "Instinct Void"
+      "Instinct Void",
+      "Lafayette St."
     ],
     "recent_win_rate": 0.5,
     "recent_form": "average",
     "handicap_history": [
-      [
-        "Current",
-        2025,
-        7
-      ],
       [
         "Spring",
         2025,
@@ -58254,6 +58502,34 @@
   "Ana Yin": {
     "name": "Ana Yin",
     "matches": [
+      {
+        "opponent": "Daniel Rapp",
+        "player_team": "Instinct Void",
+        "opponent_team": "Doom",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Daniel Rapp",
+        "player_team": "Instinct Void",
+        "opponent_team": "Doom",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
       {
         "opponent": "Spencer Berkman",
         "player_team": "Lafayette St.",
@@ -58707,10 +58983,10 @@
       {
         "team": "Instinct Void",
         "handicap": 5,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 3,
+        "losses": 4,
+        "total": 7,
+        "win_percentage": "42.9%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -58738,15 +59014,15 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 135,
-    "total_wins": 83,
-    "total_losses": 52,
-    "career_win_rate": 0.6148148148148148,
+    "total_matches": 142,
+    "total_wins": 86,
+    "total_losses": 56,
+    "career_win_rate": 0.6056338028169014,
     "total_seasons": 3,
-    "unique_opponents": 15,
+    "unique_opponents": 16,
     "teams_played_for": [
-      "Lafayette St.",
-      "Instinct Void"
+      "Instinct Void",
+      "Lafayette St."
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -58779,9 +59055,9 @@
       },
       "vs_equal": {
         "wins": 2,
-        "total": 6,
-        "win_rate": 0.3333333333333333,
-        "unique_opponents": 3
+        "total": 8,
+        "win_rate": 0.25,
+        "unique_opponents": 4
       },
       "vs_lower": {
         "wins": 6,
@@ -58791,6 +59067,12 @@
       }
     },
     "head_to_head": {
+      "Daniel Rapp": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Spencer Berkman": {
         "wins": 2,
         "losses": 0,
@@ -58883,6 +59165,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 5,
+        "team": "Instinct Void",
+        "official_record": "3-4"
+      },
       "Spring_2025": {
         "wins": 12,
         "total": 20,
@@ -58901,52 +59191,54 @@
       }
     },
     "team_performance": {
+      "Instinct Void": {
+        "wins": 8,
+        "total": 14,
+        "win_rate": 0.5714285714285714
+      },
       "Lafayette St.": {
         "wins": 12,
         "total": 20,
         "win_rate": 0.6
-      },
-      "Instinct Void": {
-        "wins": 8,
-        "total": 12,
-        "win_rate": 0.6666666666666666
       }
     },
-    "elo_rating": 1801.9259259259259,
+    "elo_rating": 1734.2535211267605,
     "rating_history": [
-      1545.9259259259259,
-      1577.9259259259259,
-      1609.9259259259259,
-      1577.9259259259259,
-      1545.9259259259259,
-      1577.9259259259259,
-      1609.9259259259259,
-      1641.9259259259259,
-      1673.9259259259259,
-      1705.9259259259259,
-      1737.9259259259259,
-      1705.9259259259259,
-      1673.9259259259259,
-      1641.9259259259259,
-      1609.9259259259259,
-      1641.9259259259259,
-      1673.9259259259259,
-      1641.9259259259259,
-      1609.9259259259259,
-      1641.9259259259259,
-      1673.9259259259259,
-      1641.9259259259259,
-      1609.9259259259259,
-      1577.9259259259259,
-      1545.9259259259259,
-      1577.9259259259259,
-      1609.9259259259259,
-      1641.9259259259259,
-      1673.9259259259259,
-      1705.9259259259259,
-      1737.9259259259259,
-      1769.9259259259259,
-      1801.9259259259259
+      1542.2535211267605,
+      1510.2535211267605,
+      1478.2535211267605,
+      1510.2535211267605,
+      1542.2535211267605,
+      1510.2535211267605,
+      1478.2535211267605,
+      1510.2535211267605,
+      1542.2535211267605,
+      1574.2535211267605,
+      1606.2535211267605,
+      1638.2535211267605,
+      1670.2535211267605,
+      1638.2535211267605,
+      1606.2535211267605,
+      1574.2535211267605,
+      1542.2535211267605,
+      1574.2535211267605,
+      1606.2535211267605,
+      1574.2535211267605,
+      1542.2535211267605,
+      1574.2535211267605,
+      1606.2535211267605,
+      1574.2535211267605,
+      1542.2535211267605,
+      1510.2535211267605,
+      1478.2535211267605,
+      1510.2535211267605,
+      1542.2535211267605,
+      1574.2535211267605,
+      1606.2535211267605,
+      1638.2535211267605,
+      1670.2535211267605,
+      1702.2535211267605,
+      1734.2535211267605
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -59545,17 +59837,6 @@
     ],
     "stats": [
       {
-        "team": "Instinct Void",
-        "handicap": 7,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
-        "division": "Mizerak Division",
-        "season_name": "Current",
-        "season_year": 2025
-      },
-      {
         "team": "Lafayette St.",
         "handicap": 7,
         "wins": 44,
@@ -59582,20 +59863,15 @@
     "total_wins": 113,
     "total_losses": 104,
     "career_win_rate": 0.5207373271889401,
-    "total_seasons": 3,
+    "total_seasons": 2,
     "unique_opponents": 20,
     "teams_played_for": [
-      "Lafayette St.",
-      "Instinct Void"
+      "Instinct Void",
+      "Lafayette St."
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
     "handicap_history": [
-      [
-        "Current",
-        2025,
-        7
-      ],
       [
         "Spring",
         2025,
@@ -67317,6 +67593,34 @@
     "name": "Maria Pedersen",
     "matches": [
       {
+        "opponent": "Angelo Quadara",
+        "player_team": "Cue Tang Clan",
+        "opponent_team": "Wild Nine West",
+        "player_hcp": 4,
+        "opponent_hcp": 9,
+        "player_score": 5,
+        "opponent_score": 6,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Angelo Quadara",
+        "player_team": "Cue Tang Clan",
+        "opponent_team": "Wild Nine West",
+        "player_hcp": 4,
+        "opponent_hcp": 9,
+        "player_score": 5,
+        "opponent_score": 6,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Manuel Hajaistron",
         "player_team": "Cue Tang Clan",
         "opponent_team": "Ball In Hand",
@@ -67629,10 +67933,10 @@
       {
         "team": "Cue Tang Clan",
         "handicap": 4,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 5,
+        "losses": 6,
+        "total": 11,
+        "win_percentage": "45.5%",
         "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
@@ -67660,12 +67964,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 86,
-    "total_wins": 41,
-    "total_losses": 45,
-    "career_win_rate": 0.47674418604651164,
+    "total_matches": 97,
+    "total_wins": 46,
+    "total_losses": 51,
+    "career_win_rate": 0.4742268041237113,
     "total_seasons": 3,
-    "unique_opponents": 11,
+    "unique_opponents": 12,
     "teams_played_for": [
       "Cue Tang Clan"
     ],
@@ -67694,9 +67998,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 10,
-        "total": 14,
-        "win_rate": 0.7142857142857143,
-        "unique_opponents": 7
+        "total": 16,
+        "win_rate": 0.625,
+        "unique_opponents": 8
       },
       "vs_equal": {
         "wins": 0,
@@ -67712,6 +68016,12 @@
       }
     },
     "head_to_head": {
+      "Angelo Quadara": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Manuel Hajaistron": {
         "wins": 0,
         "losses": 2,
@@ -67780,6 +68090,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 4,
+        "team": "Cue Tang Clan",
+        "official_record": "5-6"
+      },
       "Spring_2025": {
         "wins": 6,
         "total": 14,
@@ -67800,35 +68118,37 @@
     "team_performance": {
       "Cue Tang Clan": {
         "wins": 12,
-        "total": 22,
-        "win_rate": 0.5454545454545454
+        "total": 24,
+        "win_rate": 0.5
       }
     },
-    "elo_rating": 1554.6976744186047,
+    "elo_rating": 1489.6907216494844,
     "rating_history": [
-      1490.6976744186047,
-      1458.6976744186047,
-      1426.6976744186047,
-      1458.6976744186047,
-      1490.6976744186047,
-      1522.6976744186047,
-      1554.6976744186047,
-      1522.6976744186047,
-      1554.6976744186047,
-      1522.6976744186047,
-      1554.6976744186047,
-      1522.6976744186047,
-      1490.6976744186047,
-      1458.6976744186047,
-      1426.6976744186047,
-      1394.6976744186047,
-      1362.6976744186047,
-      1394.6976744186047,
-      1426.6976744186047,
-      1458.6976744186047,
-      1490.6976744186047,
-      1522.6976744186047,
-      1554.6976744186047
+      1489.6907216494844,
+      1457.6907216494844,
+      1425.6907216494844,
+      1393.6907216494844,
+      1361.6907216494844,
+      1393.6907216494844,
+      1425.6907216494844,
+      1457.6907216494844,
+      1489.6907216494844,
+      1457.6907216494844,
+      1489.6907216494844,
+      1457.6907216494844,
+      1489.6907216494844,
+      1457.6907216494844,
+      1425.6907216494844,
+      1393.6907216494844,
+      1361.6907216494844,
+      1329.6907216494844,
+      1297.6907216494844,
+      1329.6907216494844,
+      1361.6907216494844,
+      1393.6907216494844,
+      1425.6907216494844,
+      1457.6907216494844,
+      1489.6907216494844
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -67836,6 +68156,34 @@
   "Rudi Hanja": {
     "name": "Rudi Hanja",
     "matches": [
+      {
+        "opponent": "Julia Sacknoff",
+        "player_team": "Cue Tang Clan",
+        "opponent_team": "Wild Nine West",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Julia Sacknoff",
+        "player_team": "Cue Tang Clan",
+        "opponent_team": "Wild Nine West",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
       {
         "opponent": "Dupinder Singh",
         "player_team": "Cue Tang Clan",
@@ -68345,10 +68693,10 @@
       {
         "team": "Cue Tang Clan",
         "handicap": 5,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 3,
+        "losses": 4,
+        "total": 7,
+        "win_percentage": "42.9%",
         "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
@@ -68376,12 +68724,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 147,
-    "total_wins": 55,
-    "total_losses": 92,
-    "career_win_rate": 0.3741496598639456,
+    "total_matches": 154,
+    "total_wins": 58,
+    "total_losses": 96,
+    "career_win_rate": 0.37662337662337664,
     "total_seasons": 3,
-    "unique_opponents": 16,
+    "unique_opponents": 17,
     "teams_played_for": [
       "Cue Tang Clan"
     ],
@@ -68416,9 +68764,9 @@
       },
       "vs_equal": {
         "wins": 0,
-        "total": 4,
+        "total": 6,
         "win_rate": 0.0,
-        "unique_opponents": 2
+        "unique_opponents": 3
       },
       "vs_lower": {
         "wins": 6,
@@ -68428,6 +68776,12 @@
       }
     },
     "head_to_head": {
+      "Julia Sacknoff": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Dupinder Singh": {
         "wins": 0,
         "losses": 2,
@@ -68526,6 +68880,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 5,
+        "team": "Cue Tang Clan",
+        "official_record": "3-4"
+      },
       "Spring_2025": {
         "wins": 4,
         "total": 18,
@@ -68546,49 +68908,51 @@
     "team_performance": {
       "Cue Tang Clan": {
         "wins": 10,
-        "total": 36,
-        "win_rate": 0.2777777777777778
+        "total": 38,
+        "win_rate": 0.2631578947368421
       }
     },
-    "elo_rating": 937.6598639455783,
+    "elo_rating": 874.6493506493507,
     "rating_history": [
-      1449.6598639455783,
-      1417.6598639455783,
-      1385.6598639455783,
-      1353.6598639455783,
-      1321.6598639455783,
-      1289.6598639455783,
-      1257.6598639455783,
-      1225.6598639455783,
-      1193.6598639455783,
-      1161.6598639455783,
-      1129.6598639455783,
-      1161.6598639455783,
-      1193.6598639455783,
-      1161.6598639455783,
-      1129.6598639455783,
-      1097.6598639455783,
-      1065.6598639455783,
-      1097.6598639455783,
-      1129.6598639455783,
-      1097.6598639455783,
-      1065.6598639455783,
-      1097.6598639455783,
-      1065.6598639455783,
-      1033.6598639455783,
-      1065.6598639455783,
-      1033.6598639455783,
-      1001.6598639455783,
-      969.6598639455783,
-      937.6598639455783,
-      905.6598639455783,
-      873.6598639455783,
-      905.6598639455783,
-      937.6598639455783,
-      905.6598639455783,
-      873.6598639455783,
-      905.6598639455783,
-      937.6598639455783
+      1450.6493506493507,
+      1418.6493506493507,
+      1386.6493506493507,
+      1354.6493506493507,
+      1322.6493506493507,
+      1290.6493506493507,
+      1258.6493506493507,
+      1226.6493506493507,
+      1194.6493506493507,
+      1162.6493506493507,
+      1130.6493506493507,
+      1098.6493506493507,
+      1066.6493506493507,
+      1098.6493506493507,
+      1130.6493506493507,
+      1098.6493506493507,
+      1066.6493506493507,
+      1034.6493506493507,
+      1002.6493506493507,
+      1034.6493506493507,
+      1066.6493506493507,
+      1034.6493506493507,
+      1002.6493506493507,
+      1034.6493506493507,
+      1002.6493506493507,
+      970.6493506493507,
+      1002.6493506493507,
+      970.6493506493507,
+      938.6493506493507,
+      906.6493506493507,
+      874.6493506493507,
+      842.6493506493507,
+      810.6493506493507,
+      842.6493506493507,
+      874.6493506493507,
+      842.6493506493507,
+      810.6493506493507,
+      842.6493506493507,
+      874.6493506493507
     ],
     "rating_trend": "stable",
     "experience_level": "experienced"
@@ -71247,8 +71611,8 @@
     "total_seasons": 3,
     "unique_opponents": 16,
     "teams_played_for": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -72328,8 +72692,8 @@
     "total_seasons": 3,
     "unique_opponents": 15,
     "teams_played_for": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -73133,8 +73497,8 @@
     "total_seasons": 3,
     "unique_opponents": 19,
     "teams_played_for": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -75190,8 +75554,8 @@
     "total_seasons": 3,
     "unique_opponents": 9,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -75700,8 +76064,8 @@
     "total_seasons": 3,
     "unique_opponents": 11,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -76550,8 +76914,8 @@
     "total_seasons": 3,
     "unique_opponents": 7,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -77910,8 +78274,8 @@
     "total_seasons": 3,
     "unique_opponents": 10,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -81300,8 +81664,8 @@
     "total_seasons": 3,
     "unique_opponents": 11,
     "teams_played_for": [
-      "MonGods",
-      "Japanese Break Fast"
+      "Japanese Break Fast",
+      "MonGods"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -92638,6 +93002,34 @@
     "name": "Chris Green",
     "matches": [
       {
+        "opponent": "Mao Matsumoto",
+        "player_team": "Instinct Void",
+        "opponent_team": "Doom",
+        "player_hcp": 5,
+        "opponent_hcp": 3,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Mao Matsumoto",
+        "player_team": "Instinct Void",
+        "opponent_team": "Doom",
+        "player_hcp": 5,
+        "opponent_hcp": 3,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Merril Jeffs",
         "player_team": "Lafayette St.",
         "opponent_team": "Ball So Hard",
@@ -93062,10 +93454,10 @@
       {
         "team": "Instinct Void",
         "handicap": 5,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 3,
+        "losses": 4,
+        "total": 7,
+        "win_percentage": "42.9%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -93093,15 +93485,15 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 137,
-    "total_wins": 66,
-    "total_losses": 71,
-    "career_win_rate": 0.48175182481751827,
+    "total_matches": 144,
+    "total_wins": 69,
+    "total_losses": 75,
+    "career_win_rate": 0.4791666666666667,
     "total_seasons": 3,
-    "unique_opponents": 15,
+    "unique_opponents": 16,
     "teams_played_for": [
-      "Lafayette St.",
-      "Instinct Void"
+      "Instinct Void",
+      "Lafayette St."
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -93140,12 +93532,18 @@
       },
       "vs_lower": {
         "wins": 4,
-        "total": 10,
-        "win_rate": 0.4,
-        "unique_opponents": 5
+        "total": 12,
+        "win_rate": 0.3333333333333333,
+        "unique_opponents": 6
       }
     },
     "head_to_head": {
+      "Mao Matsumoto": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Merril Jeffs": {
         "wins": 2,
         "losses": 0,
@@ -93238,6 +93636,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 5,
+        "team": "Instinct Void",
+        "official_record": "3-4"
+      },
       "Spring_2025": {
         "wins": 6,
         "total": 12,
@@ -93256,50 +93662,52 @@
       }
     },
     "team_performance": {
+      "Instinct Void": {
+        "wins": 10,
+        "total": 20,
+        "win_rate": 0.5
+      },
       "Lafayette St.": {
         "wins": 6,
         "total": 12,
         "win_rate": 0.5
-      },
-      "Instinct Void": {
-        "wins": 10,
-        "total": 18,
-        "win_rate": 0.5555555555555556
       }
     },
-    "elo_rating": 1556.7007299270074,
+    "elo_rating": 1491.6666666666667,
     "rating_history": [
-      1492.7007299270074,
-      1524.7007299270074,
-      1556.7007299270074,
-      1588.7007299270074,
-      1620.7007299270074,
-      1588.7007299270074,
-      1556.7007299270074,
-      1524.7007299270074,
-      1492.7007299270074,
-      1460.7007299270074,
-      1428.7007299270074,
-      1460.7007299270074,
-      1492.7007299270074,
-      1460.7007299270074,
-      1428.7007299270074,
-      1396.7007299270074,
-      1364.7007299270074,
-      1332.7007299270074,
-      1300.7007299270074,
-      1268.7007299270074,
-      1236.7007299270074,
-      1268.7007299270074,
-      1300.7007299270074,
-      1332.7007299270074,
-      1364.7007299270074,
-      1396.7007299270074,
-      1428.7007299270074,
-      1460.7007299270074,
-      1492.7007299270074,
-      1524.7007299270074,
-      1556.7007299270074
+      1491.6666666666667,
+      1459.6666666666667,
+      1427.6666666666667,
+      1459.6666666666667,
+      1491.6666666666667,
+      1523.6666666666667,
+      1555.6666666666667,
+      1523.6666666666667,
+      1491.6666666666667,
+      1459.6666666666667,
+      1427.6666666666667,
+      1395.6666666666667,
+      1363.6666666666667,
+      1395.6666666666667,
+      1427.6666666666667,
+      1395.6666666666667,
+      1363.6666666666667,
+      1331.6666666666667,
+      1299.6666666666667,
+      1267.6666666666667,
+      1235.6666666666667,
+      1203.6666666666667,
+      1171.6666666666667,
+      1203.6666666666667,
+      1235.6666666666667,
+      1267.6666666666667,
+      1299.6666666666667,
+      1331.6666666666667,
+      1363.6666666666667,
+      1395.6666666666667,
+      1427.6666666666667,
+      1459.6666666666667,
+      1491.6666666666667
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -95692,8 +96100,8 @@
     "total_seasons": 3,
     "unique_opponents": 11,
     "teams_played_for": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -96047,9 +96455,9 @@
     "total_seasons": 3,
     "unique_opponents": 5,
     "teams_played_for": [
-      "Because 7 8 9",
+      "Shooting Willy Nilly",
       "\"Because 7 8 9\"",
-      "Shooting Willy Nilly"
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.0,
     "recent_form": "poor",
@@ -96633,9 +97041,9 @@
     "total_seasons": 3,
     "unique_opponents": 15,
     "teams_played_for": [
-      "Because 7 8 9",
+      "Shooting Willy Nilly",
       "\"Because 7 8 9\"",
-      "Shooting Willy Nilly"
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -97243,9 +97651,9 @@
     "total_seasons": 3,
     "unique_opponents": 13,
     "teams_played_for": [
-      "Because 7 8 9",
+      "Shooting Willy Nilly",
       "\"Because 7 8 9\"",
-      "Shooting Willy Nilly"
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -97547,17 +97955,6 @@
       {
         "team": "Wild Nine West",
         "handicap": 3,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
-        "division": "Hoppe Division",
-        "season_name": "Current",
-        "season_year": 2025
-      },
-      {
-        "team": "Wild Nine West",
-        "handicap": 3,
         "wins": 4,
         "losses": 14,
         "total": 18,
@@ -97582,7 +97979,7 @@
     "total_wins": 11,
     "total_losses": 21,
     "career_win_rate": 0.34375,
-    "total_seasons": 3,
+    "total_seasons": 2,
     "unique_opponents": 4,
     "teams_played_for": [
       "Wild Nine West"
@@ -97590,11 +97987,6 @@
     "recent_win_rate": 0.25,
     "recent_form": "poor",
     "handicap_history": [
-      [
-        "Current",
-        2025,
-        3
-      ],
       [
         "Spring",
         2025,
@@ -97693,11 +98085,39 @@
       1309.5
     ],
     "rating_trend": "stable",
-    "experience_level": "experienced"
+    "experience_level": "intermediate"
   },
   "Angelo Quadara": {
     "name": "Angelo Quadara",
     "matches": [
+      {
+        "opponent": "Maria Pedersen",
+        "player_team": "Wild Nine West",
+        "opponent_team": "Cue Tang Clan",
+        "player_hcp": 9,
+        "opponent_hcp": 4,
+        "player_score": 6,
+        "opponent_score": 5,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Maria Pedersen",
+        "player_team": "Wild Nine West",
+        "opponent_team": "Cue Tang Clan",
+        "player_hcp": 9,
+        "opponent_hcp": 4,
+        "player_score": 6,
+        "opponent_score": 5,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
       {
         "opponent": "Alex Franchilli",
         "player_team": "Wild Nine West",
@@ -98207,10 +98627,10 @@
       {
         "team": "Wild Nine West",
         "handicap": 9,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 6,
+        "losses": 5,
+        "total": 11,
+        "win_percentage": "54.5%",
         "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
@@ -98238,12 +98658,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 194,
-    "total_wins": 106,
-    "total_losses": 88,
-    "career_win_rate": 0.5463917525773195,
+    "total_matches": 205,
+    "total_wins": 112,
+    "total_losses": 93,
+    "career_win_rate": 0.5463414634146342,
     "total_seasons": 3,
-    "unique_opponents": 15,
+    "unique_opponents": 16,
     "teams_played_for": [
       "Wild Nine West"
     ],
@@ -98283,13 +98703,19 @@
         "unique_opponents": 0
       },
       "vs_lower": {
-        "wins": 24,
-        "total": 36,
-        "win_rate": 0.6666666666666666,
-        "unique_opponents": 15
+        "wins": 26,
+        "total": 38,
+        "win_rate": 0.6842105263157895,
+        "unique_opponents": 16
       }
     },
     "head_to_head": {
+      "Maria Pedersen": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Alex Franchilli": {
         "wins": 4,
         "losses": 0,
@@ -98382,6 +98808,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 9,
+        "team": "Wild Nine West",
+        "official_record": "6-5"
+      },
       "Spring_2025": {
         "wins": 8,
         "total": 12,
@@ -98401,50 +98835,52 @@
     },
     "team_performance": {
       "Wild Nine West": {
-        "wins": 24,
-        "total": 36,
-        "win_rate": 0.6666666666666666
+        "wins": 26,
+        "total": 38,
+        "win_rate": 0.6842105263157895
       }
     },
-    "elo_rating": 1902.5567010309278,
+    "elo_rating": 1966.5365853658536,
     "rating_history": [
-      1518.5567010309278,
-      1550.5567010309278,
-      1582.5567010309278,
-      1614.5567010309278,
-      1646.5567010309278,
-      1678.5567010309278,
-      1710.5567010309278,
-      1678.5567010309278,
-      1646.5567010309278,
-      1614.5567010309278,
-      1582.5567010309278,
-      1614.5567010309278,
-      1646.5567010309278,
-      1678.5567010309278,
-      1710.5567010309278,
-      1742.5567010309278,
-      1774.5567010309278,
-      1806.5567010309278,
-      1838.5567010309278,
-      1870.5567010309278,
-      1902.5567010309278,
-      1934.5567010309278,
-      1966.5567010309278,
-      1934.5567010309278,
-      1966.5567010309278,
-      1934.5567010309278,
-      1966.5567010309278,
-      1934.5567010309278,
-      1902.5567010309278,
-      1870.5567010309278,
-      1838.5567010309278,
-      1806.5567010309278,
-      1774.5567010309278,
-      1806.5567010309278,
-      1838.5567010309278,
-      1870.5567010309278,
-      1902.5567010309278
+      1518.5365853658536,
+      1550.5365853658536,
+      1582.5365853658536,
+      1614.5365853658536,
+      1646.5365853658536,
+      1678.5365853658536,
+      1710.5365853658536,
+      1742.5365853658536,
+      1774.5365853658536,
+      1742.5365853658536,
+      1710.5365853658536,
+      1678.5365853658536,
+      1646.5365853658536,
+      1678.5365853658536,
+      1710.5365853658536,
+      1742.5365853658536,
+      1774.5365853658536,
+      1806.5365853658536,
+      1838.5365853658536,
+      1870.5365853658536,
+      1902.5365853658536,
+      1934.5365853658536,
+      1966.5365853658536,
+      1998.5365853658536,
+      2030.5365853658536,
+      1998.5365853658536,
+      2030.5365853658536,
+      1998.5365853658536,
+      2030.5365853658536,
+      1998.5365853658536,
+      1966.5365853658536,
+      1934.5365853658536,
+      1902.5365853658536,
+      1870.5365853658536,
+      1838.5365853658536,
+      1870.5365853658536,
+      1902.5365853658536,
+      1934.5365853658536,
+      1966.5365853658536
     ],
     "rating_trend": "stable",
     "experience_level": "experienced"
@@ -98967,6 +99403,34 @@
     "name": "Anne Kao",
     "matches": [
       {
+        "opponent": "John Nijhawan",
+        "player_team": "Wild Nine West",
+        "opponent_team": "Cue Tang Clan",
+        "player_hcp": 2,
+        "opponent_hcp": 4,
+        "player_score": 5,
+        "opponent_score": 2,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "John Nijhawan",
+        "player_team": "Wild Nine West",
+        "opponent_team": "Cue Tang Clan",
+        "player_hcp": 2,
+        "opponent_hcp": 4,
+        "player_score": 5,
+        "opponent_score": 2,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Amy Tan",
         "player_team": "Wild Nine West",
         "opponent_team": "\"Because 7 8 9\"",
@@ -99223,10 +99687,10 @@
       {
         "team": "Wild Nine West",
         "handicap": 2,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 5,
+        "losses": 2,
+        "total": 7,
+        "win_percentage": "71.4%",
         "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
@@ -99254,12 +99718,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 75,
-    "total_wins": 28,
-    "total_losses": 47,
-    "career_win_rate": 0.37333333333333335,
+    "total_matches": 82,
+    "total_wins": 33,
+    "total_losses": 49,
+    "career_win_rate": 0.4024390243902439,
     "total_seasons": 3,
-    "unique_opponents": 8,
+    "unique_opponents": 9,
     "teams_played_for": [
       "Wild Nine West"
     ],
@@ -99287,10 +99751,10 @@
     "handicap_changed_recently": false,
     "handicap_performance": {
       "vs_higher": {
-        "wins": 4,
-        "total": 16,
-        "win_rate": 0.25,
-        "unique_opponents": 7
+        "wins": 6,
+        "total": 18,
+        "win_rate": 0.3333333333333333,
+        "unique_opponents": 8
       },
       "vs_equal": {
         "wins": 0,
@@ -99306,6 +99770,12 @@
       }
     },
     "head_to_head": {
+      "John Nijhawan": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Amy Tan": {
         "wins": 2,
         "losses": 0,
@@ -99356,6 +99826,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 2,
+        "team": "Wild Nine West",
+        "official_record": "5-2"
+      },
       "Spring_2025": {
         "wins": 2,
         "total": 10,
@@ -99375,32 +99853,34 @@
     },
     "team_performance": {
       "Wild Nine West": {
-        "wins": 4,
-        "total": 18,
-        "win_rate": 0.2222222222222222
+        "wins": 6,
+        "total": 20,
+        "win_rate": 0.3
       }
     },
-    "elo_rating": 1129.3333333333333,
+    "elo_rating": 1204.9756097560976,
     "rating_history": [
-      1449.3333333333333,
-      1481.3333333333333,
-      1513.3333333333333,
-      1481.3333333333333,
-      1449.3333333333333,
-      1417.3333333333333,
-      1385.3333333333333,
-      1353.3333333333333,
-      1321.3333333333333,
-      1289.3333333333333,
-      1257.3333333333333,
-      1225.3333333333333,
-      1193.3333333333333,
-      1161.3333333333333,
-      1129.3333333333333,
-      1161.3333333333333,
-      1193.3333333333333,
-      1161.3333333333333,
-      1129.3333333333333
+      1460.9756097560976,
+      1492.9756097560976,
+      1524.9756097560976,
+      1556.9756097560976,
+      1588.9756097560976,
+      1556.9756097560976,
+      1524.9756097560976,
+      1492.9756097560976,
+      1460.9756097560976,
+      1428.9756097560976,
+      1396.9756097560976,
+      1364.9756097560976,
+      1332.9756097560976,
+      1300.9756097560976,
+      1268.9756097560976,
+      1236.9756097560976,
+      1204.9756097560976,
+      1236.9756097560976,
+      1268.9756097560976,
+      1236.9756097560976,
+      1204.9756097560976
     ],
     "rating_trend": "declining",
     "experience_level": "experienced"
@@ -113857,6 +114337,34 @@
     "name": "Alex Franchilli",
     "matches": [
       {
+        "opponent": "Karl Suits",
+        "player_team": "4 Q People",
+        "opponent_team": "Grace Cue Crew",
+        "player_hcp": 5,
+        "opponent_hcp": 4,
+        "player_score": 4,
+        "opponent_score": 5,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Karl Suits",
+        "player_team": "4 Q People",
+        "opponent_team": "Grace Cue Crew",
+        "player_hcp": 5,
+        "opponent_hcp": 4,
+        "player_score": 4,
+        "opponent_score": 5,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Angelo Quadara",
         "player_team": "4 Q People",
         "opponent_team": "Wild Nine West",
@@ -114337,10 +114845,10 @@
       {
         "team": "4 Q People",
         "handicap": 5,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 4,
+        "losses": 5,
+        "total": 9,
+        "win_percentage": "44.4%",
         "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
@@ -114368,12 +114876,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 152,
-    "total_wins": 53,
-    "total_losses": 99,
-    "career_win_rate": 0.34868421052631576,
+    "total_matches": 161,
+    "total_wins": 57,
+    "total_losses": 104,
+    "career_win_rate": 0.35403726708074534,
     "total_seasons": 3,
-    "unique_opponents": 14,
+    "unique_opponents": 15,
     "teams_played_for": [
       "4 Q People"
     ],
@@ -114414,12 +114922,18 @@
       },
       "vs_lower": {
         "wins": 2,
-        "total": 8,
-        "win_rate": 0.25,
-        "unique_opponents": 4
+        "total": 10,
+        "win_rate": 0.2,
+        "unique_opponents": 5
       }
     },
     "head_to_head": {
+      "Karl Suits": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Angelo Quadara": {
         "wins": 0,
         "losses": 4,
@@ -114506,6 +115020,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 5,
+        "team": "4 Q People",
+        "official_record": "4-5"
+      },
       "Spring_2025": {
         "wins": 4,
         "total": 18,
@@ -114526,47 +115048,49 @@
     "team_performance": {
       "4 Q People": {
         "wins": 10,
-        "total": 34,
-        "win_rate": 0.29411764705882354
+        "total": 36,
+        "win_rate": 0.2777777777777778
       }
     },
-    "elo_rating": 991.4736842105262,
+    "elo_rating": 929.6149068322982,
     "rating_history": [
-      1439.4736842105262,
-      1407.4736842105262,
-      1375.4736842105262,
-      1343.4736842105262,
-      1311.4736842105262,
-      1279.4736842105262,
-      1247.4736842105262,
-      1215.4736842105262,
-      1183.4736842105262,
-      1151.4736842105262,
-      1119.4736842105262,
-      1087.4736842105262,
-      1055.4736842105262,
-      1087.4736842105262,
-      1119.4736842105262,
-      1087.4736842105262,
-      1055.4736842105262,
-      1087.4736842105262,
-      1119.4736842105262,
-      1087.4736842105262,
-      1055.4736842105262,
-      1023.4736842105262,
-      991.4736842105262,
-      959.4736842105262,
-      927.4736842105262,
-      895.4736842105262,
-      863.4736842105262,
-      895.4736842105262,
-      927.4736842105262,
-      959.4736842105262,
-      991.4736842105262,
-      1023.4736842105262,
-      1055.4736842105262,
-      1023.4736842105262,
-      991.4736842105262
+      1441.6149068322982,
+      1409.6149068322982,
+      1377.6149068322982,
+      1345.6149068322982,
+      1313.6149068322982,
+      1281.6149068322982,
+      1249.6149068322982,
+      1217.6149068322982,
+      1185.6149068322982,
+      1153.6149068322982,
+      1121.6149068322982,
+      1089.6149068322982,
+      1057.6149068322982,
+      1025.6149068322982,
+      993.6149068322982,
+      1025.6149068322982,
+      1057.6149068322982,
+      1025.6149068322982,
+      993.6149068322982,
+      1025.6149068322982,
+      1057.6149068322982,
+      1025.6149068322982,
+      993.6149068322982,
+      961.6149068322982,
+      929.6149068322982,
+      897.6149068322982,
+      865.6149068322982,
+      833.6149068322982,
+      801.6149068322982,
+      833.6149068322982,
+      865.6149068322982,
+      897.6149068322982,
+      929.6149068322982,
+      961.6149068322982,
+      993.6149068322982,
+      961.6149068322982,
+      929.6149068322982
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -136576,9 +137100,9 @@
     "total_seasons": 3,
     "unique_opponents": 14,
     "teams_played_for": [
-      "Because 7 8 9",
+      "Shooting Willy Nilly",
       "\"Because 7 8 9\"",
-      "Shooting Willy Nilly"
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -137016,8 +137540,8 @@
     "total_seasons": 1,
     "unique_opponents": 8,
     "teams_played_for": [
-      "Because 7 8 9",
-      "\"Because 7 8 9\""
+      "\"Because 7 8 9\"",
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -137467,9 +137991,9 @@
     "total_seasons": 3,
     "unique_opponents": 8,
     "teams_played_for": [
-      "Because 7 8 9",
+      "Shooting Willy Nilly",
       "\"Because 7 8 9\"",
-      "Shooting Willy Nilly"
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -137885,8 +138409,8 @@
     "total_seasons": 3,
     "unique_opponents": 8,
     "teams_played_for": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "recent_win_rate": 0.0,
     "recent_form": "poor",
@@ -147734,6 +148258,34 @@
     "name": "Julia Sacknoff",
     "matches": [
       {
+        "opponent": "Rudi Hanja",
+        "player_team": "Wild Nine West",
+        "opponent_team": "Cue Tang Clan",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Rudi Hanja",
+        "player_team": "Wild Nine West",
+        "opponent_team": "Cue Tang Clan",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Joey Shurtleff",
         "player_team": "Wild Nine West",
         "opponent_team": "Hot Pockets",
@@ -148130,10 +148682,10 @@
       {
         "team": "Wild Nine West",
         "handicap": 5,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 4,
+        "losses": 3,
+        "total": 7,
+        "win_percentage": "57.1%",
         "division": "Hoppe Division",
         "season_name": "Current",
         "season_year": 2025
@@ -148161,12 +148713,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 113,
-    "total_wins": 40,
-    "total_losses": 73,
-    "career_win_rate": 0.35398230088495575,
+    "total_matches": 120,
+    "total_wins": 44,
+    "total_losses": 76,
+    "career_win_rate": 0.36666666666666664,
     "total_seasons": 3,
-    "unique_opponents": 14,
+    "unique_opponents": 15,
     "teams_played_for": [
       "Wild Nine West"
     ],
@@ -148200,10 +148752,10 @@
         "unique_opponents": 5
       },
       "vs_equal": {
-        "wins": 2,
-        "total": 8,
-        "win_rate": 0.25,
-        "unique_opponents": 4
+        "wins": 4,
+        "total": 10,
+        "win_rate": 0.4,
+        "unique_opponents": 5
       },
       "vs_lower": {
         "wins": 4,
@@ -148213,6 +148765,12 @@
       }
     },
     "head_to_head": {
+      "Rudi Hanja": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Joey Shurtleff": {
         "wins": 0,
         "losses": 2,
@@ -148299,6 +148857,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 5,
+        "team": "Wild Nine West",
+        "official_record": "4-3"
+      },
       "Spring_2025": {
         "wins": 6,
         "total": 16,
@@ -148318,42 +148884,44 @@
     },
     "team_performance": {
       "Wild Nine West": {
-        "wins": 8,
-        "total": 28,
-        "win_rate": 0.2857142857142857
+        "wins": 10,
+        "total": 30,
+        "win_rate": 0.3333333333333333
       }
     },
-    "elo_rating": 1057.5929203539822,
+    "elo_rating": 1126.6666666666667,
     "rating_history": [
-      1441.5929203539822,
-      1409.5929203539822,
-      1441.5929203539822,
-      1409.5929203539822,
-      1441.5929203539822,
-      1409.5929203539822,
-      1377.5929203539822,
-      1345.5929203539822,
-      1313.5929203539822,
-      1281.5929203539822,
-      1249.5929203539822,
-      1281.5929203539822,
-      1313.5929203539822,
-      1345.5929203539822,
-      1377.5929203539822,
-      1345.5929203539822,
-      1313.5929203539822,
-      1281.5929203539822,
-      1249.5929203539822,
-      1281.5929203539822,
-      1313.5929203539822,
-      1281.5929203539822,
-      1249.5929203539822,
-      1217.5929203539822,
-      1185.5929203539822,
-      1153.5929203539822,
-      1121.5929203539822,
-      1089.5929203539822,
-      1057.5929203539822
+      1446.6666666666667,
+      1478.6666666666667,
+      1510.6666666666667,
+      1478.6666666666667,
+      1510.6666666666667,
+      1478.6666666666667,
+      1510.6666666666667,
+      1478.6666666666667,
+      1446.6666666666667,
+      1414.6666666666667,
+      1382.6666666666667,
+      1350.6666666666667,
+      1318.6666666666667,
+      1350.6666666666667,
+      1382.6666666666667,
+      1414.6666666666667,
+      1446.6666666666667,
+      1414.6666666666667,
+      1382.6666666666667,
+      1350.6666666666667,
+      1318.6666666666667,
+      1350.6666666666667,
+      1382.6666666666667,
+      1350.6666666666667,
+      1318.6666666666667,
+      1286.6666666666667,
+      1254.6666666666667,
+      1222.6666666666667,
+      1190.6666666666667,
+      1158.6666666666667,
+      1126.6666666666667
     ],
     "rating_trend": "declining",
     "experience_level": "experienced"
@@ -163606,8 +164174,8 @@
     "total_seasons": 3,
     "unique_opponents": 16,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -164279,8 +164847,8 @@
     "total_seasons": 3,
     "unique_opponents": 14,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -165106,8 +165674,8 @@
     "total_seasons": 3,
     "unique_opponents": 18,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -170579,8 +171147,8 @@
     "total_seasons": 3,
     "unique_opponents": 15,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -178276,8 +178844,8 @@
     "total_seasons": 3,
     "unique_opponents": 11,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -178495,8 +179063,8 @@
     "total_seasons": 1,
     "unique_opponents": 1,
     "teams_played_for": [
-      "Because 7 8 9",
-      "\"Because 7 8 9\""
+      "\"Because 7 8 9\"",
+      "Because 7 8 9"
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -179426,9 +179994,9 @@
     "total_seasons": 3,
     "unique_opponents": 5,
     "teams_played_for": [
-      "Because 7 8 9",
+      "Shooting Willy Nilly",
       "\"Because 7 8 9\"",
-      "Shooting Willy Nilly"
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -180972,8 +181540,8 @@
     "total_seasons": 1,
     "unique_opponents": 1,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -183873,6 +184441,34 @@
     "name": "Mao Matsumoto",
     "matches": [
       {
+        "opponent": "Chris Green",
+        "player_team": "Doom",
+        "opponent_team": "Instinct Void",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Chris Green",
+        "player_team": "Doom",
+        "opponent_team": "Instinct Void",
+        "player_hcp": 3,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Stephanie Ying",
         "player_team": "Doom",
         "opponent_team": "\"Because 7 8 9\"",
@@ -184101,10 +184697,10 @@
       {
         "team": "Doom",
         "handicap": 3,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 4,
+        "losses": 3,
+        "total": 7,
+        "win_percentage": "57.1%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -184121,12 +184717,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 51,
-    "total_wins": 26,
-    "total_losses": 25,
-    "career_win_rate": 0.5098039215686274,
+    "total_matches": 58,
+    "total_wins": 30,
+    "total_losses": 28,
+    "career_win_rate": 0.5172413793103449,
     "total_seasons": 2,
-    "unique_opponents": 8,
+    "unique_opponents": 9,
     "teams_played_for": [
       "Doom"
     ],
@@ -184149,10 +184745,10 @@
     "handicap_changed_recently": false,
     "handicap_performance": {
       "vs_higher": {
-        "wins": 6,
-        "total": 10,
-        "win_rate": 0.6,
-        "unique_opponents": 5
+        "wins": 8,
+        "total": 12,
+        "win_rate": 0.6666666666666666,
+        "unique_opponents": 6
       },
       "vs_equal": {
         "wins": 4,
@@ -184168,6 +184764,12 @@
       }
     },
     "head_to_head": {
+      "Chris Green": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Stephanie Ying": {
         "wins": 2,
         "losses": 0,
@@ -184218,6 +184820,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 3,
+        "team": "Doom",
+        "official_record": "4-3"
+      },
       "Summer_2025": {
         "wins": 10,
         "total": 16,
@@ -184229,30 +184839,32 @@
     },
     "team_performance": {
       "Doom": {
-        "wins": 10,
-        "total": 16,
-        "win_rate": 0.625
+        "wins": 12,
+        "total": 18,
+        "win_rate": 0.6666666666666666
       }
     },
-    "elo_rating": 1631.921568627451,
+    "elo_rating": 1698.896551724138,
     "rating_history": [
-      1503.921568627451,
-      1535.921568627451,
-      1567.921568627451,
-      1535.921568627451,
-      1503.921568627451,
-      1471.921568627451,
-      1439.921568627451,
-      1471.921568627451,
-      1503.921568627451,
-      1535.921568627451,
-      1567.921568627451,
-      1599.921568627451,
-      1631.921568627451,
-      1663.921568627451,
-      1695.921568627451,
-      1663.921568627451,
-      1631.921568627451
+      1506.896551724138,
+      1538.896551724138,
+      1570.896551724138,
+      1602.896551724138,
+      1634.896551724138,
+      1602.896551724138,
+      1570.896551724138,
+      1538.896551724138,
+      1506.896551724138,
+      1538.896551724138,
+      1570.896551724138,
+      1602.896551724138,
+      1634.896551724138,
+      1666.896551724138,
+      1698.896551724138,
+      1730.896551724138,
+      1762.896551724138,
+      1730.896551724138,
+      1698.896551724138
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -192942,8 +193554,8 @@
     "total_seasons": 2,
     "unique_opponents": 8,
     "teams_played_for": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -196382,6 +196994,34 @@
     "name": "Yu Hao Chen",
     "matches": [
       {
+        "opponent": "Ravendra Pesaud",
+        "player_team": "4 Q People",
+        "opponent_team": "Grace Cue Crew",
+        "player_hcp": 4,
+        "opponent_hcp": 5,
+        "player_score": 2,
+        "opponent_score": 5,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Ravendra Pesaud",
+        "player_team": "4 Q People",
+        "opponent_team": "Grace Cue Crew",
+        "player_hcp": 4,
+        "opponent_hcp": 5,
+        "player_score": 2,
+        "opponent_score": 5,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Brandi Ripp",
         "player_team": "4 Q People",
         "opponent_team": "Wild Nine West",
@@ -196694,10 +197334,10 @@
       {
         "team": "4 Q People",
         "handicap": 4,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 2,
+        "losses": 5,
+        "total": 7,
+        "win_percentage": "28.6%",
         "division": "Caras Division",
         "season_name": "Current",
         "season_year": 2025
@@ -196714,12 +197354,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 89,
-    "total_wins": 51,
-    "total_losses": 38,
-    "career_win_rate": 0.5730337078651685,
+    "total_matches": 96,
+    "total_wins": 53,
+    "total_losses": 43,
+    "career_win_rate": 0.5520833333333334,
     "total_seasons": 2,
-    "unique_opponents": 10,
+    "unique_opponents": 11,
     "teams_played_for": [
       "4 Q People"
     ],
@@ -196743,9 +197383,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 10,
-        "total": 14,
-        "win_rate": 0.7142857142857143,
-        "unique_opponents": 7
+        "total": 16,
+        "win_rate": 0.625,
+        "unique_opponents": 8
       },
       "vs_equal": {
         "wins": 6,
@@ -196761,6 +197401,12 @@
       }
     },
     "head_to_head": {
+      "Ravendra Pesaud": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Brandi Ripp": {
         "wins": 0,
         "losses": 2,
@@ -196823,6 +197469,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 4,
+        "team": "4 Q People",
+        "official_record": "2-5"
+      },
       "Summer_2025": {
         "wins": 16,
         "total": 22,
@@ -196835,35 +197489,37 @@
     "team_performance": {
       "4 Q People": {
         "wins": 16,
-        "total": 22,
-        "win_rate": 0.7272727272727273
+        "total": 24,
+        "win_rate": 0.6666666666666666
       }
     },
-    "elo_rating": 1849.2134831460673,
+    "elo_rating": 1776.8333333333333,
     "rating_history": [
-      1529.2134831460673,
-      1497.2134831460673,
-      1465.2134831460673,
-      1433.2134831460673,
-      1401.2134831460673,
-      1433.2134831460673,
-      1401.2134831460673,
-      1433.2134831460673,
-      1401.2134831460673,
-      1433.2134831460673,
-      1465.2134831460673,
-      1497.2134831460673,
-      1529.2134831460673,
-      1561.2134831460673,
-      1593.2134831460673,
-      1625.2134831460673,
-      1657.2134831460673,
-      1689.2134831460673,
-      1721.2134831460673,
-      1753.2134831460673,
-      1785.2134831460673,
-      1817.2134831460673,
-      1849.2134831460673
+      1520.8333333333333,
+      1488.8333333333333,
+      1456.8333333333333,
+      1424.8333333333333,
+      1392.8333333333333,
+      1360.8333333333333,
+      1328.8333333333333,
+      1360.8333333333333,
+      1328.8333333333333,
+      1360.8333333333333,
+      1328.8333333333333,
+      1360.8333333333333,
+      1392.8333333333333,
+      1424.8333333333333,
+      1456.8333333333333,
+      1488.8333333333333,
+      1520.8333333333333,
+      1552.8333333333333,
+      1584.8333333333333,
+      1616.8333333333333,
+      1648.8333333333333,
+      1680.8333333333333,
+      1712.8333333333333,
+      1744.8333333333333,
+      1776.8333333333333
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -199866,17 +200522,6 @@
     ],
     "stats": [
       {
-        "team": "I NEED A SHOT!",
-        "handicap": 5,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
-        "division": "Greenleaf Division",
-        "season_name": "Current",
-        "season_year": 2025
-      },
-      {
         "team": "Ball Busters",
         "handicap": 5,
         "wins": 1,
@@ -199892,20 +200537,14 @@
     "total_wins": 1,
     "total_losses": 5,
     "career_win_rate": 0.16666666666666666,
-    "total_seasons": 2,
+    "total_seasons": 1,
     "unique_opponents": 1,
     "teams_played_for": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "Ball Busters"
     ],
     "recent_win_rate": 0.0,
     "recent_form": "poor",
     "handicap_history": [
-      [
-        "Current",
-        2025,
-        5
-      ],
       [
         "Summer",
         2025,
@@ -199967,7 +200606,7 @@
       1302.6666666666667
     ],
     "rating_trend": "stable",
-    "experience_level": "intermediate"
+    "experience_level": "novice"
   },
   "Spencer Smith": {
     "name": "Spencer Smith",
@@ -201270,6 +201909,126 @@
     "rating_trend": "stable",
     "experience_level": "novice"
   },
+  "Jason Zhong": {
+    "name": "Jason Zhong",
+    "matches": [
+      {
+        "opponent": "Tom Galante",
+        "player_team": "Wild Nine West",
+        "opponent_team": "Cue Tang Clan",
+        "player_hcp": 7,
+        "opponent_hcp": 6,
+        "player_score": 2,
+        "opponent_score": 7,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Tom Galante",
+        "player_team": "Wild Nine West",
+        "opponent_team": "Cue Tang Clan",
+        "player_hcp": 7,
+        "opponent_hcp": 6,
+        "player_score": 2,
+        "opponent_score": 7,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      }
+    ],
+    "stats": [
+      {
+        "team": "Wild Nine West",
+        "handicap": 7,
+        "wins": 2,
+        "losses": 7,
+        "total": 9,
+        "win_percentage": "22.2%",
+        "division": "Hoppe Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 9,
+    "total_wins": 2,
+    "total_losses": 7,
+    "career_win_rate": 0.2222222222222222,
+    "total_seasons": 1,
+    "unique_opponents": 1,
+    "teams_played_for": [
+      "Wild Nine West"
+    ],
+    "recent_win_rate": 0.0,
+    "recent_form": "poor",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        7
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 7,
+    "handicap_changed_recently": false,
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "unique_opponents": 1
+      }
+    },
+    "head_to_head": {
+      "Tom Galante": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 7,
+        "team": "Wild Nine West",
+        "official_record": "2-7"
+      }
+    },
+    "team_performance": {
+      "Wild Nine West": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "elo_rating": 1324.888888888889,
+    "rating_history": [
+      1388.888888888889,
+      1356.888888888889,
+      1324.888888888889
+    ],
+    "rating_trend": "stable",
+    "experience_level": "novice"
+  },
   "Yurky Reyes": {
     "name": "Yurky Reyes",
     "matches": [
@@ -201506,6 +202265,606 @@
       1585.7142857142858,
       1617.7142857142858,
       1649.7142857142858
+    ],
+    "rating_trend": "stable",
+    "experience_level": "novice"
+  },
+  "Karl Suits": {
+    "name": "Karl Suits",
+    "matches": [
+      {
+        "opponent": "Alex Franchilli",
+        "player_team": "Grace Cue Crew",
+        "opponent_team": "4 Q People",
+        "player_hcp": 4,
+        "opponent_hcp": 5,
+        "player_score": 5,
+        "opponent_score": 4,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Alex Franchilli",
+        "player_team": "Grace Cue Crew",
+        "opponent_team": "4 Q People",
+        "player_hcp": 4,
+        "opponent_hcp": 5,
+        "player_score": 5,
+        "opponent_score": 4,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      }
+    ],
+    "stats": [
+      {
+        "team": "Grace Cue Crew",
+        "handicap": 4,
+        "wins": 5,
+        "losses": 4,
+        "total": 9,
+        "win_percentage": "55.6%",
+        "division": "Caras Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 9,
+    "total_wins": 5,
+    "total_losses": 4,
+    "career_win_rate": 0.5555555555555556,
+    "total_seasons": 1,
+    "unique_opponents": 1,
+    "teams_played_for": [
+      "Grace Cue Crew"
+    ],
+    "recent_win_rate": 1.0,
+    "recent_form": "excellent",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        4
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 4,
+    "handicap_changed_recently": false,
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "unique_opponents": 1
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      }
+    },
+    "head_to_head": {
+      "Alex Franchilli": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      }
+    },
+    "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 4,
+        "team": "Grace Cue Crew",
+        "official_record": "5-4"
+      }
+    },
+    "team_performance": {
+      "Grace Cue Crew": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0
+      }
+    },
+    "elo_rating": 1586.2222222222222,
+    "rating_history": [
+      1522.2222222222222,
+      1554.2222222222222,
+      1586.2222222222222
+    ],
+    "rating_trend": "stable",
+    "experience_level": "novice"
+  },
+  "Ravendra Pesaud": {
+    "name": "Ravendra Pesaud",
+    "matches": [
+      {
+        "opponent": "Yu Hao Chen",
+        "player_team": "Grace Cue Crew",
+        "opponent_team": "4 Q People",
+        "player_hcp": 5,
+        "opponent_hcp": 4,
+        "player_score": 5,
+        "opponent_score": 2,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Yu Hao Chen",
+        "player_team": "Grace Cue Crew",
+        "opponent_team": "4 Q People",
+        "player_hcp": 5,
+        "opponent_hcp": 4,
+        "player_score": 5,
+        "opponent_score": 2,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      }
+    ],
+    "stats": [
+      {
+        "team": "Grace Cue Crew",
+        "handicap": 5,
+        "wins": 5,
+        "losses": 2,
+        "total": 7,
+        "win_percentage": "71.4%",
+        "division": "Caras Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 7,
+    "total_wins": 5,
+    "total_losses": 2,
+    "career_win_rate": 0.7142857142857143,
+    "total_seasons": 1,
+    "unique_opponents": 1,
+    "teams_played_for": [
+      "Grace Cue Crew"
+    ],
+    "recent_win_rate": 1.0,
+    "recent_form": "excellent",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        5
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 5,
+    "handicap_changed_recently": false,
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_lower": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "unique_opponents": 1
+      }
+    },
+    "head_to_head": {
+      "Yu Hao Chen": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      }
+    },
+    "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 5,
+        "team": "Grace Cue Crew",
+        "official_record": "5-2"
+      }
+    },
+    "team_performance": {
+      "Grace Cue Crew": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0
+      }
+    },
+    "elo_rating": 1649.7142857142858,
+    "rating_history": [
+      1585.7142857142858,
+      1617.7142857142858,
+      1649.7142857142858
+    ],
+    "rating_trend": "stable",
+    "experience_level": "novice"
+  },
+  "Rob Causey": {
+    "name": "Rob Causey",
+    "matches": [
+      {
+        "opponent": "Nick Franchilli",
+        "player_team": "Grace Cue Crew",
+        "opponent_team": "4 Q People",
+        "player_hcp": 5,
+        "opponent_hcp": 3,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Nick Franchilli",
+        "player_team": "Grace Cue Crew",
+        "opponent_team": "4 Q People",
+        "player_hcp": 5,
+        "opponent_hcp": 3,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      }
+    ],
+    "stats": [
+      {
+        "team": "Grace Cue Crew",
+        "handicap": 5,
+        "wins": 3,
+        "losses": 4,
+        "total": 7,
+        "win_percentage": "42.9%",
+        "division": "Caras Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 7,
+    "total_wins": 3,
+    "total_losses": 4,
+    "career_win_rate": 0.42857142857142855,
+    "total_seasons": 1,
+    "unique_opponents": 1,
+    "teams_played_for": [
+      "Grace Cue Crew"
+    ],
+    "recent_win_rate": 0.0,
+    "recent_form": "poor",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        5
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 5,
+    "handicap_changed_recently": false,
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "unique_opponents": 1
+      }
+    },
+    "head_to_head": {
+      "Nick Franchilli": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 5,
+        "team": "Grace Cue Crew",
+        "official_record": "3-4"
+      }
+    },
+    "team_performance": {
+      "Grace Cue Crew": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "elo_rating": 1407.4285714285713,
+    "rating_history": [
+      1471.4285714285713,
+      1439.4285714285713,
+      1407.4285714285713
+    ],
+    "rating_trend": "stable",
+    "experience_level": "novice"
+  },
+  "Freddy Villalona": {
+    "name": "Freddy Villalona",
+    "matches": [
+      {
+        "opponent": "Sarcinas Burza",
+        "player_team": "Grace Cue Crew",
+        "opponent_team": "4 Q People",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 2,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Sarcinas Burza",
+        "player_team": "Grace Cue Crew",
+        "opponent_team": "4 Q People",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 2,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      }
+    ],
+    "stats": [
+      {
+        "team": "Grace Cue Crew",
+        "handicap": 5,
+        "wins": 2,
+        "losses": 4,
+        "total": 6,
+        "win_percentage": "33.3%",
+        "division": "Caras Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 6,
+    "total_wins": 2,
+    "total_losses": 4,
+    "career_win_rate": 0.3333333333333333,
+    "total_seasons": 1,
+    "unique_opponents": 1,
+    "teams_played_for": [
+      "Grace Cue Crew"
+    ],
+    "recent_win_rate": 0.0,
+    "recent_form": "poor",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        5
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 5,
+    "handicap_changed_recently": false,
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "unique_opponents": 1
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      }
+    },
+    "head_to_head": {
+      "Sarcinas Burza": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 5,
+        "team": "Grace Cue Crew",
+        "official_record": "2-4"
+      }
+    },
+    "team_performance": {
+      "Grace Cue Crew": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "elo_rating": 1369.3333333333333,
+    "rating_history": [
+      1433.3333333333333,
+      1401.3333333333333,
+      1369.3333333333333
+    ],
+    "rating_trend": "stable",
+    "experience_level": "novice"
+  },
+  "Sarcinas Burza": {
+    "name": "Sarcinas Burza",
+    "matches": [
+      {
+        "opponent": "Freddy Villalona",
+        "player_team": "4 Q People",
+        "opponent_team": "Grace Cue Crew",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 2,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Freddy Villalona",
+        "player_team": "4 Q People",
+        "opponent_team": "Grace Cue Crew",
+        "player_hcp": 5,
+        "opponent_hcp": 5,
+        "player_score": 4,
+        "opponent_score": 2,
+        "win": true,
+        "date": "October 1st",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      }
+    ],
+    "stats": [
+      {
+        "team": "4 Q People",
+        "handicap": 5,
+        "wins": 4,
+        "losses": 2,
+        "total": 6,
+        "win_percentage": "66.7%",
+        "division": "Caras Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 6,
+    "total_wins": 4,
+    "total_losses": 2,
+    "career_win_rate": 0.6666666666666666,
+    "total_seasons": 1,
+    "unique_opponents": 1,
+    "teams_played_for": [
+      "4 Q People"
+    ],
+    "recent_win_rate": 1.0,
+    "recent_form": "excellent",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        5
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 5,
+    "handicap_changed_recently": false,
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_equal": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "unique_opponents": 1
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      }
+    },
+    "head_to_head": {
+      "Freddy Villalona": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      }
+    },
+    "seasonal_performance": {
+      "Current_2025": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0,
+        "handicap": 5,
+        "team": "4 Q People",
+        "official_record": "4-2"
+      }
+    },
+    "team_performance": {
+      "4 Q People": {
+        "wins": 2,
+        "total": 2,
+        "win_rate": 1.0
+      }
+    },
+    "elo_rating": 1630.6666666666667,
+    "rating_history": [
+      1566.6666666666667,
+      1598.6666666666667,
+      1630.6666666666667
     ],
     "rating_trend": "stable",
     "experience_level": "novice"
@@ -202137,6 +203496,55 @@
     "rating_trend": "stable",
     "experience_level": "novice"
   },
+  "Donglin Han": {
+    "name": "Donglin Han",
+    "matches": [],
+    "stats": [
+      {
+        "team": "Instinct Void",
+        "handicap": 5,
+        "wins": 5,
+        "losses": 0,
+        "total": 5,
+        "win_percentage": "100.0%",
+        "division": "Mizerak Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 5,
+    "total_wins": 5,
+    "total_losses": 0,
+    "career_win_rate": 1.0,
+    "total_seasons": 1,
+    "unique_opponents": 0,
+    "teams_played_for": [
+      "Instinct Void"
+    ],
+    "recent_win_rate": 1.0,
+    "recent_form": "excellent",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        5
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 5,
+    "handicap_changed_recently": false,
+    "handicap_performance": {},
+    "head_to_head": {},
+    "seasonal_performance": {},
+    "team_performance": {},
+    "elo_rating": 1700.0,
+    "rating_history": [
+      1500,
+      1700.0
+    ],
+    "rating_trend": "stable",
+    "experience_level": "novice"
+  },
   "Kelly Chen": {
     "name": "Kelly Chen",
     "matches": [],
@@ -202186,18 +203594,18 @@
     "rating_trend": "stable",
     "experience_level": "novice"
   },
-  "Rob Causey": {
-    "name": "Rob Causey",
+  "Terresa Jackson": {
+    "name": "Terresa Jackson",
     "matches": [],
     "stats": [
       {
-        "team": "Grace Cue Crew",
+        "team": "I NEED A SHOT!",
         "handicap": 5,
         "wins": 0,
         "losses": 0,
         "total": 0,
         "win_percentage": "0%",
-        "division": "Caras Division",
+        "division": "Greenleaf Division",
         "season_name": "Current",
         "season_year": 2025
       }
@@ -202209,7 +203617,7 @@
     "total_seasons": 1,
     "unique_opponents": 0,
     "teams_played_for": [
-      "Grace Cue Crew"
+      "I NEED A SHOT!"
     ],
     "recent_win_rate": 0,
     "recent_form": "poor",
@@ -202222,55 +203630,6 @@
     ],
     "handicap_trend": "stable",
     "current_handicap": 5,
-    "handicap_changed_recently": false,
-    "handicap_performance": {},
-    "head_to_head": {},
-    "seasonal_performance": {},
-    "team_performance": {},
-    "elo_rating": 1300.0,
-    "rating_history": [
-      1500,
-      1300.0
-    ],
-    "rating_trend": "stable",
-    "experience_level": "novice"
-  },
-  "Karl Suits": {
-    "name": "Karl Suits",
-    "matches": [],
-    "stats": [
-      {
-        "team": "Grace Cue Crew",
-        "handicap": 4,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
-        "division": "Caras Division",
-        "season_name": "Current",
-        "season_year": 2025
-      }
-    ],
-    "total_matches": 0,
-    "total_wins": 0,
-    "total_losses": 0,
-    "career_win_rate": 0,
-    "total_seasons": 1,
-    "unique_opponents": 0,
-    "teams_played_for": [
-      "Grace Cue Crew"
-    ],
-    "recent_win_rate": 0,
-    "recent_form": "poor",
-    "handicap_history": [
-      [
-        "Current",
-        2025,
-        4
-      ]
-    ],
-    "handicap_trend": "stable",
-    "current_handicap": 4,
     "handicap_changed_recently": false,
     "handicap_performance": {},
     "head_to_head": {},
