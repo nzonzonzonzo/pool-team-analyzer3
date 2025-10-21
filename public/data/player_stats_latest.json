@@ -483,10 +483,10 @@
     "team": "Always Going For The Nine",
     "name": "Adrian Hiotis",
     "handicap": 6,
-    "wins": 4,
-    "losses": 6,
-    "total": 10,
-    "winPercentage": "40.0%",
+    "wins": 11,
+    "losses": 10,
+    "total": 21,
+    "winPercentage": "52.4%",
     "division": "Mizerak Division"
   },
   {
@@ -521,6 +521,26 @@
   },
   {
     "team": "Always Going For The Nine",
+    "name": "Paul Johnson",
+    "handicap": 4,
+    "wins": 3,
+    "losses": 4,
+    "total": 7,
+    "winPercentage": "42.9%",
+    "division": "Mizerak Division"
+  },
+  {
+    "team": "Always Going For The Nine",
+    "name": "Adolfo Sanchez",
+    "handicap": 6,
+    "wins": 11,
+    "losses": 20,
+    "total": 31,
+    "winPercentage": "35.5%",
+    "division": "Mizerak Division"
+  },
+  {
+    "team": "Always Going For The Nine",
     "name": "Mark Kachelries",
     "handicap": 6,
     "wins": 7,
@@ -530,33 +550,13 @@
     "division": "Mizerak Division"
   },
   {
-    "team": "Always Going For The Nine",
-    "name": "Adolfo Sanchez",
-    "handicap": 6,
-    "wins": 1,
-    "losses": 7,
-    "total": 8,
-    "winPercentage": "12.5%",
-    "division": "Mizerak Division"
-  },
-  {
-    "team": "Always Going For The Nine",
-    "name": "Stan Mulfeld",
-    "handicap": 4,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
-    "division": "Mizerak Division"
-  },
-  {
     "team": "Doom",
     "name": "John Goodwin",
     "handicap": 7,
-    "wins": 11,
-    "losses": 13,
-    "total": 24,
-    "winPercentage": "45.8%",
+    "wins": 18,
+    "losses": 16,
+    "total": 34,
+    "winPercentage": "52.9%",
     "division": "Mizerak Division"
   },
   {
@@ -583,10 +583,20 @@
     "team": "Doom",
     "name": "Mao Matsumoto",
     "handicap": 3,
-    "wins": 6,
-    "losses": 8,
-    "total": 14,
-    "winPercentage": "42.9%",
+    "wins": 10,
+    "losses": 11,
+    "total": 21,
+    "winPercentage": "47.6%",
+    "division": "Mizerak Division"
+  },
+  {
+    "team": "Doom",
+    "name": "Charles An",
+    "handicap": 5,
+    "wins": 10,
+    "losses": 14,
+    "total": 24,
+    "winPercentage": "41.7%",
     "division": "Mizerak Division"
   },
   {
@@ -597,16 +607,6 @@
     "losses": 7,
     "total": 11,
     "winPercentage": "36.4%",
-    "division": "Mizerak Division"
-  },
-  {
-    "team": "Doom",
-    "name": "Charles An",
-    "handicap": 5,
-    "wins": 0,
-    "losses": 0,
-    "total": 0,
-    "winPercentage": "0%",
     "division": "Mizerak Division"
   },
   {
@@ -1681,6 +1681,16 @@
   },
   {
     "team": "Stick Talk",
+    "name": "Frank Dutan",
+    "handicap": 5,
+    "wins": 3,
+    "losses": 7,
+    "total": 10,
+    "winPercentage": "30.0%",
+    "division": "Lassiter Division"
+  },
+  {
+    "team": "Stick Talk",
     "name": "Sophia Lizardi",
     "handicap": 4,
     "wins": 5,
@@ -1737,16 +1747,6 @@
     "losses": 5,
     "total": 9,
     "winPercentage": "44.4%",
-    "division": "Lassiter Division"
-  },
-  {
-    "team": "Stick Talk",
-    "name": "Frank Dutan",
-    "handicap": 5,
-    "wins": 3,
-    "losses": 7,
-    "total": 10,
-    "winPercentage": "30.0%",
     "division": "Lassiter Division"
   },
   {

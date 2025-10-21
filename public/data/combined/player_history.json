@@ -805,8 +805,8 @@
     "total_seasons": 3,
     "unique_opponents": 17,
     "teams_played_for": [
-      "Ballz 2 The Wall",
-      "Shots!!!!"
+      "Shots!!!!",
+      "Ballz 2 The Wall"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -11365,6 +11365,34 @@
     "name": "John Goodwin",
     "matches": [
       {
+        "opponent": "Adolfo Sanchez",
+        "player_team": "Doom",
+        "opponent_team": "Always Going For The Nine",
+        "player_hcp": 7,
+        "opponent_hcp": 6,
+        "player_score": 7,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Adolfo Sanchez",
+        "player_team": "Doom",
+        "opponent_team": "Always Going For The Nine",
+        "player_hcp": 7,
+        "opponent_hcp": 6,
+        "player_score": 7,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Alex Xie",
         "player_team": "Doom",
         "opponent_team": "Instinct Void",
@@ -11873,10 +11901,10 @@
       {
         "team": "Doom",
         "handicap": 7,
-        "wins": 11,
-        "losses": 13,
-        "total": 24,
-        "win_percentage": "45.8%",
+        "wins": 18,
+        "losses": 16,
+        "total": 34,
+        "win_percentage": "52.9%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -11904,12 +11932,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 174,
-    "total_wins": 93,
-    "total_losses": 81,
-    "career_win_rate": 0.5344827586206896,
+    "total_matches": 184,
+    "total_wins": 100,
+    "total_losses": 84,
+    "career_win_rate": 0.5434782608695652,
     "total_seasons": 3,
-    "unique_opponents": 17,
+    "unique_opponents": 18,
     "teams_played_for": [
       "Doom"
     ],
@@ -11949,13 +11977,19 @@
         "unique_opponents": 6
       },
       "vs_lower": {
-        "wins": 6,
-        "total": 18,
-        "win_rate": 0.3333333333333333,
-        "unique_opponents": 9
+        "wins": 8,
+        "total": 20,
+        "win_rate": 0.4,
+        "unique_opponents": 10
       }
     },
     "head_to_head": {
+      "Adolfo Sanchez": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Alex Xie": {
         "wins": 0,
         "losses": 2,
@@ -12061,12 +12095,12 @@
     },
     "seasonal_performance": {
       "Current_2025": {
-        "wins": 2,
-        "total": 4,
-        "win_rate": 0.5,
+        "wins": 4,
+        "total": 6,
+        "win_rate": 0.6666666666666666,
         "handicap": 7,
         "team": "Doom",
-        "official_record": "11-13"
+        "official_record": "18-16"
       },
       "Spring_2025": {
         "wins": 6,
@@ -12087,50 +12121,52 @@
     },
     "team_performance": {
       "Doom": {
-        "wins": 16,
-        "total": 36,
-        "win_rate": 0.4444444444444444
+        "wins": 18,
+        "total": 38,
+        "win_rate": 0.47368421052631576
       }
     },
-    "elo_rating": 1385.7931034482758,
+    "elo_rating": 1453.391304347826,
     "rating_history": [
-      1513.7931034482758,
-      1481.7931034482758,
-      1449.7931034482758,
-      1481.7931034482758,
-      1513.7931034482758,
-      1545.7931034482758,
-      1577.7931034482758,
-      1545.7931034482758,
-      1513.7931034482758,
-      1545.7931034482758,
-      1577.7931034482758,
-      1609.7931034482758,
-      1577.7931034482758,
-      1609.7931034482758,
-      1577.7931034482758,
-      1545.7931034482758,
-      1513.7931034482758,
-      1481.7931034482758,
-      1449.7931034482758,
-      1481.7931034482758,
-      1513.7931034482758,
-      1481.7931034482758,
-      1449.7931034482758,
-      1417.7931034482758,
-      1385.7931034482758,
-      1353.7931034482758,
-      1321.7931034482758,
-      1289.7931034482758,
-      1257.7931034482758,
-      1289.7931034482758,
-      1321.7931034482758,
-      1353.7931034482758,
-      1385.7931034482758,
-      1353.7931034482758,
-      1321.7931034482758,
-      1353.7931034482758,
-      1385.7931034482758
+      1517.391304347826,
+      1549.391304347826,
+      1581.391304347826,
+      1549.391304347826,
+      1517.391304347826,
+      1549.391304347826,
+      1581.391304347826,
+      1613.391304347826,
+      1645.391304347826,
+      1613.391304347826,
+      1581.391304347826,
+      1613.391304347826,
+      1645.391304347826,
+      1677.391304347826,
+      1645.391304347826,
+      1677.391304347826,
+      1645.391304347826,
+      1613.391304347826,
+      1581.391304347826,
+      1549.391304347826,
+      1517.391304347826,
+      1549.391304347826,
+      1581.391304347826,
+      1549.391304347826,
+      1517.391304347826,
+      1485.391304347826,
+      1453.391304347826,
+      1421.391304347826,
+      1389.391304347826,
+      1357.391304347826,
+      1325.391304347826,
+      1357.391304347826,
+      1389.391304347826,
+      1421.391304347826,
+      1453.391304347826,
+      1421.391304347826,
+      1389.391304347826,
+      1421.391304347826,
+      1453.391304347826
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -45335,8 +45371,8 @@
     "total_seasons": 3,
     "unique_opponents": 18,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -45981,8 +46017,8 @@
     "total_seasons": 3,
     "unique_opponents": 13,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.5,
     "recent_form": "average",
@@ -46615,8 +46651,8 @@
     "total_seasons": 3,
     "unique_opponents": 14,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -60253,8 +60289,8 @@
     "total_seasons": 3,
     "unique_opponents": 26,
     "teams_played_for": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -61012,8 +61048,8 @@
     "total_seasons": 2,
     "unique_opponents": 14,
     "teams_played_for": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "recent_win_rate": 0.5,
     "recent_form": "average",
@@ -61783,8 +61819,8 @@
     "total_seasons": 3,
     "unique_opponents": 18,
     "teams_played_for": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -62644,8 +62680,8 @@
     "total_seasons": 2,
     "unique_opponents": 20,
     "teams_played_for": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -78685,8 +78721,8 @@
     "total_seasons": 3,
     "unique_opponents": 9,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -79223,8 +79259,8 @@
     "total_seasons": 3,
     "unique_opponents": 12,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -80089,8 +80125,8 @@
     "total_seasons": 3,
     "unique_opponents": 7,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -81449,8 +81485,8 @@
     "total_seasons": 3,
     "unique_opponents": 10,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -84978,8 +85014,8 @@
     "total_seasons": 3,
     "unique_opponents": 13,
     "teams_played_for": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -97394,8 +97430,8 @@
     "total_seasons": 3,
     "unique_opponents": 17,
     "teams_played_for": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -100403,8 +100439,8 @@
     "total_seasons": 2,
     "unique_opponents": 5,
     "teams_played_for": [
-      "Because 7 8 9",
-      "\"Because 7 8 9\""
+      "\"Because 7 8 9\"",
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.0,
     "recent_form": "poor",
@@ -101039,9 +101075,9 @@
     "total_seasons": 3,
     "unique_opponents": 17,
     "teams_played_for": [
-      "Because 7 8 9",
       "Shooting Willy Nilly",
-      "\"Because 7 8 9\""
+      "\"Because 7 8 9\"",
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -101706,9 +101742,9 @@
     "total_seasons": 3,
     "unique_opponents": 14,
     "teams_played_for": [
-      "Because 7 8 9",
       "Shooting Willy Nilly",
-      "\"Because 7 8 9\""
+      "\"Because 7 8 9\"",
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -137682,8 +137718,8 @@
     "total_seasons": 2,
     "unique_opponents": 8,
     "teams_played_for": [
-      "Chalk Is Cheap",
-      "Better Call Sean"
+      "Better Call Sean",
+      "Chalk Is Cheap"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -143271,9 +143307,9 @@
     "total_seasons": 3,
     "unique_opponents": 15,
     "teams_played_for": [
-      "Because 7 8 9",
       "Shooting Willy Nilly",
-      "\"Because 7 8 9\""
+      "\"Because 7 8 9\"",
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -143732,8 +143768,8 @@
     "total_seasons": 1,
     "unique_opponents": 8,
     "teams_played_for": [
-      "Because 7 8 9",
-      "\"Because 7 8 9\""
+      "\"Because 7 8 9\"",
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.6,
     "recent_form": "good",
@@ -144211,9 +144247,9 @@
     "total_seasons": 3,
     "unique_opponents": 9,
     "teams_played_for": [
-      "Because 7 8 9",
       "Shooting Willy Nilly",
-      "\"Because 7 8 9\""
+      "\"Because 7 8 9\"",
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -157282,8 +157318,8 @@
     "total_seasons": 3,
     "unique_opponents": 8,
     "teams_played_for": [
-      "Tight Pockets",
-      "Shots!!!!"
+      "Shots!!!!",
+      "Tight Pockets"
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -171816,8 +171852,8 @@
     "total_seasons": 3,
     "unique_opponents": 16,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -172489,8 +172525,8 @@
     "total_seasons": 3,
     "unique_opponents": 14,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -173316,8 +173352,8 @@
     "total_seasons": 3,
     "unique_opponents": 18,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -179191,8 +179227,8 @@
     "total_seasons": 3,
     "unique_opponents": 15,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.8,
     "recent_form": "excellent",
@@ -184396,6 +184432,62 @@
     "name": "Charles An",
     "matches": [
       {
+        "opponent": "Adrian Hiotis",
+        "player_team": "Doom",
+        "opponent_team": "Always Going For The Nine",
+        "player_hcp": 5,
+        "opponent_hcp": 6,
+        "player_score": 4,
+        "opponent_score": 7,
+        "win": false,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Adolfo Sanchez",
+        "player_team": "Doom",
+        "opponent_team": "Always Going For The Nine",
+        "player_hcp": 5,
+        "opponent_hcp": 6,
+        "player_score": 6,
+        "opponent_score": 7,
+        "win": false,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Adrian Hiotis",
+        "player_team": "Doom",
+        "opponent_team": "Always Going For The Nine",
+        "player_hcp": 5,
+        "opponent_hcp": 6,
+        "player_score": 4,
+        "opponent_score": 7,
+        "win": false,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Adolfo Sanchez",
+        "player_team": "Doom",
+        "opponent_team": "Always Going For The Nine",
+        "player_hcp": 5,
+        "opponent_hcp": 6,
+        "player_score": 6,
+        "opponent_score": 7,
+        "win": false,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Eric Ochoa",
         "player_team": "Doom",
         "opponent_team": "Pocketeers",
@@ -184764,10 +184856,10 @@
       {
         "team": "Doom",
         "handicap": 5,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
+        "wins": 10,
+        "losses": 14,
+        "total": 24,
+        "win_percentage": "41.7%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -184795,12 +184887,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 92,
-    "total_wins": 58,
-    "total_losses": 34,
-    "career_win_rate": 0.6304347826086957,
+    "total_matches": 116,
+    "total_wins": 68,
+    "total_losses": 48,
+    "career_win_rate": 0.5862068965517241,
     "total_seasons": 3,
-    "unique_opponents": 11,
+    "unique_opponents": 13,
     "teams_played_for": [
       "Doom"
     ],
@@ -184829,9 +184921,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 10,
-        "total": 12,
-        "win_rate": 0.8333333333333334,
-        "unique_opponents": 5
+        "total": 16,
+        "win_rate": 0.625,
+        "unique_opponents": 7
       },
       "vs_equal": {
         "wins": 6,
@@ -184847,6 +184939,18 @@
       }
     },
     "head_to_head": {
+      "Adrian Hiotis": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
+      "Adolfo Sanchez": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
       "Eric Ochoa": {
         "wins": 2,
         "losses": 2,
@@ -184915,6 +185019,14 @@
       }
     },
     "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 4,
+        "win_rate": 0.0,
+        "handicap": 5,
+        "team": "Doom",
+        "official_record": "10-14"
+      },
       "Spring_2025": {
         "wins": 8,
         "total": 14,
@@ -184935,39 +185047,43 @@
     "team_performance": {
       "Doom": {
         "wins": 18,
-        "total": 26,
-        "win_rate": 0.6923076923076923
+        "total": 30,
+        "win_rate": 0.6
       }
     },
-    "elo_rating": 1872.1739130434783,
+    "elo_rating": 1726.4827586206895,
     "rating_history": [
-      1552.1739130434783,
-      1584.1739130434783,
-      1552.1739130434783,
-      1584.1739130434783,
-      1552.1739130434783,
-      1584.1739130434783,
-      1616.1739130434783,
-      1648.1739130434783,
-      1680.1739130434783,
-      1648.1739130434783,
-      1616.1739130434783,
-      1648.1739130434783,
-      1680.1739130434783,
-      1648.1739130434783,
-      1616.1739130434783,
-      1648.1739130434783,
-      1680.1739130434783,
-      1712.1739130434783,
-      1744.1739130434783,
-      1776.1739130434783,
-      1808.1739130434783,
-      1840.1739130434783,
-      1872.1739130434783,
-      1904.1739130434783,
-      1936.1739130434783,
-      1904.1739130434783,
-      1872.1739130434783
+      1534.4827586206895,
+      1502.4827586206895,
+      1470.4827586206895,
+      1438.4827586206895,
+      1406.4827586206895,
+      1438.4827586206895,
+      1406.4827586206895,
+      1438.4827586206895,
+      1406.4827586206895,
+      1438.4827586206895,
+      1470.4827586206895,
+      1502.4827586206895,
+      1534.4827586206895,
+      1502.4827586206895,
+      1470.4827586206895,
+      1502.4827586206895,
+      1534.4827586206895,
+      1502.4827586206895,
+      1470.4827586206895,
+      1502.4827586206895,
+      1534.4827586206895,
+      1566.4827586206895,
+      1598.4827586206895,
+      1630.4827586206895,
+      1662.4827586206895,
+      1694.4827586206895,
+      1726.4827586206895,
+      1758.4827586206895,
+      1790.4827586206895,
+      1758.4827586206895,
+      1726.4827586206895
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -187190,8 +187306,8 @@
     "total_seasons": 3,
     "unique_opponents": 11,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -187409,8 +187525,8 @@
     "total_seasons": 1,
     "unique_opponents": 1,
     "teams_played_for": [
-      "Because 7 8 9",
-      "\"Because 7 8 9\""
+      "\"Because 7 8 9\"",
+      "Because 7 8 9"
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -188384,9 +188500,9 @@
     "total_seasons": 3,
     "unique_opponents": 5,
     "teams_played_for": [
-      "Because 7 8 9",
       "Shooting Willy Nilly",
-      "\"Because 7 8 9\""
+      "\"Because 7 8 9\"",
+      "Because 7 8 9"
     ],
     "recent_win_rate": 0.4,
     "recent_form": "average",
@@ -189977,8 +190093,8 @@
     "total_seasons": 2,
     "unique_opponents": 1,
     "teams_played_for": [
-      "Lock,Chalk & 2 Smoking Ferrules",
-      "4 Q People"
+      "4 Q People",
+      "Lock,Chalk & 2 Smoking Ferrules"
     ],
     "recent_win_rate": 1.0,
     "recent_form": "excellent",
@@ -190867,17 +190983,6 @@
       {
         "team": "Always Going For The Nine",
         "handicap": 4,
-        "wins": 0,
-        "losses": 0,
-        "total": 0,
-        "win_percentage": "0%",
-        "division": "Mizerak Division",
-        "season_name": "Current",
-        "season_year": 2025
-      },
-      {
-        "team": "Always Going For The Nine",
-        "handicap": 4,
         "wins": 18,
         "losses": 30,
         "total": 48,
@@ -190891,7 +190996,7 @@
     "total_wins": 18,
     "total_losses": 30,
     "career_win_rate": 0.375,
-    "total_seasons": 2,
+    "total_seasons": 1,
     "unique_opponents": 7,
     "teams_played_for": [
       "Always Going For The Nine"
@@ -190899,11 +191004,6 @@
     "recent_win_rate": 0.2,
     "recent_form": "poor",
     "handicap_history": [
-      [
-        "Current",
-        2025,
-        4
-      ],
       [
         "Summer",
         2025,
@@ -192519,6 +192619,34 @@
     "name": "Adrian Hiotis",
     "matches": [
       {
+        "opponent": "Charles An",
+        "player_team": "Always Going For The Nine",
+        "opponent_team": "Doom",
+        "player_hcp": 6,
+        "opponent_hcp": 5,
+        "player_score": 7,
+        "opponent_score": 4,
+        "win": true,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Charles An",
+        "player_team": "Always Going For The Nine",
+        "opponent_team": "Doom",
+        "player_hcp": 6,
+        "opponent_hcp": 5,
+        "player_score": 7,
+        "opponent_score": 4,
+        "win": true,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
         "opponent": "Alex Xie",
         "player_team": "Always Going For The Nine",
         "opponent_team": "Instinct Void",
@@ -192663,10 +192791,10 @@
       {
         "team": "Always Going For The Nine",
         "handicap": 6,
-        "wins": 4,
-        "losses": 6,
-        "total": 10,
-        "win_percentage": "40.0%",
+        "wins": 11,
+        "losses": 10,
+        "total": 21,
+        "win_percentage": "52.4%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -192683,12 +192811,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 45,
-    "total_wins": 23,
-    "total_losses": 22,
-    "career_win_rate": 0.5111111111111111,
+    "total_matches": 56,
+    "total_wins": 30,
+    "total_losses": 26,
+    "career_win_rate": 0.5357142857142857,
     "total_seasons": 2,
-    "unique_opponents": 5,
+    "unique_opponents": 6,
     "teams_played_for": [
       "Always Going For The Nine"
     ],
@@ -192723,13 +192851,19 @@
         "unique_opponents": 3
       },
       "vs_lower": {
-        "wins": 2,
-        "total": 2,
+        "wins": 4,
+        "total": 4,
         "win_rate": 1.0,
-        "unique_opponents": 1
+        "unique_opponents": 2
       }
     },
     "head_to_head": {
+      "Charles An": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Alex Xie": {
         "wins": 0,
         "losses": 2,
@@ -192763,12 +192897,12 @@
     },
     "seasonal_performance": {
       "Current_2025": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0,
+        "wins": 2,
+        "total": 4,
+        "win_rate": 0.5,
         "handicap": 6,
         "team": "Always Going For The Nine",
-        "official_record": "4-6"
+        "official_record": "11-10"
       },
       "Summer_2025": {
         "wins": 6,
@@ -192781,24 +192915,26 @@
     },
     "team_performance": {
       "Always Going For The Nine": {
-        "wins": 6,
-        "total": 10,
-        "win_rate": 0.6
+        "wins": 8,
+        "total": 12,
+        "win_rate": 0.6666666666666666
       }
     },
-    "elo_rating": 1568.4444444444443,
+    "elo_rating": 1642.2857142857142,
     "rating_history": [
-      1504.4444444444443,
-      1472.4444444444443,
-      1440.4444444444443,
-      1472.4444444444443,
-      1504.4444444444443,
-      1472.4444444444443,
-      1440.4444444444443,
-      1472.4444444444443,
-      1504.4444444444443,
-      1536.4444444444443,
-      1568.4444444444443
+      1514.2857142857142,
+      1546.2857142857142,
+      1578.2857142857142,
+      1546.2857142857142,
+      1514.2857142857142,
+      1546.2857142857142,
+      1578.2857142857142,
+      1546.2857142857142,
+      1514.2857142857142,
+      1546.2857142857142,
+      1578.2857142857142,
+      1610.2857142857142,
+      1642.2857142857142
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -192806,6 +192942,62 @@
   "Adolfo Sanchez": {
     "name": "Adolfo Sanchez",
     "matches": [
+      {
+        "opponent": "John Goodwin",
+        "player_team": "Always Going For The Nine",
+        "opponent_team": "Doom",
+        "player_hcp": 6,
+        "opponent_hcp": 7,
+        "player_score": 3,
+        "opponent_score": 7,
+        "win": false,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Charles An",
+        "player_team": "Always Going For The Nine",
+        "opponent_team": "Doom",
+        "player_hcp": 6,
+        "opponent_hcp": 5,
+        "player_score": 7,
+        "opponent_score": 6,
+        "win": true,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "John Goodwin",
+        "player_team": "Always Going For The Nine",
+        "opponent_team": "Doom",
+        "player_hcp": 6,
+        "opponent_hcp": 7,
+        "player_score": 3,
+        "opponent_score": 7,
+        "win": false,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Charles An",
+        "player_team": "Always Going For The Nine",
+        "opponent_team": "Doom",
+        "player_hcp": 6,
+        "opponent_hcp": 5,
+        "player_score": 7,
+        "opponent_score": 6,
+        "win": true,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
       {
         "opponent": "Ana Yin",
         "player_team": "Always Going For The Nine",
@@ -193007,10 +193199,10 @@
       {
         "team": "Always Going For The Nine",
         "handicap": 6,
-        "wins": 1,
-        "losses": 7,
-        "total": 8,
-        "win_percentage": "12.5%",
+        "wins": 11,
+        "losses": 20,
+        "total": 31,
+        "win_percentage": "35.5%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -193027,12 +193219,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 63,
-    "total_wins": 29,
-    "total_losses": 34,
-    "career_win_rate": 0.4603174603174603,
+    "total_matches": 86,
+    "total_wins": 39,
+    "total_losses": 47,
+    "career_win_rate": 0.45348837209302323,
     "total_seasons": 2,
-    "unique_opponents": 7,
+    "unique_opponents": 9,
     "teams_played_for": [
       "Always Going For The Nine"
     ],
@@ -193056,9 +193248,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 0,
-        "total": 6,
+        "total": 8,
         "win_rate": 0.0,
-        "unique_opponents": 3
+        "unique_opponents": 4
       },
       "vs_equal": {
         "wins": 0,
@@ -193067,13 +193259,25 @@
         "unique_opponents": 0
       },
       "vs_lower": {
-        "wins": 6,
-        "total": 8,
-        "win_rate": 0.75,
-        "unique_opponents": 4
+        "wins": 8,
+        "total": 10,
+        "win_rate": 0.8,
+        "unique_opponents": 5
       }
     },
     "head_to_head": {
+      "John Goodwin": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      },
+      "Charles An": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Ana Yin": {
         "wins": 0,
         "losses": 2,
@@ -193119,12 +193323,12 @@
     },
     "seasonal_performance": {
       "Current_2025": {
-        "wins": 0,
-        "total": 2,
-        "win_rate": 0.0,
+        "wins": 2,
+        "total": 6,
+        "win_rate": 0.3333333333333333,
         "handicap": 6,
         "team": "Always Going For The Nine",
-        "official_record": "1-7"
+        "official_record": "11-20"
       },
       "Summer_2025": {
         "wins": 6,
@@ -193137,28 +193341,32 @@
     },
     "team_performance": {
       "Always Going For The Nine": {
-        "wins": 6,
-        "total": 14,
-        "win_rate": 0.42857142857142855
+        "wins": 8,
+        "total": 18,
+        "win_rate": 0.4444444444444444
       }
     },
-    "elo_rating": 1420.126984126984,
+    "elo_rating": 1417.3953488372092,
     "rating_history": [
-      1484.126984126984,
-      1452.126984126984,
-      1420.126984126984,
-      1452.126984126984,
-      1484.126984126984,
-      1516.126984126984,
-      1548.126984126984,
-      1516.126984126984,
-      1484.126984126984,
-      1516.126984126984,
-      1548.126984126984,
-      1516.126984126984,
-      1484.126984126984,
-      1452.126984126984,
-      1420.126984126984
+      1481.3953488372092,
+      1449.3953488372092,
+      1481.3953488372092,
+      1449.3953488372092,
+      1481.3953488372092,
+      1449.3953488372092,
+      1417.3953488372092,
+      1449.3953488372092,
+      1481.3953488372092,
+      1513.3953488372092,
+      1545.3953488372092,
+      1513.3953488372092,
+      1481.3953488372092,
+      1513.3953488372092,
+      1545.3953488372092,
+      1513.3953488372092,
+      1481.3953488372092,
+      1449.3953488372092,
+      1417.3953488372092
     ],
     "rating_trend": "declining",
     "experience_level": "experienced"
@@ -193166,6 +193374,34 @@
   "Mao Matsumoto": {
     "name": "Mao Matsumoto",
     "matches": [
+      {
+        "opponent": "Paul Johnson",
+        "player_team": "Doom",
+        "opponent_team": "Always Going For The Nine",
+        "player_hcp": 3,
+        "opponent_hcp": 4,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Paul Johnson",
+        "player_team": "Doom",
+        "opponent_team": "Always Going For The Nine",
+        "player_hcp": 3,
+        "opponent_hcp": 4,
+        "player_score": 4,
+        "opponent_score": 3,
+        "win": true,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
       {
         "opponent": "Chris Green",
         "player_team": "Doom",
@@ -193451,10 +193687,10 @@
       {
         "team": "Doom",
         "handicap": 3,
-        "wins": 6,
-        "losses": 8,
-        "total": 14,
-        "win_percentage": "42.9%",
+        "wins": 10,
+        "losses": 11,
+        "total": 21,
+        "win_percentage": "47.6%",
         "division": "Mizerak Division",
         "season_name": "Current",
         "season_year": 2025
@@ -193471,12 +193707,12 @@
         "season_year": 2025
       }
     ],
-    "total_matches": 65,
-    "total_wins": 32,
-    "total_losses": 33,
-    "career_win_rate": 0.49230769230769234,
+    "total_matches": 72,
+    "total_wins": 36,
+    "total_losses": 36,
+    "career_win_rate": 0.5,
     "total_seasons": 2,
-    "unique_opponents": 9,
+    "unique_opponents": 10,
     "teams_played_for": [
       "Doom"
     ],
@@ -193499,10 +193735,10 @@
     "handicap_changed_recently": false,
     "handicap_performance": {
       "vs_higher": {
-        "wins": 8,
-        "total": 12,
-        "win_rate": 0.6666666666666666,
-        "unique_opponents": 6
+        "wins": 10,
+        "total": 14,
+        "win_rate": 0.7142857142857143,
+        "unique_opponents": 7
       },
       "vs_equal": {
         "wins": 4,
@@ -193518,6 +193754,12 @@
       }
     },
     "head_to_head": {
+      "Paul Johnson": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2,
+        "win_rate": 1.0
+      },
       "Chris Green": {
         "wins": 2,
         "losses": 0,
@@ -193575,12 +193817,12 @@
     },
     "seasonal_performance": {
       "Current_2025": {
-        "wins": 2,
-        "total": 4,
-        "win_rate": 0.5,
+        "wins": 4,
+        "total": 6,
+        "win_rate": 0.6666666666666666,
         "handicap": 3,
         "team": "Doom",
-        "official_record": "6-8"
+        "official_record": "10-11"
       },
       "Summer_2025": {
         "wins": 10,
@@ -193593,34 +193835,36 @@
     },
     "team_performance": {
       "Doom": {
-        "wins": 12,
-        "total": 20,
-        "win_rate": 0.6
+        "wins": 14,
+        "total": 22,
+        "win_rate": 0.6363636363636364
       }
     },
-    "elo_rating": 1624.923076923077,
+    "elo_rating": 1692,
     "rating_history": [
-      1496.923076923077,
-      1528.923076923077,
-      1560.923076923077,
-      1528.923076923077,
-      1496.923076923077,
-      1528.923076923077,
-      1560.923076923077,
-      1528.923076923077,
-      1496.923076923077,
-      1464.923076923077,
-      1432.923076923077,
-      1464.923076923077,
-      1496.923076923077,
-      1528.923076923077,
-      1560.923076923077,
-      1592.923076923077,
-      1624.923076923077,
-      1656.923076923077,
-      1688.923076923077,
-      1656.923076923077,
-      1624.923076923077
+      1500,
+      1532,
+      1564,
+      1596,
+      1628,
+      1596,
+      1564,
+      1596,
+      1628,
+      1596,
+      1564,
+      1532,
+      1500,
+      1532,
+      1564,
+      1596,
+      1628,
+      1660,
+      1692,
+      1724,
+      1756,
+      1724,
+      1692
     ],
     "rating_trend": "improving",
     "experience_level": "experienced"
@@ -201830,8 +202074,8 @@
     "total_seasons": 2,
     "unique_opponents": 5,
     "teams_played_for": [
-      "Tight Pockets",
-      "Shots!!!!"
+      "Shots!!!!",
+      "Tight Pockets"
     ],
     "recent_win_rate": 0.2,
     "recent_form": "poor",
@@ -211859,6 +212103,126 @@
       1404.421052631579,
       1372.421052631579,
       1340.421052631579
+    ],
+    "rating_trend": "stable",
+    "experience_level": "novice"
+  },
+  "Paul Johnson": {
+    "name": "Paul Johnson",
+    "matches": [
+      {
+        "opponent": "Mao Matsumoto",
+        "player_team": "Always Going For The Nine",
+        "opponent_team": "Doom",
+        "player_hcp": 4,
+        "opponent_hcp": 3,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      },
+      {
+        "opponent": "Mao Matsumoto",
+        "player_team": "Always Going For The Nine",
+        "opponent_team": "Doom",
+        "player_hcp": 4,
+        "opponent_hcp": 3,
+        "player_score": 3,
+        "opponent_score": 4,
+        "win": false,
+        "date": "October 15th",
+        "season_name": "Current",
+        "season_year": 2025,
+        "season_id": "242"
+      }
+    ],
+    "stats": [
+      {
+        "team": "Always Going For The Nine",
+        "handicap": 4,
+        "wins": 3,
+        "losses": 4,
+        "total": 7,
+        "win_percentage": "42.9%",
+        "division": "Mizerak Division",
+        "season_name": "Current",
+        "season_year": 2025
+      }
+    ],
+    "total_matches": 7,
+    "total_wins": 3,
+    "total_losses": 4,
+    "career_win_rate": 0.42857142857142855,
+    "total_seasons": 1,
+    "unique_opponents": 1,
+    "teams_played_for": [
+      "Always Going For The Nine"
+    ],
+    "recent_win_rate": 0.0,
+    "recent_form": "poor",
+    "handicap_history": [
+      [
+        "Current",
+        2025,
+        4
+      ]
+    ],
+    "handicap_trend": "stable",
+    "current_handicap": 4,
+    "handicap_changed_recently": false,
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_equal": {
+        "wins": 0,
+        "total": 0,
+        "win_rate": 0,
+        "unique_opponents": 0
+      },
+      "vs_lower": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "unique_opponents": 1
+      }
+    },
+    "head_to_head": {
+      "Mao Matsumoto": {
+        "wins": 0,
+        "losses": 2,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "seasonal_performance": {
+      "Current_2025": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0,
+        "handicap": 4,
+        "team": "Always Going For The Nine",
+        "official_record": "3-4"
+      }
+    },
+    "team_performance": {
+      "Always Going For The Nine": {
+        "wins": 0,
+        "total": 2,
+        "win_rate": 0.0
+      }
+    },
+    "elo_rating": 1407.4285714285713,
+    "rating_history": [
+      1471.4285714285713,
+      1439.4285714285713,
+      1407.4285714285713
     ],
     "rating_trend": "stable",
     "experience_level": "novice"
