@@ -467,8 +467,8 @@ function processAllTimeIndividuals(currentData, historicalData) {
   });
   
   // Convert to array and calculate final percentages
+  // Include all players (even those with 0 games) so new season players appear
   return Object.values(playerTotals)
-    .filter(player => player.gamesWon + player.gamesLost > 0) // Only players with games
     .map(player => {
       const totalGames = player.gamesWon + player.gamesLost;
       

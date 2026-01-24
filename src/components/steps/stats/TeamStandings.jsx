@@ -578,10 +578,10 @@ const IndividualStandingsHeader = () => {
                                             {individualData.matchesWon} - {individualData.matchesLost}
                                           </td>
                                           <td className={
-                                            `px-3 py-2 text-center table-cell-text-small table-cell-padding font-semibold 
-                                            ${getProbabilityClass(individualData.originalWinPercentage)}`}
+                                            `px-3 py-2 text-center table-cell-text-small table-cell-padding font-semibold
+                                            ${getProbabilityClass(individualData.originalWinPercentage || individualData.winPercentage || 0)}`}
                                            >
-                                            {individualData.originalWinPercentage.toFixed(1)}%
+                                            {(individualData.originalWinPercentage ?? individualData.winPercentage ?? 0).toFixed(1)}%
                                           
                                           </td>
                                                 
@@ -724,10 +724,10 @@ const IndividualStandingsHeader = () => {
                         {player.matchesWon} - {player.matchesLost}
                       </td>
                       <td className={
-                        `px-4 py-3 table-cell-text-small table-cell-padding text-center font-semibold  
-                        ${getProbabilityClass(player.originalWinPercentage)}`}
+                        `px-4 py-3 table-cell-text-small table-cell-padding text-center font-semibold
+                        ${getProbabilityClass(player.originalWinPercentage || player.winPercentage || 0)}`}
                        style={{width:'10%'}}>
-                        {player.originalWinPercentage.toFixed(1)}%
+                        {(player.originalWinPercentage ?? player.winPercentage ?? 0).toFixed(1)}%
                         {/*<div className="items-center">
                           <div>{player.winPercentage.toFixed(1)}%</div>
                           {player.forfeitMatches > 0 && player.originalWinPercentage && 
