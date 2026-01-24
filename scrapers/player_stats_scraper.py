@@ -176,9 +176,13 @@ def extract_player_stats(soup):
             wins = cells[5].text.strip()
             losses = cells[6].text.strip()
             total_games = cells[7].text.strip()
-            
+
             try:
-                handicap = int(handicap)
+                # Handle "A" handicap (sometimes entered incorrectly on the league site)
+                if handicap.upper() == 'A':
+                    handicap = 4
+                else:
+                    handicap = int(handicap)
                 wins = int(wins)
                 losses = int(losses)
                 total_games = int(total_games)
