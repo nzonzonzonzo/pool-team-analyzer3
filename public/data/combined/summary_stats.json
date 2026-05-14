@@ -1,7 +1,7 @@
 {
   "total_players": 479,
-  "total_seasons": 4,
-  "generated": "2026-05-07 16:44:28",
+  "total_seasons": 5,
+  "generated": "2026-05-14 16:56:20",
   "seasons_included": [
     {
       "name": "Spring",
@@ -18,6 +18,12 @@
     {
       "name": "Fall",
       "year": 2025,
+      "has_matches": true,
+      "has_stats": false
+    },
+    {
+      "name": "Spring",
+      "year": 2026,
       "has_matches": true,
       "has_stats": false
     },
