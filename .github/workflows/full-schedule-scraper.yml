@@ -66,6 +66,7 @@ jobs:
             # Get season info from the generated file for commit message
             SEASON_INFO=$(python3 -c "import json; data=json.load(open('public/data/season_schedule_latest.json')); season=data.get('season',{}); print(f\"{season.get('name','Unknown')} {season.get('year','Unknown')}\")" 2>/dev/null || echo "New Season")
             git commit -m "Add full schedule data for $SEASON_INFO season: $(date)"
+            git pull --rebase origin main
             git push
           fi
           
