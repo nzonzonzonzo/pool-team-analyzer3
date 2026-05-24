@@ -40,7 +40,24 @@ jobs:
             echo "Forcing run due to manual trigger"
           elif [ -f "public/data/season_schedule_latest.json" ]; then
             # Check if the existing schedule is for the current season using single-line Python
-            python3 -c "import json,datetime; today=datetime.datetime.now(); month=today.month; year=today.year; current_season={'name':'Fall','year':year-1} if month==1 and today.day<15 else {'name':'Spring','year':year} if 1<=month<=5 else {'name':'Spring','year':year} if month==5 and today.day<21 else {'name':'Summer','year':year} if month==9 and today.day<19 else {'name':'Fall','year':year} if month==9 else {'name':'Summer','year':year} if 5<=month<=9 else {'name':'Fall','year':year}; data=json.load(open('public/data/season_schedule_latest.json')); existing_season=data.get('season',{}); exit(0 if existing_season.get('name')==current_season['name'] and existing_season.get('year')==current_season['year'] else 1)" 2>/dev/null && echo "schedule_exists=true" >> $GITHUB_OUTPUT || echo "schedule_exists=false" >> $GITHUB_OUTPUT
+            # Season boundaries: Spring=Jan15-May20, Summer=May21-Sep18, Fall=Sep19-Jan14
+            python3 -c "
+import json, datetime
+today = datetime.datetime.now()
+y = today.year
+md = today.strftime('%m-%d')
+if md < '01-15':
+    s = {'name': 'Fall', 'year': y - 1}
+elif md <= '05-20':
+    s = {'name': 'Spring', 'year': y}
+elif md <= '09-18':
+    s = {'name': 'Summer', 'year': y}
+else:
+    s = {'name': 'Fall', 'year': y}
+data = json.load(open('public/data/season_schedule_latest.json'))
+existing = data.get('season', {})
+exit(0 if existing.get('name') == s['name'] and existing.get('year') == s['year'] else 1)
+" 2>/dev/null && echo "schedule_exists=true" >> $GITHUB_OUTPUT || echo "schedule_exists=false" >> $GITHUB_OUTPUT
           else
             echo "schedule_exists=false" >> $GITHUB_OUTPUT
           fi

@@ -91,16 +91,24 @@ def extract_season_info():
                 return {"name": season_name, "year": season_year}
         
         # If we can't find it, make a reasonable guess based on current date
-        current_month = datetime.now().month
-        current_year = datetime.now().year
-        
-        if current_month in [1, 2, 3, 4, 5]:
+        # Season boundaries (matching run_pipeline.py):
+        #   Spring: Jan 15 – May 20
+        #   Summer: May 21 – Sep 18
+        #   Fall:   Sep 19 – Jan 14
+        now = datetime.now()
+        current_year = now.year
+        md = now.strftime('%m-%d')  # e.g. "05-24"
+
+        if md < '01-15':
+            season_name = "Fall"
+            current_year -= 1  # Fall belongs to the prior year
+        elif md <= '05-20':
             season_name = "Spring"
-        elif current_month in [6, 7, 8]:
+        elif md <= '09-18':
             season_name = "Summer"
         else:
             season_name = "Fall"
-        
+
         print(f"Season info not found, guessing: {season_name} {current_year}")
         return {"name": season_name, "year": current_year}
         
