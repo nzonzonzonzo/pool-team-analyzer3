@@ -8,6 +8,7 @@ import Analyzer from './components/pages/Analyzer';
 import SeasonScheduler from './components/pages/SeasonScheduler';
 import Stats from './components/pages/Stats';
 import About from './components/pages/About';
+import Bracket from './components/pages/Bracket';
 import './App.css';
 
 // Force dark mode by always applying dark theme
@@ -42,6 +43,7 @@ function App() {
             <Route path="/stats" element={<Stats />} />
             <Route path="/season-scheduler" element={<SeasonScheduler />} />
             <Route path="/about" element={<About />} />
+            <Route path="/bracket" element={<Bracket />} />
             {/* Redirect old paths for compatibility */}
             <Route path="/Analyzer" element={<Analyzer />} />
             <Route path="/Stats" element={<Stats />} />
