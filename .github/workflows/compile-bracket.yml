@@ -2,10 +2,10 @@ name: Compile Tournament Bracket
 
 on:
   schedule:
-    # 10:05 AM EDT (14:05 UTC) on post-game mornings in September:
-    - cron: '5 14 9,10 9 *'   # Sep 9 & Sep 10
-    - cron: '5 14 16,17 9 *'  # Sep 16 & Sep 17
-    - cron: '5 14 20,22 9 *'  # Sep 20 & Sep 22
+    # 6:05 AM EDT (10:05 UTC) on post-game mornings in September:
+    - cron: '5 10 9,10 9 *'   # Sep 9 & Sep 10
+    - cron: '5 10 16,17 9 *'  # Sep 16 & Sep 17
+    - cron: '5 10 20,22 9 *'  # Sep 20 & Sep 22
   workflow_dispatch:
 
 permissions:
