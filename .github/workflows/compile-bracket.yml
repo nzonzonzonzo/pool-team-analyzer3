@@ -33,8 +33,8 @@ jobs:
         run: python scrapers/compileBracket.py
 
       - name: Commit and Push Updated Bracket Data
-  run: |
-    git config --local user.email "action@github.com"
-    git config --local user.name "GitHub Action Bot"
-    git add public/data/updated_bracket.json
-    git diff --quiet && git diff --staged --quiet || (git commit -m "auto: update tournament bracket JSON" && git push)
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action Bot"
+          git add public/data/updated_bracket.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "auto: update tournament bracket JSON" && git push)
