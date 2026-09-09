@@ -120,8 +120,8 @@
   border: none;
   color: var(--text-muted);
   font-family: inherit;
-  font-size: 11px;
-  width: 18px;
+  font-size: 10px;
+  width: 16px;
   text-align: right;
   outline: none;
 }
@@ -136,18 +136,18 @@
 .team-row.is-loser .team-score-input {
   color: var(--text-muted) !important;
   font-weight: 300 !important;
-  opacity: 0.6;
+  opacity: 0.8;
 }
 
 /* Winning Team Formatting (Optional Emphasis) */
 .team-row.is-winner .team-input {
   color: var(--text-main) !important;
-  font-weight: 700 !important;
+  font-weight: 500 !important;
 }
 
 .team-row.is-winner .team-score-input {
   color: var(--text-main) !important;
-  font-weight: 700 !important;
+  font-weight: 500 !important;
 }
 
 /* Grid Position Helpers */
