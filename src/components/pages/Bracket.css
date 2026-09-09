@@ -98,21 +98,29 @@
   overflow: hidden;
 }
 
+.team-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
 .team-input {
   background: transparent;
   border: none;
   border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
   color: var(--text-main);
   font-family: inherit;
-  font-size: 5px;
+  font-size: 13px; /* Adjusted to fit legibly in card */
   font-weight: 400;
-  width: 100%;
+  flex: 1; /* Allows text to stretch and take remaining space */
+  min-width: 0; /* Enables text truncation if team name is too long */
+  text-overflow: ellipsis;
+  white-space: nowrap;
   outline: none;
-  padding: 1px 0;
-}
-
-.team-input:focus {
-  border-bottom-color: var(--accent);
+  padding: 2px 0;
 }
 
 .team-score-input {
@@ -120,9 +128,11 @@
   border: none;
   color: var(--text-muted);
   font-family: inherit;
-  font-size: 10px;
-  width: 16px;
+  font-size: 13px;
+  font-weight: 400;
+  width: 28px; /* Increased from 16px to prevent double-digit overflow */
   text-align: right;
+  flex-shrink: 0; /* Prevents score box from squeezing */
   outline: none;
 }
 
@@ -130,24 +140,28 @@
 .team-row.is-loser .team-input {
   color: var(--text-muted) !important;
   font-weight: 300 !important;
+  font-size: 12px !important;
   border-bottom: 1px dashed rgba(255, 255, 255, 0.08) !important;
 }
 
 .team-row.is-loser .team-score-input {
   color: var(--text-muted) !important;
   font-weight: 300 !important;
-  opacity: 0.8;
+  font-size: 12px !important;
+  opacity: 0.6;
 }
 
-/* Winning Team Formatting (Optional Emphasis) */
+/* Winning Team Formatting */
 .team-row.is-winner .team-input {
   color: var(--text-main) !important;
-  font-weight: 500 !important;
+  font-weight: 700 !important;
+  font-size: 14px !important;
 }
 
 .team-row.is-winner .team-score-input {
   color: var(--text-main) !important;
-  font-weight: 500 !important;
+  font-weight: 700 !important;
+  font-size: 14px !important;
 }
 
 /* Grid Position Helpers */
