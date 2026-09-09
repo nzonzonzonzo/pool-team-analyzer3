@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 import os
 import json
-import re
 
-# Match mapping for Round 1 slots
+# Target playoff date for Round 1 games
+PLAYOFF_DATE = "September 8th"
+
 DIVISION_MATCH_MAP = [
     # TUESDAY DIVISIONS (Round 1)
     {"id": "tue-r1-1", "t1_key": "hardly potter", "t2_key": "alpha sheep", "next_match": "tue-r2-1", "slot": "team1"},
@@ -33,16 +34,14 @@ def load_json(filepath):
     return []
 
 def aggregate_team_scores(all_matches):
-    """
-    Filters season 249 games, deduplicates home/away reciprocal entries,
-    and sums total individual player wins per team matchup.
-    """
     series_scores = {}
     seen_match_keys = set()
 
     for match in all_matches:
-        # Restrict to playoff season ID 249
+        # Filter strictly for season 249 and tournament night date
         if str(match.get("seasonId")) != "249":
+            continue
+        if match.get("date", "").strip() != PLAYOFF_DATE:
             continue
 
         home = match.get("homeTeam", "").strip()
@@ -51,15 +50,16 @@ def aggregate_team_scores(all_matches):
         away_score = int(match.get("awayScore", 0))
         home_player = match.get("homePlayer", "").strip()
         away_player = match.get("awayPlayer", "").strip()
-        date = match.get("date", "").strip()
 
-        # Unique key per individual game to eliminate home/away duplicate entries
-        match_key = tuple(sorted([home, away])) + (home_player, away_player, date, home_score, away_score)
+        # Create unique key based on alphabetical player pairing + scores
+        # Handles reciprocal home/away rows without double counting
+        players_tuple = tuple(sorted([(home, home_player, home_score), (away, away_player, away_score)]))
+        match_key = (PLAYOFF_DATE, players_tuple)
+
         if match_key in seen_match_keys:
             continue
         seen_match_keys.add(match_key)
 
-        # Alphabetically sorted pair key for aggregating full team series results
         pair_key = tuple(sorted([home, away]))
         if pair_key not in series_scores:
             series_scores[pair_key] = {home: 0, away: 0}
@@ -81,7 +81,6 @@ def compile_bracket():
         t1_key = mapping["t1_key"]
         t2_key = mapping["t2_key"]
 
-        # Find matching series score entry
         found_pair = None
         for pair_key, scores in series_scores.items():
             k1, k2 = pair_key[0].lower(), pair_key[1].lower()
@@ -93,7 +92,6 @@ def compile_bracket():
             pair_key, scores = found_pair
             teams = list(scores.keys())
             
-            # Match specific team names to t1/t2 slots
             team1_name = next((t for t in teams if t1_key in t.lower()), teams[0])
             team2_name = next((t for t in teams if t2_key in t.lower()), teams[1])
             
@@ -107,7 +105,7 @@ def compile_bracket():
                 "score2": str(s2) if (s1 > 0 or s2 > 0) else "-"
             }
 
-            # Advance winner to Round 2 automatically if game scores are logged
+            # Advance winner to Round 2 slot (Alpha Sheep with 20 points)
             if s1 > 0 or s2 > 0:
                 winner_team = team1_name if s1 > s2 else team2_name
                 next_match_id = mapping["next_match"]
@@ -124,7 +122,7 @@ def compile_bracket():
     with open(output_path, 'w') as f:
         json.dump(bracket_data, f, indent=2)
 
-    print(f"Successfully processed match scores and updated bracket at {output_path}")
+    print(f"Successfully compiled accurate playoff scores to {output_path}")
 
 if __name__ == "__main__":
     compile_bracket()
