@@ -2,122 +2,129 @@
 import os
 import json
 import re
-import requests
-from bs4 import BeautifulSoup
 
-SCHEDULE_URL = "https://leagues3.amsterdambilliards.com/8ball/abc/schedule.php?season_id=249"
-AUTH_COOKIE = os.environ.get('AUTH_COOKIE', '')
-
-HEADERS = {
-    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36',
-    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-    'Accept-Language': 'en-US,en;q=0.9',
-    'Cookie': AUTH_COOKIE
-}
-
-# Explicit mapping of team pairings to their designated division slot IDs
+# Match mapping for Round 1 slots
 DIVISION_MATCH_MAP = [
     # TUESDAY DIVISIONS (Round 1)
-    # Mosconi Division
-    {"id": "tue-r1-1", "t1_key": "hardly potter", "t2_key": "alpha sheep"},
-    {"id": "tue-r1-2", "t1_key": "lock,chalk", "t2_key": "eight breakers"},
-    # Lassiter Division
-    {"id": "tue-r1-3", "t1_key": "no safeties", "t2_key": "chalking dead"},
-    {"id": "tue-r1-4", "t1_key": "shotskis", "t2_key": "team buckets"},
-    # Crane Division
-    {"id": "tue-r1-5", "t1_key": "shots!", "t2_key": "rackless behavior"},
-    {"id": "tue-r1-6", "t1_key": "demon time", "t2_key": "cousins greg"},
-    # Strickland Division
-    {"id": "tue-r1-7", "t1_key": "chalk is cheap", "t2_key": "fleetwood rack"},
-    {"id": "tue-r1-8", "t1_key": "stick talk", "t2_key": "rack sabbath"},
+    {"id": "tue-r1-1", "t1_key": "hardly potter", "t2_key": "alpha sheep", "next_match": "tue-r2-1", "slot": "team1"},
+    {"id": "tue-r1-2", "t1_key": "lock,chalk", "t2_key": "eight breakers", "next_match": "tue-r2-1", "slot": "team2"},
+    {"id": "tue-r1-3", "t1_key": "no safeties", "t2_key": "chalking dead", "next_match": "tue-r2-2", "slot": "team1"},
+    {"id": "tue-r1-4", "t1_key": "shotskis", "t2_key": "team buckets", "next_match": "tue-r2-2", "slot": "team2"},
+    {"id": "tue-r1-5", "t1_key": "shots!", "t2_key": "rackless behavior", "next_match": "tue-r2-3", "slot": "team1"},
+    {"id": "tue-r1-6", "t1_key": "demon time", "t2_key": "cousins greg", "next_match": "tue-r2-3", "slot": "team2"},
+    {"id": "tue-r1-7", "t1_key": "chalk is cheap", "t2_key": "fleetwood rack", "next_match": "tue-r2-4", "slot": "team1"},
+    {"id": "tue-r1-8", "t1_key": "stick talk", "t2_key": "rack sabbath", "next_match": "tue-r2-4", "slot": "team2"},
 
     # WEDNESDAY DIVISIONS (Round 1)
-    # Hoppe Division
-    {"id": "wed-r1-1", "t1_key": "i need a shot", "t2_key": "continue break"},
-    {"id": "wed-r1-2", "t1_key": "wild nine west", "t2_key": "catzilla"},
-    # Greenleaf Division
-    {"id": "wed-r1-3", "t1_key": "chalkin' over here", "t2_key": "breaking badly"},
-    {"id": "wed-r1-4", "t1_key": "ball in hand", "t2_key": "perfect rack"},
-    # Caras Division
-    {"id": "wed-r1-5", "t1_key": "cue tang clan", "t2_key": "willy nilly"},
-    {"id": "wed-r1-6", "t1_key": "still hit that", "t2_key": "ballz 2 the wall"},
-    # Mizerak Division
-    {"id": "wed-r1-7", "t1_key": "cue d'etat", "t2_key": "doom"},
-    {"id": "wed-r1-8", "t1_key": "snookers and blow", "t2_key": "seal team"}
+    {"id": "wed-r1-1", "t1_key": "i need a shot", "t2_key": "continue break", "next_match": "wed-r2-1", "slot": "team1"},
+    {"id": "wed-r1-2", "t1_key": "wild nine west", "t2_key": "catzilla", "next_match": "wed-r2-1", "slot": "team2"},
+    {"id": "wed-r1-3", "t1_key": "chalkin' over here", "t2_key": "breaking badly", "next_match": "wed-r2-2", "slot": "team1"},
+    {"id": "wed-r1-4", "t1_key": "ball in hand", "t2_key": "perfect rack", "next_match": "wed-r2-2", "slot": "team2"},
+    {"id": "wed-r1-5", "t1_key": "cue tang clan", "t2_key": "willy nilly", "next_match": "wed-r2-3", "slot": "team1"},
+    {"id": "wed-r1-6", "t1_key": "still hit that", "t2_key": "ballz 2 the wall", "next_match": "wed-r2-3", "slot": "team2"},
+    {"id": "wed-r1-7", "t1_key": "cue d'etat", "t2_key": "doom", "next_match": "wed-r2-4", "slot": "team1"},
+    {"id": "wed-r1-8", "t1_key": "snookers and blow", "t2_key": "seal team", "next_match": "wed-r2-4", "slot": "team2"}
 ]
 
-def clean_name(text):
-    return re.sub(r'\s+', ' ', text).strip()
+def load_json(filepath):
+    if os.path.exists(filepath):
+        with open(filepath, 'r') as f:
+            return json.load(f)
+    return []
 
-def scrape_playoff_schedule():
-    print(f"Fetching playoff schedule from {SCHEDULE_URL}...")
-    
-    try:
-        res = requests.get(SCHEDULE_URL, headers=HEADERS, timeout=15)
-        res.raise_for_status()
-        soup = BeautifulSoup(res.text, 'html.parser')
-    except Exception as e:
-        print(f"Error fetching page: {e}")
-        return {}
+def aggregate_team_scores(all_matches):
+    """
+    Filters season 249 games, deduplicates home/away reciprocal entries,
+    and sums total individual player wins per team matchup.
+    """
+    series_scores = {}
+    seen_match_keys = set()
 
-    scraped_matches = []
-
-    # Parse all matchup rows across week tables
-    for week_tr in soup.find_all('tr', id=re.compile(r'week_\d+')):
-        inner_table = week_tr.find('table', class_='tableteir3')
-        if not inner_table:
+    for match in all_matches:
+        # Restrict to playoff season ID 249
+        if str(match.get("seasonId")) != "249":
             continue
 
-        for row in inner_table.find_all('tr'):
-            cols = row.find_all('td')
-            if len(cols) == 4 and cols[1].get_text(strip=True).lower() == 'vs.':
-                team1 = clean_name(cols[0].get_text())
-                team2 = clean_name(cols[2].get_text())
-                scraped_matches.append({"team1": team1, "team2": team2})
+        home = match.get("homeTeam", "").strip()
+        away = match.get("awayTeam", "").strip()
+        home_score = int(match.get("homeScore", 0))
+        away_score = int(match.get("awayScore", 0))
+        home_player = match.get("homePlayer", "").strip()
+        away_player = match.get("awayPlayer", "").strip()
+        date = match.get("date", "").strip()
+
+        # Unique key per individual game to eliminate home/away duplicate entries
+        match_key = tuple(sorted([home, away])) + (home_player, away_player, date, home_score, away_score)
+        if match_key in seen_match_keys:
+            continue
+        seen_match_keys.add(match_key)
+
+        # Alphabetically sorted pair key for aggregating full team series results
+        pair_key = tuple(sorted([home, away]))
+        if pair_key not in series_scores:
+            series_scores[pair_key] = {home: 0, away: 0}
+
+        series_scores[pair_key][home] += home_score
+        series_scores[pair_key][away] += away_score
+
+    return series_scores
+
+def compile_bracket():
+    matches_file = os.path.join(os.getcwd(), 'public', 'data', 'all_matches_latest.json')
+    all_matches = load_json(matches_file)
+    series_scores = aggregate_team_scores(all_matches)
 
     bracket_data = {}
 
-    # Map parsed games directly to their assigned division slot
     for mapping in DIVISION_MATCH_MAP:
         match_id = mapping["id"]
         t1_key = mapping["t1_key"]
         t2_key = mapping["t2_key"]
 
-        # Search scraped matches for matching team substrings
-        found = None
-        for sm in scraped_matches:
-            s1 = sm["team1"].lower()
-            s2 = sm["team2"].lower()
-            if (t1_key in s1 or t1_key in s2) and (t2_key in s1 or t2_key in s2):
-                found = sm
+        # Find matching series score entry
+        found_pair = None
+        for pair_key, scores in series_scores.items():
+            k1, k2 = pair_key[0].lower(), pair_key[1].lower()
+            if (t1_key in k1 or t1_key in k2) and (t2_key in k1 or t2_key in k2):
+                found_pair = (pair_key, scores)
                 break
 
-        if found:
+        if found_pair:
+            pair_key, scores = found_pair
+            teams = list(scores.keys())
+            
+            # Match specific team names to t1/t2 slots
+            team1_name = next((t for t in teams if t1_key in t.lower()), teams[0])
+            team2_name = next((t for t in teams if t2_key in t.lower()), teams[1])
+            
+            s1 = scores.get(team1_name, 0)
+            s2 = scores.get(team2_name, 0)
+
             bracket_data[match_id] = {
-                "team1": found["team1"],
-                "score1": "-",
-                "team2": found["team2"],
-                "score2": "-"
+                "team1": team1_name,
+                "score1": str(s1) if (s1 > 0 or s2 > 0) else "-",
+                "team2": team2_name,
+                "score2": str(s2) if (s1 > 0 or s2 > 0) else "-"
             }
 
-    return bracket_data
+            # Advance winner to Round 2 automatically if game scores are logged
+            if s1 > 0 or s2 > 0:
+                winner_team = team1_name if s1 > s2 else team2_name
+                next_match_id = mapping["next_match"]
+                slot = mapping["slot"]
 
-def main():
-    scraped_data = scrape_playoff_schedule()
-    
+                if next_match_id not in bracket_data:
+                    bracket_data[next_match_id] = {"team1": "TBD", "score1": "-", "team2": "TBD", "score2": "-"}
+                
+                bracket_data[next_match_id][slot] = winner_team
+
     output_path = os.path.join(os.getcwd(), 'public', 'data', 'updated_bracket.json')
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
 
-    if os.path.exists(output_path):
-        with open(output_path, 'r') as f:
-            existing_data = json.load(f)
-            existing_data.update(scraped_data)
-            scraped_data = existing_data
-
     with open(output_path, 'w') as f:
-        json.dump(scraped_data, f, indent=2)
+        json.dump(bracket_data, f, indent=2)
 
-    print(f"Successfully compiled division-aligned bracket data to {output_path}")
+    print(f"Successfully processed match scores and updated bracket at {output_path}")
 
 if __name__ == "__main__":
-    main()
+    compile_bracket()
