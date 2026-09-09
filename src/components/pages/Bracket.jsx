@@ -25,7 +25,7 @@ const DEFAULT_BRACKET_DATA = {
   "wed-r2-2": { team1: "Greenleaf R1 winner", score1: "-", team2: "Greenleaf R1 winner", score2: "-" },
   "wed-r2-3": { team1: "Caras R1 winner", score1: "-", team2: "Caras R1 winner", score2: "-" },
   "wed-r2-4": { team1: "Mizerak R1 winner", score1: "-", team2: "Mizerak R1 winner", score2: "-" },
-   "wed-r1-1": { team1: "I NEED A SHOT!", score1: "-", team2: "Continue Break", score2: "-" },
+  "wed-r1-1": { team1: "I NEED A SHOT!", score1: "-", team2: "Continue Break", score2: "-" },
   "wed-r1-2": { team1: "Wild Nine West", score1: "-", team2: "Catzilla", score2: "-" },
   "wed-r1-3": { team1: "I'm Chalkin' Over Here", score1: "-", team2: "Breaking Badly", score2: "-" },
   "wed-r1-4": { team1: "Ball In Hand", score1: "-", team2: "Perfect Rack", score2: "-" },
@@ -46,6 +46,20 @@ const Bracket = () => {
   }, []);
 
   const getMatch = (id) => bracketData[id] || { team1: '-', score1: '-', team2: '-', score2: '-' };
+
+  // Helper to determine row styling classes
+  const getRowClass = (match, teamNum) => {
+    const s1 = parseInt(match.score1, 10);
+    const s2 = parseInt(match.score2, 10);
+
+    if (isNaN(s1) || isNaN(s2)) return '';
+
+    if (teamNum === 1) {
+      return s1 < s2 ? 'is-loser' : s1 > s2 ? 'is-winner' : '';
+    } else {
+      return s2 < s1 ? 'is-loser' : s2 > s1 ? 'is-winner' : '';
+    }
+  };
 
   const drawBracketLines = useCallback(() => {
     const svg = document.getElementById('svgCanvas');
@@ -149,183 +163,81 @@ const Bracket = () => {
     };
   }, [drawBracketLines]);
 
+  const renderMatchCard = (id, col, gridRow, dateLabel) => {
+    const match = getMatch(id);
+    return (
+      <div className={`match-card ${col}`} id={id} style={{ gridRow }}>
+        <div className="match-header">
+          <span>{dateLabel}</span>
+          <span className={id === 'finals' ? 'badge-finals' : 'badge-vs'}>
+            {id === 'finals' ? 'FINALS' : 'VS'}
+          </span>
+        </div>
+        <div className={`team-row ${getRowClass(match, 1)}`}>
+          <input type="text" className="team-input" value={match.team1} readOnly />
+          <input type="text" className="team-score-input" value={match.score1} readOnly />
+        </div>
+        <div className={`team-row ${getRowClass(match, 2)}`}>
+          <input type="text" className="team-input" value={match.team2} readOnly />
+          <input type="text" className="team-score-input" value={match.score2} readOnly />
+        </div>
+      </div>
+    );
+  };
+
   return (
     <div className="bracket-container">
       <div className="bracket-grid" id="bracketGrid">
         <svg className="bracket-lines" id="svgCanvas" />
 
         {/* COLUMN 1: Tuesday Round 1 */}
-        <div className="match-card col-1" id="tue-r1-1" style={{ gridRow: '1 / span 2' }}>
-          <div className="match-header"><span>Sep 8, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input text-xs" value={getMatch('tue-r1-1').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-1').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-1').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-1').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-1" id="tue-r1-2" style={{ gridRow: '3 / span 2' }}>
-          <div className="match-header"><span>Sep 8, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-2').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-2').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-2').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-2').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-1" id="tue-r1-3" style={{ gridRow: '5 / span 2' }}>
-          <div className="match-header"><span>Sep 8, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-3').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-3').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-3').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-3').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-1" id="tue-r1-4" style={{ gridRow: '7 / span 2' }}>
-          <div className="match-header"><span>Sep 8, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-4').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-4').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-4').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-4').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-1" id="tue-r1-5" style={{ gridRow: '9 / span 2' }}>
-          <div className="match-header"><span>Sep 8, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-5').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-5').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-5').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-5').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-1" id="tue-r1-6" style={{ gridRow: '11 / span 2' }}>
-          <div className="match-header"><span>Sep 8, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-6').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-6').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-6').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-6').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-1" id="tue-r1-7" style={{ gridRow: '13 / span 2' }}>
-          <div className="match-header"><span>Sep 8, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-7').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-7').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-7').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-7').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-1" id="tue-r1-8" style={{ gridRow: '15 / span 2' }}>
-          <div className="match-header"><span>Sep 8, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-8').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-8').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r1-8').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r1-8').score2} readOnly /></div>
-        </div>
+        {renderMatchCard('tue-r1-1', 'col-1', '1 / span 2', 'Sep 8, 7:00 PM')}
+        {renderMatchCard('tue-r1-2', 'col-1', '3 / span 2', 'Sep 8, 7:00 PM')}
+        {renderMatchCard('tue-r1-3', 'col-1', '5 / span 2', 'Sep 8, 7:00 PM')}
+        {renderMatchCard('tue-r1-4', 'col-1', '7 / span 2', 'Sep 8, 7:00 PM')}
+        {renderMatchCard('tue-r1-5', 'col-1', '9 / span 2', 'Sep 8, 7:00 PM')}
+        {renderMatchCard('tue-r1-6', 'col-1', '11 / span 2', 'Sep 8, 7:00 PM')}
+        {renderMatchCard('tue-r1-7', 'col-1', '13 / span 2', 'Sep 8, 7:00 PM')}
+        {renderMatchCard('tue-r1-8', 'col-1', '15 / span 2', 'Sep 8, 7:00 PM')}
 
         {/* COLUMN 2: Tuesday Round 2 */}
-        <div className="match-card col-2" id="tue-r2-1" style={{ gridRow: '2 / span 2' }}>
-          <div className="match-header"><span>Sep 15, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r2-1').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r2-1').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r2-1').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r2-1').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-2" id="tue-r2-2" style={{ gridRow: '6 / span 2' }}>
-          <div className="match-header"><span>Sep 15, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r2-2').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r2-2').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r2-2').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r2-2').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-2" id="tue-r2-3" style={{ gridRow: '10 / span 2' }}>
-          <div className="match-header"><span>Sep 15, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r2-3').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r2-3').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r2-3').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r2-3').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-2" id="tue-r2-4" style={{ gridRow: '14 / span 2' }}>
-          <div className="match-header"><span>Sep 15, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r2-4').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r2-4').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r2-4').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r2-4').score2} readOnly /></div>
-        </div>
+        {renderMatchCard('tue-r2-1', 'col-2', '2 / span 2', 'Sep 15, 7:00 PM')}
+        {renderMatchCard('tue-r2-2', 'col-2', '6 / span 2', 'Sep 15, 7:00 PM')}
+        {renderMatchCard('tue-r2-3', 'col-2', '10 / span 2', 'Sep 15, 7:00 PM')}
+        {renderMatchCard('tue-r2-4', 'col-2', '14 / span 2', 'Sep 15, 7:00 PM')}
 
         {/* COLUMN 3: Tuesday Round 3 */}
-        <div className="match-card col-3" id="tue-r3-1" style={{ gridRow: '4 / span 2' }}>
-          <div className="match-header"><span>Sep 16, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r3-1').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r3-1').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r3-1').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r3-1').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-3" id="tue-r3-2" style={{ gridRow: '12 / span 2' }}>
-          <div className="match-header"><span>Sep 16, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r3-2').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r3-2').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-r3-2').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-r3-2').score2} readOnly /></div>
-        </div>
+        {renderMatchCard('tue-r3-1', 'col-3', '4 / span 2', 'Sep 16, 7:00 PM')}
+        {renderMatchCard('tue-r3-2', 'col-3', '12 / span 2', 'Sep 16, 7:00 PM')}
 
         {/* COLUMN 4: Tuesday Semi-Finals */}
-        <div className="match-card col-4" id="tue-semi" style={{ gridRow: '8 / span 2' }}>
-          <div className="match-header"><span>Sep 19, 12:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-semi').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-semi').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('tue-semi').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('tue-semi').score2} readOnly /></div>
-        </div>
+        {renderMatchCard('tue-semi', 'col-4', '8 / span 2', 'Sep 19, 12:00 PM')}
 
         {/* COLUMN 5: FINALS */}
-        <div className="match-card col-5" id="finals" style={{ gridRow: '8 / span 2' }}>
-          <div className="match-header"><span>Sep 21, 7:00 PM</span><span className="badge-finals">FINALS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('finals').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('finals').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('finals').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('finals').score2} readOnly /></div>
-        </div>
+        {renderMatchCard('finals', 'col-5', '8 / span 2', 'Sep 21, 7:00 PM')}
 
         {/* COLUMN 6: Wednesday Semi-Finals */}
-        <div className="match-card col-6" id="wed-semi" style={{ gridRow: '8 / span 2' }}>
-          <div className="match-header"><span>Sep 19, 12:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-semi').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-semi').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-semi').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-semi').score2} readOnly /></div>
-        </div>
+        {renderMatchCard('wed-semi', 'col-6', '8 / span 2', 'Sep 19, 12:00 PM')}
 
         {/* COLUMN 7: Wednesday Round 3 */}
-        <div className="match-card col-7" id="wed-r3-1" style={{ gridRow: '4 / span 2' }}>
-          <div className="match-header"><span>Sep 16, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r3-1').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r3-1').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r3-1').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r3-1').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-7" id="wed-r3-2" style={{ gridRow: '12 / span 2' }}>
-          <div className="match-header"><span>Sep 16, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r3-2').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r3-2').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r3-2').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r3-2').score2} readOnly /></div>
-        </div>
+        {renderMatchCard('wed-r3-1', 'col-7', '4 / span 2', 'Sep 16, 7:00 PM')}
+        {renderMatchCard('wed-r3-2', 'col-7', '12 / span 2', 'Sep 16, 7:00 PM')}
 
         {/* COLUMN 8: Wednesday Round 2 */}
-        <div className="match-card col-8" id="wed-r2-1" style={{ gridRow: '2 / span 2' }}>
-          <div className="match-header"><span>Sep 15, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r2-1').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r2-1').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r2-1').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r2-1').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-8" id="wed-r2-2" style={{ gridRow: '6 / span 2' }}>
-          <div className="match-header"><span>Sep 15, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r2-2').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r2-2').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r2-2').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r2-2').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-8" id="wed-r2-3" style={{ gridRow: '10 / span 2' }}>
-          <div className="match-header"><span>Sep 15, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r2-3').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r2-3').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r2-3').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r2-3').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-8" id="wed-r2-4" style={{ gridRow: '14 / span 2' }}>
-          <div className="match-header"><span>Sep 15, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r2-4').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r2-4').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r2-4').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r2-4').score2} readOnly /></div>
-        </div>
+        {renderMatchCard('wed-r2-1', 'col-8', '2 / span 2', 'Sep 15, 7:00 PM')}
+        {renderMatchCard('wed-r2-2', 'col-8', '6 / span 2', 'Sep 15, 7:00 PM')}
+        {renderMatchCard('wed-r2-3', 'col-8', '10 / span 2', 'Sep 15, 7:00 PM')}
+        {renderMatchCard('wed-r2-4', 'col-8', '14 / span 2', 'Sep 15, 7:00 PM')}
 
         {/* COLUMN 9: Wednesday Round 1 */}
-        <div className="match-card col-9" id="wed-r1-1" style={{ gridRow: '1 / span 2' }}>
-          <div className="match-header"><span>Sep 9, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-1').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-1').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-1').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-1').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-9" id="wed-r1-2" style={{ gridRow: '3 / span 2' }}>
-          <div className="match-header"><span>Sep 9, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-2').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-2').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-2').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-2').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-9" id="wed-r1-3" style={{ gridRow: '5 / span 2' }}>
-          <div className="match-header"><span>Sep 9, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-3').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-3').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-3').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-3').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-9" id="wed-r1-4" style={{ gridRow: '7 / span 2' }}>
-          <div className="match-header"><span>Sep 9, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-4').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-4').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-4').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-4').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-9" id="wed-r1-5" style={{ gridRow: '9 / span 2' }}>
-          <div className="match-header"><span>Sep 9, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-5').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-5').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-5').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-5').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-9" id="wed-r1-6" style={{ gridRow: '11 / span 2' }}>
-          <div className="match-header"><span>Sep 9, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-6').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-6').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-6').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-6').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-9" id="wed-r1-7" style={{ gridRow: '13 / span 2' }}>
-          <div className="match-header"><span>Sep 9, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-7').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-7').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-7').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-7').score2} readOnly /></div>
-        </div>
-        <div className="match-card col-9" id="wed-r1-8" style={{ gridRow: '15 / span 2' }}>
-          <div className="match-header"><span>Sep 9, 7:00 PM</span><span className="badge-vs">VS</span></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-8').team1} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-8').score1} readOnly /></div>
-          <div className="team-row"><input type="text" className="team-input" value={getMatch('wed-r1-8').team2} readOnly /><input type="text" className="team-score-input" value={getMatch('wed-r1-8').score2} readOnly /></div>
-        </div>
+        {renderMatchCard('wed-r1-1', 'col-9', '1 / span 2', 'Sep 9, 7:00 PM')}
+        {renderMatchCard('wed-r1-2', 'col-9', '3 / span 2', 'Sep 9, 7:00 PM')}
+        {renderMatchCard('wed-r1-3', 'col-9', '5 / span 2', 'Sep 9, 7:00 PM')}
+        {renderMatchCard('wed-r1-4', 'col-9', '7 / span 2', 'Sep 9, 7:00 PM')}
+        {renderMatchCard('wed-r1-5', 'col-9', '9 / span 2', 'Sep 9, 7:00 PM')}
+        {renderMatchCard('wed-r1-6', 'col-9', '11 / span 2', 'Sep 9, 7:00 PM')}
+        {renderMatchCard('wed-r1-7', 'col-9', '13 / span 2', 'Sep 9, 7:00 PM')}
+        {renderMatchCard('wed-r1-8', 'col-9', '15 / span 2', 'Sep 9, 7:00 PM')}
       </div>
     </div>
   );

@@ -126,6 +126,30 @@
   outline: none;
 }
 
+/* Losing Team Formatting */
+.team-row.is-loser .team-input {
+  color: var(--text-muted) !important;
+  font-weight: 300 !important;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.08) !important;
+}
+
+.team-row.is-loser .team-score-input {
+  color: var(--text-muted) !important;
+  font-weight: 300 !important;
+  opacity: 0.6;
+}
+
+/* Winning Team Formatting (Optional Emphasis) */
+.team-row.is-winner .team-input {
+  color: var(--text-main) !important;
+  font-weight: 700 !important;
+}
+
+.team-row.is-winner .team-score-input {
+  color: var(--text-main) !important;
+  font-weight: 700 !important;
+}
+
 /* Grid Position Helpers */
 .col-1 { grid-column: 1; }
 .col-2 { grid-column: 2; }
