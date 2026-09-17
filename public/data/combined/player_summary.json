@@ -39,20 +39,20 @@
   },
   "Parker Rappaport": {
     "name": "Parker Rappaport",
-    "current_team": "Shots!!!!",
+    "current_team": "Ballz 2 The Wall",
     "current_handicap": 6,
     "handicap_trend": "increasing",
     "handicap_changed_recently": true,
     "recent_win_percentage": 60.0,
-    "career_win_rate": 0.6058091286307054,
-    "elo_rating": 2374.3236514522823,
-    "rating_trend": "stable",
+    "career_win_rate": 0.6083650190114068,
+    "elo_rating": 2631.346007604563,
+    "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 241,
+    "total_matches": 263,
     "experience_level": "experienced",
     "team_history": [
-      "Ballz 2 The Wall",
-      "Shots!!!!"
+      "Shots!!!!",
+      "Ballz 2 The Wall"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -62,16 +62,16 @@
         "unique_opponents": 9
       },
       "vs_equal": {
-        "wins": 36,
-        "total": 48,
-        "win_rate": 0.75,
-        "unique_opponents": 16
+        "wins": 40,
+        "total": 52,
+        "win_rate": 0.7692307692307693,
+        "unique_opponents": 17
       },
       "vs_lower": {
-        "wins": 16,
-        "total": 44,
-        "win_rate": 0.36363636363636365,
-        "unique_opponents": 19
+        "wins": 20,
+        "total": 48,
+        "win_rate": 0.4166666666666667,
+        "unique_opponents": 20
       }
     },
     "recent_form": "good"
@@ -235,12 +235,12 @@
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 50.0,
-    "career_win_rate": 0.5196850393700787,
-    "elo_rating": 2211.8740157480315,
-    "rating_trend": "stable",
+    "recent_win_percentage": 40.0,
+    "career_win_rate": 0.518796992481203,
+    "elo_rating": 2083.518796992481,
+    "rating_trend": "declining",
     "seasons_played": 2,
-    "total_matches": 127,
+    "total_matches": 133,
     "experience_level": "experienced",
     "team_history": [
       "Cue d'etat",
@@ -255,9 +255,9 @@
       },
       "vs_equal": {
         "wins": 12,
-        "total": 14,
-        "win_rate": 0.8571428571428571,
-        "unique_opponents": 4
+        "total": 18,
+        "win_rate": 0.6666666666666666,
+        "unique_opponents": 5
       },
       "vs_lower": {
         "wins": 14,
@@ -541,12 +541,12 @@
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 40.0,
-    "career_win_rate": 0.43902439024390244,
-    "elo_rating": 1027.6097560975609,
-    "rating_trend": "stable",
+    "recent_win_percentage": 60.0,
+    "career_win_rate": 0.4437869822485207,
+    "elo_rating": 1157.5147928994083,
+    "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 164,
+    "total_matches": 169,
     "experience_level": "experienced",
     "team_history": [
       "Cue d'etat",
@@ -560,9 +560,9 @@
         "unique_opponents": 10
       },
       "vs_equal": {
-        "wins": 10,
-        "total": 16,
-        "win_rate": 0.625,
+        "wins": 14,
+        "total": 20,
+        "win_rate": 0.7,
         "unique_opponents": 6
       },
       "vs_lower": {
@@ -572,7 +572,7 @@
         "unique_opponents": 10
       }
     },
-    "recent_form": "average"
+    "recent_form": "good"
   },
   "Blair Goodman": {
     "name": "Blair Goodman",
@@ -842,7 +842,7 @@
   },
   "John Bates": {
     "name": "John Bates",
-    "current_team": "Ball So Hard",
+    "current_team": "Pocketeers",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -854,8 +854,8 @@
     "total_matches": 157,
     "experience_level": "experienced",
     "team_history": [
-      "Pocketeers",
-      "Ball So Hard"
+      "Ball So Hard",
+      "Pocketeers"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -881,7 +881,7 @@
   },
   "Artem Belov": {
     "name": "Artem Belov",
-    "current_team": "Ball So Hard",
+    "current_team": "Pocketeers",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -893,8 +893,8 @@
     "total_matches": 289,
     "experience_level": "experienced",
     "team_history": [
-      "Pocketeers",
-      "Ball So Hard"
+      "Ball So Hard",
+      "Pocketeers"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -1880,21 +1880,21 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 80.0,
-    "career_win_rate": 0.48520710059171596,
-    "elo_rating": 1686.0828402366865,
+    "career_win_rate": 0.4756756756756757,
+    "elo_rating": 1810.2702702702702,
     "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 169,
+    "total_matches": 185,
     "experience_level": "experienced",
     "team_history": [
       "No Safeties"
     ],
     "handicap_performance": {
       "vs_higher": {
-        "wins": 20,
-        "total": 26,
-        "win_rate": 0.7692307692307693,
-        "unique_opponents": 9
+        "wins": 24,
+        "total": 30,
+        "win_rate": 0.8,
+        "unique_opponents": 10
       },
       "vs_equal": {
         "wins": 14,
@@ -2031,12 +2031,12 @@
     "current_handicap": 5,
     "handicap_trend": "decreasing",
     "handicap_changed_recently": true,
-    "recent_win_percentage": 60.0,
-    "career_win_rate": 0.4340659340659341,
-    "elo_rating": 1345.6263736263736,
+    "recent_win_percentage": 80.0,
+    "career_win_rate": 0.44680851063829785,
+    "elo_rating": 1478.723404255319,
     "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 182,
+    "total_matches": 188,
     "experience_level": "experienced",
     "team_history": [
       "No Safeties"
@@ -2055,13 +2055,13 @@
         "unique_opponents": 8
       },
       "vs_lower": {
-        "wins": 16,
-        "total": 36,
-        "win_rate": 0.4444444444444444,
-        "unique_opponents": 16
+        "wins": 20,
+        "total": 40,
+        "win_rate": 0.5,
+        "unique_opponents": 17
       }
     },
-    "recent_form": "good"
+    "recent_form": "excellent"
   },
   "Chatham Ellwanger": {
     "name": "Chatham Ellwanger",
@@ -2107,12 +2107,12 @@
     "current_handicap": 9,
     "handicap_trend": "increasing",
     "handicap_changed_recently": true,
-    "recent_win_percentage": 60.0,
-    "career_win_rate": 0.5528455284552846,
-    "elo_rating": 2737.1382113821137,
+    "recent_win_percentage": 100.0,
+    "career_win_rate": 0.5681818181818182,
+    "elo_rating": 2999.272727272727,
     "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 246,
+    "total_matches": 264,
     "experience_level": "experienced",
     "team_history": [
       "No Safeties"
@@ -2131,13 +2131,13 @@
         "unique_opponents": 1
       },
       "vs_lower": {
-        "wins": 68,
-        "total": 102,
-        "win_rate": 0.6666666666666666,
-        "unique_opponents": 36
+        "wins": 76,
+        "total": 110,
+        "win_rate": 0.6909090909090909,
+        "unique_opponents": 38
       }
     },
-    "recent_form": "good"
+    "recent_form": "excellent"
   },
   "Reed Thornburg": {
     "name": "Reed Thornburg",
@@ -2445,7 +2445,7 @@
   },
   "Maurice Spicer": {
     "name": "Maurice Spicer",
-    "current_team": "Fleetwood Rack",
+    "current_team": "Shanking Redemptions",
     "current_handicap": 5,
     "handicap_trend": "increasing",
     "handicap_changed_recently": true,
@@ -2457,8 +2457,8 @@
     "total_matches": 189,
     "experience_level": "experienced",
     "team_history": [
-      "Shanking Redemptions",
-      "Fleetwood Rack"
+      "Fleetwood Rack",
+      "Shanking Redemptions"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -2826,7 +2826,7 @@
   },
   "Jonathan Lee": {
     "name": "Jonathan Lee",
-    "current_team": "MonGods",
+    "current_team": "Japanese Break Fast",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -2838,8 +2838,8 @@
     "total_matches": 191,
     "experience_level": "experienced",
     "team_history": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -2865,7 +2865,7 @@
   },
   "Paul Aldana": {
     "name": "Paul Aldana",
-    "current_team": "MonGods",
+    "current_team": "Japanese Break Fast",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -2877,8 +2877,8 @@
     "total_matches": 105,
     "experience_level": "experienced",
     "team_history": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -2904,7 +2904,7 @@
   },
   "Andrew Chen": {
     "name": "Andrew Chen",
-    "current_team": "MonGods",
+    "current_team": "Japanese Break Fast",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -2916,8 +2916,8 @@
     "total_matches": 117,
     "experience_level": "experienced",
     "team_history": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3403,12 +3403,12 @@
     "current_handicap": 7,
     "handicap_trend": "increasing",
     "handicap_changed_recently": true,
-    "recent_win_percentage": 80.0,
-    "career_win_rate": 0.5344827586206896,
-    "elo_rating": 2089.793103448276,
-    "rating_trend": "improving",
+    "recent_win_percentage": 60.0,
+    "career_win_rate": 0.53125,
+    "elo_rating": 1960.5,
+    "rating_trend": "stable",
     "seasons_played": 2,
-    "total_matches": 116,
+    "total_matches": 128,
     "experience_level": "experienced",
     "team_history": [
       "Chalk Is Cheap"
@@ -3428,12 +3428,12 @@
       },
       "vs_lower": {
         "wins": 26,
-        "total": 42,
-        "win_rate": 0.6190476190476191,
-        "unique_opponents": 15
+        "total": 46,
+        "win_rate": 0.5652173913043478,
+        "unique_opponents": 16
       }
     },
-    "recent_form": "excellent"
+    "recent_form": "good"
   },
   "Lutz Jacob": {
     "name": "Lutz Jacob",
@@ -3442,11 +3442,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": true,
     "recent_win_percentage": 60.0,
-    "career_win_rate": 0.5958549222797928,
-    "elo_rating": 1538.341968911917,
+    "career_win_rate": 0.6,
+    "elo_rating": 1668.0,
     "rating_trend": "stable",
     "seasons_played": 3,
-    "total_matches": 193,
+    "total_matches": 200,
     "experience_level": "experienced",
     "team_history": [
       "Chalk Is Cheap"
@@ -3465,10 +3465,10 @@
         "unique_opponents": 9
       },
       "vs_lower": {
-        "wins": 34,
-        "total": 60,
-        "win_rate": 0.5666666666666667,
-        "unique_opponents": 23
+        "wins": 38,
+        "total": 64,
+        "win_rate": 0.59375,
+        "unique_opponents": 24
       }
     },
     "recent_form": "good"
@@ -3480,11 +3480,11 @@
     "handicap_trend": "decreasing",
     "handicap_changed_recently": true,
     "recent_win_percentage": 20.0,
-    "career_win_rate": 0.4935064935064935,
-    "elo_rating": 1113.4025974025974,
+    "career_win_rate": 0.49079754601226994,
+    "elo_rating": 984.3190184049079,
     "rating_trend": "declining",
     "seasons_played": 3,
-    "total_matches": 154,
+    "total_matches": 163,
     "experience_level": "experienced",
     "team_history": [
       "Chalk Is Cheap"
@@ -3504,9 +3504,9 @@
       },
       "vs_lower": {
         "wins": 18,
-        "total": 50,
-        "win_rate": 0.36,
-        "unique_opponents": 18
+        "total": 54,
+        "win_rate": 0.3333333333333333,
+        "unique_opponents": 19
       }
     },
     "recent_form": "poor"
@@ -3741,7 +3741,7 @@
   },
   "Alex Xie": {
     "name": "Alex Xie",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 9,
     "handicap_trend": "increasing",
     "handicap_changed_recently": true,
@@ -3753,8 +3753,8 @@
     "total_matches": 260,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3780,7 +3780,7 @@
   },
   "Javier Izarra": {
     "name": "Javier Izarra",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -3792,8 +3792,8 @@
     "total_matches": 156,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3819,7 +3819,7 @@
   },
   "Ana Yin": {
     "name": "Ana Yin",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 5,
     "handicap_trend": "increasing",
     "handicap_changed_recently": true,
@@ -3831,8 +3831,8 @@
     "total_matches": 135,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -3858,7 +3858,7 @@
   },
   "Jorge Carrillo": {
     "name": "Jorge Carrillo",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -3870,8 +3870,8 @@
     "total_matches": 217,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -4548,11 +4548,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 20.0,
-    "career_win_rate": 0.5098039215686274,
-    "elo_rating": 1247.921568627451,
+    "career_win_rate": 0.5,
+    "elo_rating": 1116,
     "rating_trend": "declining",
     "seasons_played": 3,
-    "total_matches": 204,
+    "total_matches": 214,
     "experience_level": "experienced",
     "team_history": [
       "Alpha Sheep"
@@ -4566,9 +4566,9 @@
       },
       "vs_equal": {
         "wins": 16,
-        "total": 22,
-        "win_rate": 0.7272727272727273,
-        "unique_opponents": 8
+        "total": 26,
+        "win_rate": 0.6153846153846154,
+        "unique_opponents": 9
       },
       "vs_lower": {
         "wins": 14,
@@ -4619,20 +4619,20 @@
   },
   "Eric Chapdelaine": {
     "name": "Eric Chapdelaine",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 9,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 40.0,
-    "career_win_rate": 0.5254237288135594,
-    "elo_rating": 1958.1694915254238,
-    "rating_trend": "stable",
+    "recent_win_percentage": 60.0,
+    "career_win_rate": 0.5368852459016393,
+    "elo_rating": 2090.754098360656,
+    "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 236,
+    "total_matches": 244,
     "experience_level": "experienced",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -4648,17 +4648,17 @@
         "unique_opponents": 1
       },
       "vs_lower": {
-        "wins": 52,
-        "total": 88,
-        "win_rate": 0.5909090909090909,
+        "wins": 56,
+        "total": 92,
+        "win_rate": 0.6086956521739131,
         "unique_opponents": 34
       }
     },
-    "recent_form": "average"
+    "recent_form": "good"
   },
   "Liz Reyes": {
     "name": "Liz Reyes",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -4670,8 +4670,8 @@
     "total_matches": 69,
     "experience_level": "experienced",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -4697,20 +4697,20 @@
   },
   "Don Close": {
     "name": "Don Close",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 80.0,
-    "career_win_rate": 0.5769230769230769,
-    "elo_rating": 2682.7692307692305,
-    "rating_trend": "improving",
+    "recent_win_percentage": 60.0,
+    "career_win_rate": 0.5634328358208955,
+    "elo_rating": 2549.373134328358,
+    "rating_trend": "stable",
     "seasons_played": 3,
-    "total_matches": 260,
+    "total_matches": 268,
     "experience_level": "experienced",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -4727,16 +4727,16 @@
       },
       "vs_lower": {
         "wins": 52,
-        "total": 82,
-        "win_rate": 0.6341463414634146,
-        "unique_opponents": 30
+        "total": 86,
+        "win_rate": 0.6046511627906976,
+        "unique_opponents": 31
       }
     },
-    "recent_form": "excellent"
+    "recent_form": "good"
   },
   "Carlos Zarzuela": {
     "name": "Carlos Zarzuela",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 8,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -4748,8 +4748,8 @@
     "total_matches": 270,
     "experience_level": "experienced",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -4891,7 +4891,7 @@
   },
   "Natalie Tsvetkova": {
     "name": "Natalie Tsvetkova",
-    "current_team": "MonGods",
+    "current_team": "Japanese Break Fast",
     "current_handicap": 4,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -4903,8 +4903,8 @@
     "total_matches": 64,
     "experience_level": "experienced",
     "team_history": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -4930,7 +4930,7 @@
   },
   "Anik Zingariello": {
     "name": "Anik Zingariello",
-    "current_team": "MonGods",
+    "current_team": "Japanese Break Fast",
     "current_handicap": 4,
     "handicap_trend": "increasing",
     "handicap_changed_recently": true,
@@ -4942,8 +4942,8 @@
     "total_matches": 91,
     "experience_level": "experienced",
     "team_history": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -5045,7 +5045,7 @@
   },
   "Thomas Tran": {
     "name": "Thomas Tran",
-    "current_team": "MonGods",
+    "current_team": "Japanese Break Fast",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -5057,8 +5057,8 @@
     "total_matches": 56,
     "experience_level": "experienced",
     "team_history": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -5160,7 +5160,7 @@
   },
   "Brian Ge": {
     "name": "Brian Ge",
-    "current_team": "MonGods",
+    "current_team": "Japanese Break Fast",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -5172,8 +5172,8 @@
     "total_matches": 102,
     "experience_level": "experienced",
     "team_history": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -5199,7 +5199,7 @@
   },
   "Arpan Patel": {
     "name": "Arpan Patel",
-    "current_team": "Fleetwood Rack",
+    "current_team": "Shanking Redemptions",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -5211,8 +5211,8 @@
     "total_matches": 219,
     "experience_level": "experienced",
     "team_history": [
-      "Shanking Redemptions",
-      "Fleetwood Rack"
+      "Fleetwood Rack",
+      "Shanking Redemptions"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -5276,7 +5276,7 @@
   },
   "Sonia Pandya": {
     "name": "Sonia Pandya",
-    "current_team": "Fleetwood Rack",
+    "current_team": "Shanking Redemptions",
     "current_handicap": 2,
     "handicap_trend": "decreasing",
     "handicap_changed_recently": false,
@@ -5288,8 +5288,8 @@
     "total_matches": 66,
     "experience_level": "experienced",
     "team_history": [
-      "Shanking Redemptions",
-      "Fleetwood Rack"
+      "Fleetwood Rack",
+      "Shanking Redemptions"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -5315,7 +5315,7 @@
   },
   "Erik Ljungberg": {
     "name": "Erik Ljungberg",
-    "current_team": "Fleetwood Rack",
+    "current_team": "Shanking Redemptions",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -5327,8 +5327,8 @@
     "total_matches": 233,
     "experience_level": "experienced",
     "team_history": [
-      "Shanking Redemptions",
-      "Fleetwood Rack"
+      "Fleetwood Rack",
+      "Shanking Redemptions"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -5430,7 +5430,7 @@
   },
   "Ted Yoo": {
     "name": "Ted Yoo",
-    "current_team": "MonGods",
+    "current_team": "Japanese Break Fast",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -5442,8 +5442,8 @@
     "total_matches": 107,
     "experience_level": "experienced",
     "team_history": [
-      "Japanese Break Fast",
-      "MonGods"
+      "MonGods",
+      "Japanese Break Fast"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -6268,7 +6268,7 @@
   },
   "Chris Green": {
     "name": "Chris Green",
-    "current_team": "Lafayette St.",
+    "current_team": "Instinct Void",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -6280,8 +6280,8 @@
     "total_matches": 137,
     "experience_level": "experienced",
     "team_history": [
-      "Instinct Void",
-      "Lafayette St."
+      "Lafayette St.",
+      "Instinct Void"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -6459,20 +6459,20 @@
   },
   "Jason Dumond": {
     "name": "Jason Dumond",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 80.0,
-    "career_win_rate": 0.5294117647058824,
-    "elo_rating": 1831.764705882353,
+    "career_win_rate": 0.5257731958762887,
+    "elo_rating": 1702.3092783505156,
     "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 187,
+    "total_matches": 194,
     "experience_level": "experienced",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -6489,8 +6489,8 @@
       },
       "vs_lower": {
         "wins": 24,
-        "total": 54,
-        "win_rate": 0.4444444444444444,
+        "total": 58,
+        "win_rate": 0.41379310344827586,
         "unique_opponents": 21
       }
     },
@@ -6510,8 +6510,8 @@
     "total_matches": 81,
     "experience_level": "experienced",
     "team_history": [
-      "Because 7 8 9",
       "Shooting Willy Nilly",
+      "Because 7 8 9",
       "\"Because 7 8 9\""
     ],
     "handicap_performance": {
@@ -6550,8 +6550,8 @@
     "total_matches": 135,
     "experience_level": "experienced",
     "team_history": [
-      "Because 7 8 9",
       "Shooting Willy Nilly",
+      "Because 7 8 9",
       "\"Because 7 8 9\""
     ],
     "handicap_performance": {
@@ -6582,16 +6582,16 @@
     "current_handicap": 5,
     "handicap_trend": "increasing",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 60.0,
-    "career_win_rate": 0.5222929936305732,
-    "elo_rating": 1572.9171974522294,
+    "recent_win_percentage": 40.0,
+    "career_win_rate": 0.5214723926380368,
+    "elo_rating": 1444.5889570552147,
     "rating_trend": "stable",
     "seasons_played": 3,
-    "total_matches": 157,
+    "total_matches": 163,
     "experience_level": "experienced",
     "team_history": [
-      "Because 7 8 9",
       "Shooting Willy Nilly",
+      "Because 7 8 9",
       "\"Because 7 8 9\""
     ],
     "handicap_performance": {
@@ -6603,9 +6603,9 @@
       },
       "vs_equal": {
         "wins": 16,
-        "total": 30,
-        "win_rate": 0.5333333333333333,
-        "unique_opponents": 12
+        "total": 34,
+        "win_rate": 0.47058823529411764,
+        "unique_opponents": 13
       },
       "vs_lower": {
         "wins": 10,
@@ -6614,7 +6614,7 @@
         "unique_opponents": 6
       }
     },
-    "recent_form": "good"
+    "recent_form": "average"
   },
   "Justin Tang": {
     "name": "Justin Tang",
@@ -6774,12 +6774,12 @@
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 80.0,
-    "career_win_rate": 0.5042016806722689,
-    "elo_rating": 1437.6806722689075,
-    "rating_trend": "improving",
+    "recent_win_percentage": 60.0,
+    "career_win_rate": 0.48031496062992124,
+    "elo_rating": 1300.1259842519685,
+    "rating_trend": "stable",
     "seasons_played": 3,
-    "total_matches": 119,
+    "total_matches": 127,
     "experience_level": "experienced",
     "team_history": [
       "Perfect Rack"
@@ -6787,8 +6787,8 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 10,
-        "total": 18,
-        "win_rate": 0.5555555555555556,
+        "total": 22,
+        "win_rate": 0.45454545454545453,
         "unique_opponents": 9
       },
       "vs_equal": {
@@ -6804,7 +6804,7 @@
         "unique_opponents": 11
       }
     },
-    "recent_form": "excellent"
+    "recent_form": "good"
   },
   "Michael Schneider": {
     "name": "Michael Schneider",
@@ -6850,22 +6850,22 @@
     "current_handicap": 6,
     "handicap_trend": "increasing",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 40.0,
-    "career_win_rate": 0.5555555555555556,
-    "elo_rating": 1586.2222222222222,
-    "rating_trend": "stable",
+    "recent_win_percentage": 60.0,
+    "career_win_rate": 0.5650557620817844,
+    "elo_rating": 1718.0223048327139,
+    "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 261,
+    "total_matches": 269,
     "experience_level": "experienced",
     "team_history": [
       "Perfect Rack"
     ],
     "handicap_performance": {
       "vs_higher": {
-        "wins": 22,
-        "total": 42,
-        "win_rate": 0.5238095238095238,
-        "unique_opponents": 12
+        "wins": 26,
+        "total": 46,
+        "win_rate": 0.5652173913043478,
+        "unique_opponents": 13
       },
       "vs_equal": {
         "wins": 12,
@@ -6880,7 +6880,7 @@
         "unique_opponents": 15
       }
     },
-    "recent_form": "average"
+    "recent_form": "good"
   },
   "Paul Berkman": {
     "name": "Paul Berkman",
@@ -6927,11 +6927,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 80.0,
-    "career_win_rate": 0.5139664804469274,
-    "elo_rating": 1569.5865921787708,
+    "career_win_rate": 0.5161290322580645,
+    "elo_rating": 1698.4516129032259,
     "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 179,
+    "total_matches": 186,
     "experience_level": "experienced",
     "team_history": [
       "Alpha Sheep"
@@ -6950,10 +6950,10 @@
         "unique_opponents": 9
       },
       "vs_lower": {
-        "wins": 14,
-        "total": 28,
-        "win_rate": 0.5,
-        "unique_opponents": 12
+        "wins": 18,
+        "total": 32,
+        "win_rate": 0.5625,
+        "unique_opponents": 13
       }
     },
     "recent_form": "excellent"
@@ -8480,7 +8480,7 @@
   },
   "Will Salmon": {
     "name": "Will Salmon",
-    "current_team": "Fleetwood Rack",
+    "current_team": "Shanking Redemptions",
     "current_handicap": 4,
     "handicap_trend": "decreasing",
     "handicap_changed_recently": true,
@@ -8492,8 +8492,8 @@
     "total_matches": 91,
     "experience_level": "experienced",
     "team_history": [
-      "Shanking Redemptions",
-      "Fleetwood Rack"
+      "Fleetwood Rack",
+      "Shanking Redemptions"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -8714,11 +8714,11 @@
     "handicap_trend": "decreasing",
     "handicap_changed_recently": false,
     "recent_win_percentage": 80.0,
-    "career_win_rate": 0.46706586826347307,
-    "elo_rating": 1870.8263473053892,
+    "career_win_rate": 0.47701149425287354,
+    "elo_rating": 2002.8045977011493,
     "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 167,
+    "total_matches": 174,
     "experience_level": "experienced",
     "team_history": [
       "Perfect Rack"
@@ -8731,10 +8731,10 @@
         "unique_opponents": 14
       },
       "vs_equal": {
-        "wins": 12,
-        "total": 20,
-        "win_rate": 0.6,
-        "unique_opponents": 8
+        "wins": 16,
+        "total": 24,
+        "win_rate": 0.6666666666666666,
+        "unique_opponents": 9
       },
       "vs_lower": {
         "wins": 4,
@@ -8785,7 +8785,7 @@
   },
   "Frank Gambino": {
     "name": "Frank Gambino",
-    "current_team": "Fleetwood Rack",
+    "current_team": "Shanking Redemptions",
     "current_handicap": 4,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -8797,8 +8797,8 @@
     "total_matches": 63,
     "experience_level": "experienced",
     "team_history": [
-      "Shanking Redemptions",
-      "Fleetwood Rack"
+      "Fleetwood Rack",
+      "Shanking Redemptions"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -8824,7 +8824,7 @@
   },
   "Jovanni Vega": {
     "name": "Jovanni Vega",
-    "current_team": "Off The Rail",
+    "current_team": "Rack Sabbath",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -8836,8 +8836,8 @@
     "total_matches": 160,
     "experience_level": "experienced",
     "team_history": [
-      "Rack Sabbath",
-      "Off The Rail"
+      "Off The Rail",
+      "Rack Sabbath"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -8939,7 +8939,7 @@
   },
   "Jaason Godoy": {
     "name": "Jaason Godoy",
-    "current_team": "Chalk Is Cheap",
+    "current_team": "Better Call Sean",
     "current_handicap": 5,
     "handicap_trend": "decreasing",
     "handicap_changed_recently": true,
@@ -8951,8 +8951,8 @@
     "total_matches": 93,
     "experience_level": "experienced",
     "team_history": [
-      "Better Call Sean",
-      "Chalk Is Cheap"
+      "Chalk Is Cheap",
+      "Better Call Sean"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -9332,8 +9332,8 @@
     "total_matches": 132,
     "experience_level": "experienced",
     "team_history": [
-      "Because 7 8 9",
       "Shooting Willy Nilly",
+      "Because 7 8 9",
       "\"Because 7 8 9\""
     ],
     "handicap_performance": {
@@ -9411,8 +9411,8 @@
     "total_matches": 69,
     "experience_level": "experienced",
     "team_history": [
-      "Because 7 8 9",
       "Shooting Willy Nilly",
+      "Because 7 8 9",
       "\"Because 7 8 9\""
     ],
     "handicap_performance": {
@@ -9439,7 +9439,7 @@
   },
   "Aldana Rodriguez": {
     "name": "Aldana Rodriguez",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 2,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -9451,8 +9451,8 @@
     "total_matches": 106,
     "experience_level": "experienced",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -9706,7 +9706,7 @@
   },
   "Chelsea Ireland": {
     "name": "Chelsea Ireland",
-    "current_team": "Fleetwood Rack",
+    "current_team": "Shanking Redemptions",
     "current_handicap": 4,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -9718,8 +9718,8 @@
     "total_matches": 6,
     "experience_level": "novice",
     "team_history": [
-      "Shanking Redemptions",
-      "Fleetwood Rack"
+      "Fleetwood Rack",
+      "Shanking Redemptions"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -9788,11 +9788,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 40.0,
-    "career_win_rate": 0.5387205387205387,
-    "elo_rating": 1899.4882154882155,
-    "rating_trend": "stable",
+    "career_win_rate": 0.5357142857142857,
+    "elo_rating": 1770.2857142857142,
+    "rating_trend": "declining",
     "seasons_played": 3,
-    "total_matches": 297,
+    "total_matches": 308,
     "experience_level": "experienced",
     "team_history": [
       "Shotskis"
@@ -9812,9 +9812,9 @@
       },
       "vs_lower": {
         "wins": 36,
-        "total": 58,
-        "win_rate": 0.6206896551724138,
-        "unique_opponents": 21
+        "total": 62,
+        "win_rate": 0.5806451612903226,
+        "unique_opponents": 22
       }
     },
     "recent_form": "average"
@@ -10586,22 +10586,22 @@
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 60.0,
-    "career_win_rate": 0.47878787878787876,
-    "elo_rating": 1299.5151515151515,
-    "rating_trend": "stable",
+    "recent_win_percentage": 70.0,
+    "career_win_rate": 0.4942528735632184,
+    "elo_rating": 1433.7011494252874,
+    "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 165,
+    "total_matches": 174,
     "experience_level": "experienced",
     "team_history": [
       "Shotskis"
     ],
     "handicap_performance": {
       "vs_higher": {
-        "wins": 18,
-        "total": 32,
-        "win_rate": 0.5625,
-        "unique_opponents": 11
+        "wins": 22,
+        "total": 36,
+        "win_rate": 0.6111111111111112,
+        "unique_opponents": 12
       },
       "vs_equal": {
         "wins": 12,
@@ -10616,7 +10616,7 @@
         "unique_opponents": 11
       }
     },
-    "recent_form": "good"
+    "recent_form": "excellent"
   },
   "Sara Brie": {
     "name": "Sara Brie",
@@ -11152,7 +11152,7 @@
   },
   "James Killen": {
     "name": "James Killen",
-    "current_team": "Rackless Behavior",
+    "current_team": "MYOB",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11164,8 +11164,8 @@
     "total_matches": 78,
     "experience_level": "experienced",
     "team_history": [
-      "MYOB",
-      "Rackless Behavior"
+      "Rackless Behavior",
+      "MYOB"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11229,7 +11229,7 @@
   },
   "Allison LaFleur": {
     "name": "Allison LaFleur",
-    "current_team": "Rackless Behavior",
+    "current_team": "MYOB",
     "current_handicap": 7,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11241,8 +11241,8 @@
     "total_matches": 110,
     "experience_level": "experienced",
     "team_history": [
-      "MYOB",
-      "Rackless Behavior"
+      "Rackless Behavior",
+      "MYOB"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11268,7 +11268,7 @@
   },
   "Kimberly Fontanilla": {
     "name": "Kimberly Fontanilla",
-    "current_team": "Rackless Behavior",
+    "current_team": "MYOB",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11280,8 +11280,8 @@
     "total_matches": 115,
     "experience_level": "experienced",
     "team_history": [
-      "MYOB",
-      "Rackless Behavior"
+      "Rackless Behavior",
+      "MYOB"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11538,7 +11538,7 @@
   },
   "Matt Moses": {
     "name": "Matt Moses",
-    "current_team": "Rackless Behavior",
+    "current_team": "MYOB",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11550,8 +11550,8 @@
     "total_matches": 88,
     "experience_level": "experienced",
     "team_history": [
-      "MYOB",
-      "Rackless Behavior"
+      "Rackless Behavior",
+      "MYOB"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11577,7 +11577,7 @@
   },
   "Inessa Gelman": {
     "name": "Inessa Gelman",
-    "current_team": "Rackless Behavior",
+    "current_team": "MYOB",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -11589,8 +11589,8 @@
     "total_matches": 109,
     "experience_level": "experienced",
     "team_history": [
-      "MYOB",
-      "Rackless Behavior"
+      "Rackless Behavior",
+      "MYOB"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -11734,21 +11734,21 @@
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 60.0,
-    "career_win_rate": 0.5301204819277109,
-    "elo_rating": 1832.0481927710844,
+    "recent_win_percentage": 80.0,
+    "career_win_rate": 0.5333333333333333,
+    "elo_rating": 1961.3333333333333,
     "rating_trend": "improving",
     "seasons_played": 3,
-    "total_matches": 83,
+    "total_matches": 90,
     "experience_level": "experienced",
     "team_history": [
       "Perfect Rack"
     ],
     "handicap_performance": {
       "vs_higher": {
-        "wins": 10,
-        "total": 18,
-        "win_rate": 0.5555555555555556,
+        "wins": 14,
+        "total": 22,
+        "win_rate": 0.6363636363636364,
         "unique_opponents": 7
       },
       "vs_equal": {
@@ -11764,7 +11764,7 @@
         "unique_opponents": 4
       }
     },
-    "recent_form": "good"
+    "recent_form": "excellent"
   },
   "Jeff Diers": {
     "name": "Jeff Diers",
@@ -12187,7 +12187,7 @@
   },
   "Michelle Bayat": {
     "name": "Michelle Bayat",
-    "current_team": "Rackless Behavior",
+    "current_team": "MYOB",
     "current_handicap": 4,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -12199,8 +12199,8 @@
     "total_matches": 77,
     "experience_level": "experienced",
     "team_history": [
-      "MYOB",
-      "Rackless Behavior"
+      "Rackless Behavior",
+      "MYOB"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -12810,8 +12810,8 @@
     "total_matches": 48,
     "experience_level": "experienced",
     "team_history": [
-      "Because 7 8 9",
       "Shooting Willy Nilly",
+      "Because 7 8 9",
       "\"Because 7 8 9\""
     ],
     "handicap_performance": {
@@ -13378,11 +13378,11 @@
     "handicap_trend": "decreasing",
     "handicap_changed_recently": true,
     "recent_win_percentage": 60.0,
-    "career_win_rate": 0.5511811023622047,
-    "elo_rating": 1584.4724409448818,
-    "rating_trend": "improving",
+    "career_win_rate": 0.539568345323741,
+    "elo_rating": 1451.8273381294964,
+    "rating_trend": "stable",
     "seasons_played": 2,
-    "total_matches": 127,
+    "total_matches": 139,
     "experience_level": "experienced",
     "team_history": [
       "Cue d'etat",
@@ -13391,9 +13391,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 12,
-        "total": 24,
-        "win_rate": 0.5,
-        "unique_opponents": 9
+        "total": 28,
+        "win_rate": 0.42857142857142855,
+        "unique_opponents": 10
       },
       "vs_equal": {
         "wins": 8,
@@ -14363,20 +14363,20 @@
   },
   "Kat Pearl": {
     "name": "Kat Pearl",
-    "current_team": "I NEED A SHOT!",
+    "current_team": "Ball Busters",
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 60.0,
-    "career_win_rate": 0.6058394160583942,
-    "elo_rating": 2374.3357664233577,
-    "rating_trend": "improving",
+    "recent_win_percentage": 50.0,
+    "career_win_rate": 0.5902777777777778,
+    "elo_rating": 2240.1111111111113,
+    "rating_trend": "stable",
     "seasons_played": 2,
-    "total_matches": 137,
+    "total_matches": 144,
     "experience_level": "experienced",
     "team_history": [
-      "Ball Busters",
-      "I NEED A SHOT!"
+      "I NEED A SHOT!",
+      "Ball Busters"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -14387,9 +14387,9 @@
       },
       "vs_equal": {
         "wins": 24,
-        "total": 32,
-        "win_rate": 0.75,
-        "unique_opponents": 13
+        "total": 36,
+        "win_rate": 0.6666666666666666,
+        "unique_opponents": 14
       },
       "vs_lower": {
         "wins": 18,
@@ -14398,7 +14398,7 @@
         "unique_opponents": 11
       }
     },
-    "recent_form": "good"
+    "recent_form": "average"
   },
   "Mac Keefe": {
     "name": "Mac Keefe",
@@ -14444,12 +14444,12 @@
     "current_handicap": 5,
     "handicap_trend": "increasing",
     "handicap_changed_recently": true,
-    "recent_win_percentage": 100.0,
-    "career_win_rate": 0.475,
-    "elo_rating": 2258.0,
+    "recent_win_percentage": 80.0,
+    "career_win_rate": 0.45555555555555555,
+    "elo_rating": 2122.222222222222,
     "rating_trend": "improving",
     "seasons_played": 2,
-    "total_matches": 80,
+    "total_matches": 90,
     "experience_level": "experienced",
     "team_history": [
       "Chalk Is Cheap"
@@ -14457,9 +14457,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 16,
-        "total": 18,
-        "win_rate": 0.8888888888888888,
-        "unique_opponents": 7
+        "total": 22,
+        "win_rate": 0.7272727272727273,
+        "unique_opponents": 8
       },
       "vs_equal": {
         "wins": 14,
@@ -14554,27 +14554,27 @@
   },
   "Nicole Hall": {
     "name": "Nicole Hall",
-    "current_team": "Off The Rail",
+    "current_team": "Rack Sabbath",
     "current_handicap": 4,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 20.0,
-    "career_win_rate": 0.42391304347826086,
-    "elo_rating": 637.5652173913043,
+    "career_win_rate": 0.41818181818181815,
+    "elo_rating": 635.2727272727273,
     "rating_trend": "declining",
     "seasons_played": 2,
-    "total_matches": 92,
+    "total_matches": 110,
     "experience_level": "experienced",
     "team_history": [
-      "Rack Sabbath",
-      "Off The Rail"
+      "Off The Rail",
+      "Rack Sabbath"
     ],
     "handicap_performance": {
       "vs_higher": {
-        "wins": 6,
-        "total": 28,
-        "win_rate": 0.21428571428571427,
-        "unique_opponents": 12
+        "wins": 10,
+        "total": 36,
+        "win_rate": 0.2777777777777778,
+        "unique_opponents": 14
       },
       "vs_equal": {
         "wins": 8,
@@ -14789,11 +14789,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 20.0,
-    "career_win_rate": 0.3357664233576642,
-    "elo_rating": 794.3065693430658,
+    "career_win_rate": 0.3380281690140845,
+    "elo_rating": 667.2112676056338,
     "rating_trend": "declining",
     "seasons_played": 2,
-    "total_matches": 137,
+    "total_matches": 142,
     "experience_level": "experienced",
     "team_history": [
       "Shooting Willy Nilly",
@@ -14808,8 +14808,8 @@
       },
       "vs_equal": {
         "wins": 8,
-        "total": 26,
-        "win_rate": 0.3076923076923077,
+        "total": 30,
+        "win_rate": 0.26666666666666666,
         "unique_opponents": 9
       },
       "vs_lower": {
@@ -15321,12 +15321,12 @@
     "current_handicap": 7,
     "handicap_trend": "increasing",
     "handicap_changed_recently": true,
-    "recent_win_percentage": 40.0,
-    "career_win_rate": 0.5206611570247934,
-    "elo_rating": 1700.2644628099174,
+    "recent_win_percentage": 60.0,
+    "career_win_rate": 0.5179856115107914,
+    "elo_rating": 1699.1942446043165,
     "rating_trend": "stable",
     "seasons_played": 2,
-    "total_matches": 121,
+    "total_matches": 139,
     "experience_level": "experienced",
     "team_history": [
       "No Safeties"
@@ -15345,17 +15345,17 @@
         "unique_opponents": 6
       },
       "vs_lower": {
-        "wins": 22,
-        "total": 36,
-        "win_rate": 0.6111111111111112,
-        "unique_opponents": 11
+        "wins": 26,
+        "total": 44,
+        "win_rate": 0.5909090909090909,
+        "unique_opponents": 13
       }
     },
-    "recent_form": "average"
+    "recent_form": "good"
   },
   "John Hazelwood": {
     "name": "John Hazelwood",
-    "current_team": "Fleetwood Rack",
+    "current_team": "Shanking Redemptions",
     "current_handicap": 3,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -15367,8 +15367,8 @@
     "total_matches": 80,
     "experience_level": "experienced",
     "team_history": [
-      "Shanking Redemptions",
-      "Fleetwood Rack"
+      "Fleetwood Rack",
+      "Shanking Redemptions"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -15550,12 +15550,12 @@
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 80.0,
-    "career_win_rate": 0.5660377358490566,
-    "elo_rating": 1718.4150943396226,
-    "rating_trend": "improving",
+    "recent_win_percentage": 60.0,
+    "career_win_rate": 0.5409836065573771,
+    "elo_rating": 1580.393442622951,
+    "rating_trend": "stable",
     "seasons_played": 1,
-    "total_matches": 53,
+    "total_matches": 61,
     "experience_level": "experienced",
     "team_history": [
       "Cue d'etat",
@@ -15576,12 +15576,12 @@
       },
       "vs_lower": {
         "wins": 6,
-        "total": 20,
-        "win_rate": 0.3,
-        "unique_opponents": 6
+        "total": 24,
+        "win_rate": 0.25,
+        "unique_opponents": 7
       }
     },
-    "recent_form": "excellent"
+    "recent_form": "good"
   },
   "Abder Mihoubi": {
     "name": "Abder Mihoubi",
@@ -16269,7 +16269,7 @@
   },
   "Shihab Chowdhury": {
     "name": "Shihab Chowdhury",
-    "current_team": "Off The Rail",
+    "current_team": "Rack Sabbath",
     "current_handicap": null,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -16281,8 +16281,8 @@
     "total_matches": 20,
     "experience_level": "intermediate",
     "team_history": [
-      "Rack Sabbath",
-      "Off The Rail"
+      "Off The Rail",
+      "Rack Sabbath"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -16313,11 +16313,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 80.0,
-    "career_win_rate": 0.6376811594202898,
-    "elo_rating": 2771.072463768116,
+    "career_win_rate": 0.618421052631579,
+    "elo_rating": 2635.3684210526317,
     "rating_trend": "improving",
     "seasons_played": 1,
-    "total_matches": 69,
+    "total_matches": 76,
     "experience_level": "experienced",
     "team_history": [
       "Shots!!!!"
@@ -16325,9 +16325,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 26,
-        "total": 26,
-        "win_rate": 1.0,
-        "unique_opponents": 9
+        "total": 30,
+        "win_rate": 0.8666666666666667,
+        "unique_opponents": 10
       },
       "vs_equal": {
         "wins": 20,
@@ -16692,12 +16692,12 @@
     "current_handicap": 4,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 40.0,
-    "career_win_rate": 0.391304347826087,
-    "elo_rating": 1392.5217391304348,
+    "recent_win_percentage": 20.0,
+    "career_win_rate": 0.36666666666666664,
+    "elo_rating": 1254.6666666666667,
     "rating_trend": "declining",
     "seasons_played": 1,
-    "total_matches": 23,
+    "total_matches": 30,
     "experience_level": "intermediate",
     "team_history": [
       "Shotskis"
@@ -16711,9 +16711,9 @@
       },
       "vs_equal": {
         "wins": 4,
-        "total": 12,
-        "win_rate": 0.3333333333333333,
-        "unique_opponents": 4
+        "total": 16,
+        "win_rate": 0.25,
+        "unique_opponents": 5
       },
       "vs_lower": {
         "wins": 0,
@@ -16722,7 +16722,7 @@
         "unique_opponents": 0
       }
     },
-    "recent_form": "average"
+    "recent_form": "poor"
   },
   "Terresa Jackson": {
     "name": "Terresa Jackson",
@@ -16802,27 +16802,27 @@
   },
   "Andrew Concolino": {
     "name": "Andrew Concolino",
-    "current_team": "Off The Rail",
+    "current_team": "Rack Sabbath",
     "current_handicap": 3,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 20.0,
-    "career_win_rate": 0.4576271186440678,
-    "elo_rating": 715.050847457627,
+    "career_win_rate": 0.4788732394366197,
+    "elo_rating": 595.5492957746478,
     "rating_trend": "declining",
     "seasons_played": 1,
-    "total_matches": 59,
+    "total_matches": 71,
     "experience_level": "experienced",
     "team_history": [
-      "Rack Sabbath",
-      "Off The Rail"
+      "Off The Rail",
+      "Rack Sabbath"
     ],
     "handicap_performance": {
       "vs_higher": {
         "wins": 16,
-        "total": 58,
-        "win_rate": 0.27586206896551724,
-        "unique_opponents": 20
+        "total": 62,
+        "win_rate": 0.25806451612903225,
+        "unique_opponents": 21
       },
       "vs_equal": {
         "wins": 0,
@@ -17111,22 +17111,22 @@
     "current_handicap": 4,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 30.0,
-    "career_win_rate": 0.3620689655172414,
-    "elo_rating": 932.8275862068965,
-    "rating_trend": "declining",
+    "recent_win_percentage": 40.0,
+    "career_win_rate": 0.3939393939393939,
+    "elo_rating": 1073.5757575757575,
+    "rating_trend": "stable",
     "seasons_played": 1,
-    "total_matches": 58,
+    "total_matches": 66,
     "experience_level": "experienced",
     "team_history": [
       "Shooting Willy Nilly"
     ],
     "handicap_performance": {
       "vs_higher": {
-        "wins": 12,
-        "total": 28,
-        "win_rate": 0.42857142857142855,
-        "unique_opponents": 8
+        "wins": 16,
+        "total": 32,
+        "win_rate": 0.5,
+        "unique_opponents": 9
       },
       "vs_equal": {
         "wins": 2,
@@ -17141,7 +17141,7 @@
         "unique_opponents": 2
       }
     },
-    "recent_form": "poor"
+    "recent_form": "average"
   },
   "Dylan Hsiung": {
     "name": "Dylan Hsiung",
@@ -17225,12 +17225,12 @@
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 60.0,
-    "career_win_rate": 0.6271186440677966,
-    "elo_rating": 1678.8474576271187,
-    "rating_trend": "stable",
+    "recent_win_percentage": 20.0,
+    "career_win_rate": 0.5769230769230769,
+    "elo_rating": 1402.7692307692307,
+    "rating_trend": "declining",
     "seasons_played": 1,
-    "total_matches": 59,
+    "total_matches": 78,
     "experience_level": "experienced",
     "team_history": [
       "Alpha Sheep"
@@ -17238,9 +17238,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 10,
-        "total": 14,
-        "win_rate": 0.7142857142857143,
-        "unique_opponents": 5
+        "total": 18,
+        "win_rate": 0.5555555555555556,
+        "unique_opponents": 6
       },
       "vs_equal": {
         "wins": 4,
@@ -17250,12 +17250,12 @@
       },
       "vs_lower": {
         "wins": 4,
-        "total": 10,
-        "win_rate": 0.4,
-        "unique_opponents": 4
+        "total": 14,
+        "win_rate": 0.2857142857142857,
+        "unique_opponents": 5
       }
     },
-    "recent_form": "good"
+    "recent_form": "poor"
   },
   "Kim McAdams": {
     "name": "Kim McAdams",
@@ -17529,12 +17529,12 @@
     "current_handicap": 5,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 60.0,
-    "career_win_rate": 0.6282051282051282,
-    "elo_rating": 2319.2820512820513,
-    "rating_trend": "improving",
+    "recent_win_percentage": 40.0,
+    "career_win_rate": 0.5714285714285714,
+    "elo_rating": 2040.5714285714284,
+    "rating_trend": "declining",
     "seasons_played": 1,
-    "total_matches": 78,
+    "total_matches": 98,
     "experience_level": "experienced",
     "team_history": [
       "Rack Sabbath"
@@ -17542,9 +17542,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 16,
-        "total": 20,
-        "win_rate": 0.8,
-        "unique_opponents": 7
+        "total": 28,
+        "win_rate": 0.5714285714285714,
+        "unique_opponents": 9
       },
       "vs_equal": {
         "wins": 18,
@@ -17559,7 +17559,7 @@
         "unique_opponents": 2
       }
     },
-    "recent_form": "good"
+    "recent_form": "average"
   },
   "Vivek Aggarwal": {
     "name": "Vivek Aggarwal",
@@ -18019,7 +18019,7 @@
   },
   "Frank Fico": {
     "name": "Frank Fico",
-    "current_team": "Rackless Behavior",
+    "current_team": "MYOB",
     "current_handicap": 6,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
@@ -18031,8 +18031,8 @@
     "total_matches": 66,
     "experience_level": "experienced",
     "team_history": [
-      "MYOB",
-      "Rackless Behavior"
+      "Rackless Behavior",
+      "MYOB"
     ],
     "handicap_performance": {
       "vs_higher": {
@@ -18284,6 +18284,44 @@
     },
     "recent_form": "excellent"
   },
+  "Jay Khan": {
+    "name": "Jay Khan",
+    "current_team": "Shooting Willy Nilly",
+    "current_handicap": 6,
+    "handicap_trend": "stable",
+    "handicap_changed_recently": false,
+    "recent_win_percentage": 80.0,
+    "career_win_rate": 0.635593220338983,
+    "elo_rating": 2706.237288135593,
+    "rating_trend": "improving",
+    "seasons_played": 1,
+    "total_matches": 118,
+    "experience_level": "experienced",
+    "team_history": [
+      "Shooting Willy Nilly"
+    ],
+    "handicap_performance": {
+      "vs_higher": {
+        "wins": 4,
+        "total": 4,
+        "win_rate": 1.0,
+        "unique_opponents": 1
+      },
+      "vs_equal": {
+        "wins": 16,
+        "total": 20,
+        "win_rate": 0.8,
+        "unique_opponents": 5
+      },
+      "vs_lower": {
+        "wins": 24,
+        "total": 28,
+        "win_rate": 0.8571428571428571,
+        "unique_opponents": 7
+      }
+    },
+    "recent_form": "excellent"
+  },
   "Ioannis Vernezos": {
     "name": "Ioannis Vernezos",
     "current_team": "Hardly Potter",
@@ -18519,21 +18557,21 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 80.0,
-    "career_win_rate": 0.5666666666666667,
-    "elo_rating": 2038.6666666666667,
+    "career_win_rate": 0.5671641791044776,
+    "elo_rating": 2166.865671641791,
     "rating_trend": "improving",
     "seasons_played": 1,
-    "total_matches": 60,
+    "total_matches": 67,
     "experience_level": "experienced",
     "team_history": [
       "Shots!!!!"
     ],
     "handicap_performance": {
       "vs_higher": {
-        "wins": 16,
-        "total": 24,
-        "win_rate": 0.6666666666666666,
-        "unique_opponents": 6
+        "wins": 20,
+        "total": 28,
+        "win_rate": 0.7142857142857143,
+        "unique_opponents": 7
       },
       "vs_equal": {
         "wins": 4,
@@ -18937,11 +18975,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 60.0,
-    "career_win_rate": 0.484375,
-    "elo_rating": 1493.75,
+    "career_win_rate": 0.5135135135135135,
+    "elo_rating": 1633.4054054054054,
     "rating_trend": "stable",
     "seasons_played": 1,
-    "total_matches": 64,
+    "total_matches": 74,
     "experience_level": "experienced",
     "team_history": [
       "Rack Sabbath"
@@ -18960,10 +18998,10 @@
         "unique_opponents": 1
       },
       "vs_lower": {
-        "wins": 4,
-        "total": 16,
-        "win_rate": 0.25,
-        "unique_opponents": 4
+        "wins": 8,
+        "total": 20,
+        "win_rate": 0.4,
+        "unique_opponents": 5
       }
     },
     "recent_form": "good"
@@ -18975,11 +19013,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 60.0,
-    "career_win_rate": 0.5185185185185185,
-    "elo_rating": 1763.4074074074074,
-    "rating_trend": "improving",
+    "career_win_rate": 0.45454545454545453,
+    "elo_rating": 1609.8181818181818,
+    "rating_trend": "stable",
     "seasons_played": 1,
-    "total_matches": 27,
+    "total_matches": 33,
     "experience_level": "intermediate",
     "team_history": [
       "Rack Sabbath"
@@ -18987,9 +19025,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 8,
-        "total": 8,
-        "win_rate": 1.0,
-        "unique_opponents": 2
+        "total": 12,
+        "win_rate": 0.6666666666666666,
+        "unique_opponents": 3
       },
       "vs_equal": {
         "wins": 4,
@@ -19126,12 +19164,12 @@
     "current_handicap": 4,
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
-    "recent_win_percentage": 40.0,
-    "career_win_rate": 0.43333333333333335,
-    "elo_rating": 1473.3333333333333,
+    "recent_win_percentage": 60.0,
+    "career_win_rate": 0.4864864864864865,
+    "elo_rating": 1622.5945945945946,
     "rating_trend": "stable",
     "seasons_played": 1,
-    "total_matches": 30,
+    "total_matches": 37,
     "experience_level": "intermediate",
     "team_history": [
       "No Safeties"
@@ -19144,10 +19182,10 @@
         "unique_opponents": 1
       },
       "vs_equal": {
-        "wins": 8,
-        "total": 8,
+        "wins": 12,
+        "total": 12,
         "win_rate": 1.0,
-        "unique_opponents": 2
+        "unique_opponents": 3
       },
       "vs_lower": {
         "wins": 0,
@@ -19156,7 +19194,7 @@
         "unique_opponents": 1
       }
     },
-    "recent_form": "average"
+    "recent_form": "good"
   },
   "Brian Fowler": {
     "name": "Brian Fowler",
@@ -19234,44 +19272,6 @@
     },
     "recent_form": "poor"
   },
-  "Jay Khan": {
-    "name": "Jay Khan",
-    "current_team": "Shooting Willy Nilly",
-    "current_handicap": 6,
-    "handicap_trend": "stable",
-    "handicap_changed_recently": false,
-    "recent_win_percentage": 80.0,
-    "career_win_rate": 0.6415094339622641,
-    "elo_rating": 2580.603773584906,
-    "rating_trend": "improving",
-    "seasons_played": 1,
-    "total_matches": 106,
-    "experience_level": "experienced",
-    "team_history": [
-      "Shooting Willy Nilly"
-    ],
-    "handicap_performance": {
-      "vs_higher": {
-        "wins": 4,
-        "total": 4,
-        "win_rate": 1.0,
-        "unique_opponents": 1
-      },
-      "vs_equal": {
-        "wins": 16,
-        "total": 20,
-        "win_rate": 0.8,
-        "unique_opponents": 5
-      },
-      "vs_lower": {
-        "wins": 20,
-        "total": 24,
-        "win_rate": 0.8333333333333334,
-        "unique_opponents": 6
-      }
-    },
-    "recent_form": "excellent"
-  },
   "Henry Fontaine": {
     "name": "Henry Fontaine",
     "current_team": "Shotskis",
@@ -19279,11 +19279,11 @@
     "handicap_trend": "stable",
     "handicap_changed_recently": false,
     "recent_win_percentage": 40.0,
-    "career_win_rate": 0.5,
-    "elo_rating": 1372,
+    "career_win_rate": 0.47297297297297297,
+    "elo_rating": 1233.1891891891892,
     "rating_trend": "stable",
     "seasons_played": 1,
-    "total_matches": 64,
+    "total_matches": 74,
     "experience_level": "experienced",
     "team_history": [
       "Shotskis"
@@ -19291,9 +19291,9 @@
     "handicap_performance": {
       "vs_higher": {
         "wins": 4,
-        "total": 8,
-        "win_rate": 0.5,
-        "unique_opponents": 2
+        "total": 12,
+        "win_rate": 0.3333333333333333,
+        "unique_opponents": 3
       },
       "vs_equal": {
         "wins": 8,
