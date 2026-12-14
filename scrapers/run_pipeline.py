@@ -4,6 +4,7 @@ Master script to run both scrapers and then combine data.
 Enhanced for better new season handling with correct paths.
 """
 import os
+import sys
 import subprocess
 import time
 import json
@@ -154,74 +155,18 @@ def main():
     print(f"  Has archives: {data_status['has_archives']}")
     print(f"  Has combined data: {data_status['has_combined']}")
     
-    # Check if AUTH_COOKIE is set
-    if not os.environ.get('AUTH_COOKIE'):
-        print("\n⚠️  WARNING: AUTH_COOKIE environment variable is not set.")
-        print("   Match data collection will be limited.")
-        print("   Player stats collection should still work.")
-    
     # Create data directories if they don't exist
     os.makedirs("public/data", exist_ok=True)
     os.makedirs("public/data/archives", exist_ok=True)
     os.makedirs("public/data/combined", exist_ok=True)
     
-    # Find script paths
-    player_stats_script = find_script_path("player_stats_scraper.py")
-    match_scraper_script = find_script_path("scraper.py")
-    
-    # Step 1: Run player stats scraper (always run this first for roster data)
+    # Steps 1 and 2: one scraper collects player stats and matches.
+    # A failure stops the pipeline so the GitHub Action shows as failed.
     print("\n" + "-" * 50)
-    print("STEP 1: Running player stats scraper")
-    print("-" * 50)
-    try:
-        result = subprocess.run(["python", player_stats_script], check=True, 
-                              capture_output=True, text=True, timeout=300)  # 5 minute timeout
-        print("Player stats scraper completed successfully.")
-        if result.stdout:
-            print("Output:", result.stdout[-200:])  # Last 200 chars
-    except subprocess.TimeoutExpired:
-        print("Player stats scraper timed out after 5 minutes")
-    except subprocess.CalledProcessError as e:
-        print(f"Error running player stats scraper: {e}")
-        if e.stdout:
-            print("STDOUT:", e.stdout[-200:])
-        if e.stderr:
-            print("STDERR:", e.stderr[-200:])
-        print("⚠️  Continuing without current player stats...")
-    except FileNotFoundError:
-        print(f"Could not find player stats scraper at: {player_stats_script}")
-        print("⚠️  Continuing without current player stats...")
-    
-    # Small delay between scrapers
-    time.sleep(2)
-    
-    # Step 2: Run match data scraper
-    print("\n" + "-" * 50)
-    print("STEP 2: Running match data scraper")
-    print("-" * 50)
-    if new_season and data_status['current_matches_count'] == 0:
-        print("🆕 New season with no match data - this is expected")
-        print("   Scraper will attempt to collect any available early season matches")
-    
-    try:
-        result = subprocess.run(["python", match_scraper_script], check=True,
-                              capture_output=True, text=True, timeout=600)  # 10 minute timeout
-        print("Match data scraper completed successfully.")
-        if result.stdout:
-            print("Output:", result.stdout[-300:])  # Last 300 chars
-    except subprocess.TimeoutExpired:
-        print("Match data scraper timed out after 10 minutes")
-    except subprocess.CalledProcessError as e:
-        print(f"Error running match data scraper: {e}")
-        if e.stdout:
-            print("STDOUT:", e.stdout[-200:])
-        if e.stderr:
-            print("STDERR:", e.stderr[-200:])
-        print("⚠️  Continuing without current match data...")
-    except FileNotFoundError:
-        print(f"Could not find match scraper at: {match_scraper_script}")
-        print("⚠️  Continuing without current match data...")
-    
+    print("STEPS 1-2: Running scraper")
+    print("-" * 50, flush=True)
+    subprocess.run([sys.executable, find_script_path("scraper.py")], check=True, timeout=1800)
+
     # Step 3: Run data combiner (crucial for new seasons)
     print("\n" + "-" * 50)
     print("STEP 3: Running data combiner")
@@ -237,7 +182,6 @@ def main():
     
     try:
         # Try to import and run the season combiner directly
-        import sys
         sys.path.append('.')  # Add current directory to path
         sys.path.append('./scrapers')  # Add scrapers directory to path
         
