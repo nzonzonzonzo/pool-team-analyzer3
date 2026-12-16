@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { formatName } from '../../../utils/formatters';
 import AvailabilityToggle from '../../shared/AvailabilityToggle';
+import { loadArchivedSeasons, dateToTime } from '../../../utils/seasonArchive';
 
 const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllTime, setShowAllTime }) => {
   const [selectedTeam, setSelectedTeam] = useState(preSelectedTeam || '');
@@ -101,71 +102,32 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
     loadMatchResults();
   }, []);
 
-  // Load all historical match data when component mounts
+  // Load every archived season, plus the current one, when the component mounts
   useEffect(() => {
+    let cancelled = false;
+
     const loadAllHistoricalMatches = async () => {
       try {
-        const basePath = process.env.PUBLIC_URL || '';
-        const allMatches = [];
-        
-        // List of known historical season files to try
-        const seasonFiles = [
-          'all_matches_spring_2024.json',
-          'all_matches_summer_2024.json', 
-          'all_matches_fall_2024.json',
-          'all_matches_spring_2025.json',
-          'all_matches_summer_2025.json'
-        ];
-        
-        // Try to load each season file
-        for (const seasonFile of seasonFiles) {
-          try {
-            const response = await fetch(`${basePath}/data/${seasonFile}`);
-            if (response.ok) {
-              const matches = await response.json();
-              console.log(`Loaded ${matches.length} matches from ${seasonFile}`);
-              allMatches.push(...matches);
-            }
-          } catch (error) {
-            console.log(`Could not load ${seasonFile}:`, error);
-          }
-        }
-        
-        // Also try archive directories
-        const archiveSeasons = [
-          'spring_2024',
-          'summer_2024',
-          'fall_2024',
-          'spring_2025'
-        ];
-        
-        for (const archiveSeason of archiveSeasons) {
-          try {
-            const response = await fetch(`${basePath}/data/archives/${archiveSeason}/all_matches_FINAL.json`);
-            if (response.ok) {
-              const matches = await response.json();
-              console.log(`Loaded ${matches.length} matches from archive ${archiveSeason}`);
-              allMatches.push(...matches);
-            }
-          } catch (error) {
-            console.log(`Could not load archive ${archiveSeason}:`, error);
-          }
-        }
-        
+        const seasons = await loadArchivedSeasons();
+        const allMatches = seasons.flatMap(season => season.matches);
+
         // Include current season matches
         if (currentSeasonData?.matches) {
-          allMatches.push(...currentSeasonData.matches);
+          allMatches.push(...currentSeasonData.matches.map(match => ({
+            ...match,
+            sortTime: dateToTime(match.date)
+          })));
         }
-        
-        console.log(`Total historical matches loaded: ${allMatches.length}`);
-        setAllHistoricalMatches(allMatches);
-        
+
+        console.log(`Total historical matches loaded: ${allMatches.length} from ${seasons.length} archived seasons`);
+        if (!cancelled) setAllHistoricalMatches(allMatches);
       } catch (error) {
         console.error('Error loading historical match data:', error);
       }
     };
 
     loadAllHistoricalMatches();
+    return () => { cancelled = true; };
   }, [currentSeasonData?.matches]);
 
   // Update selectedTeam when preSelectedTeam changes
@@ -177,7 +139,9 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
 
   useEffect(() => {
     const loadTeamHistory = (teamName) => {
-      const matchData = showAllTime ? allHistoricalMatches : (currentSeasonData?.matches || []);
+      const matchData = showAllTime
+        ? allHistoricalMatches
+        : (currentSeasonData?.matches || []).map(match => ({ ...match, sortTime: dateToTime(match.date) }));
       
       if (!matchData || matchData.length === 0) return;
       
@@ -192,7 +156,7 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
           const players = [match.homePlayer, match.awayPlayer].sort();
           const teams = [match.homeTeam, match.awayTeam].sort();
           const scores = [match.homeScore, match.awayScore].sort();
-          const matchId = `${match.date}-${players.join('-')}-${teams.join('-')}-${scores.join('-')}`;
+          const matchId = `${match.sortTime}-${match.date}-${players.join('-')}-${teams.join('-')}-${scores.join('-')}`;
           
           // Skip if we've already processed this match
           if (seenMatches.has(matchId)) {
@@ -208,6 +172,7 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
           
           uniqueMatches.push({
             date: match.date,
+            sortTime: match.sortTime,
             opponent,
             player: playerName,
             playerHCP: isHome ? match.homeHCP : match.awayHCP,
@@ -221,7 +186,7 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
         });
       
       // Sort by date (most recent first)
-      const sortedMatches = uniqueMatches.sort((a, b) => new Date(b.date) - new Date(a.date));
+      const sortedMatches = uniqueMatches.sort((a, b) => (b.sortTime || 0) - (a.sortTime || 0));
       setTeamHistory(sortedMatches);
     };
 
@@ -230,32 +195,23 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
     }
   }, [selectedTeam, currentSeasonData, showAllTime, allHistoricalMatches]);
 
-  const formatDateWithYear = (dateString) => {
-    // Handle different date formats that might exist in the data
-    try {
-      // If the date already includes a year, return as is
-      if (dateString.includes('2024') || dateString.includes('2025') || dateString.includes('2026')) {
-        return dateString;
-      }
-      
-      // Otherwise, assume current year or try to determine from context
-      // For now, we'll append the current year, but this could be enhanced
-      // to use the season data to determine the correct year
-      const currentYear = new Date().getFullYear();
-      return `${dateString}, ${currentYear}`;
-    } catch (error) {
-      return dateString; // Return original if formatting fails
+  const formatDateWithYear = (dateString, sortTime) => {
+    // Dates in the data have no year, so take it from the season when known
+    if (sortTime) {
+      return `${dateString}, ${new Date(sortTime).getFullYear()}`;
     }
+    return `${dateString}, ${new Date().getFullYear()}`;
   };
 
   const groupMatchesByDate = (matches) => {
     const grouped = {};
     
     matches.forEach(match => {
-      const key = `${match.date}-${match.opponent}`;
+      const key = `${match.sortTime}-${match.date}-${match.opponent}`;
       if (!grouped[key]) {
         grouped[key] = {
           date: match.date,
+          sortTime: match.sortTime,
           opponent: match.opponent,
           matches: []
         };
@@ -267,7 +223,7 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
     return Object.values(grouped).map(group => ({
       ...group,
       matches: group.matches.slice(0, 4) // Limit to 4 matches per date
-    })).sort((a, b) => new Date(b.date) - new Date(a.date));
+    })).sort((a, b) => (b.sortTime || 0) - (a.sortTime || 0));
   };
 
   const calculateTotals = (matches) => {
@@ -384,11 +340,11 @@ const TeamHistory = ({ currentSeasonData, allTimeData, preSelectedTeam, showAllT
       {selectedTeam && teamHistory.length > 0 && (
         <div className="-mx-4 md:mx-0" style={{paddingBottom:'20px', overflowY: 'auto', contain: 'layout'}}>
           <div>
-            {groupMatchesByDate(teamHistory).map(({ date, opponent, matches }) => (
+            {groupMatchesByDate(teamHistory).map(({ date, sortTime, opponent, matches }) => (
               <div key={`${date}-${opponent}`} className="border-neutral-200 overflow-hidden shadow" style={{paddingTop:'15px'}}>
                 <div className="bg-color px-2 mb-1">
                   <div className="text-neutral-800">
-                    {formatDateWithYear(date)} 
+                    {formatDateWithYear(date, sortTime)} 
                   </div>
                   <div className="font-semibold text-neutral-800 text-left md:text-right">
                     {opponent}

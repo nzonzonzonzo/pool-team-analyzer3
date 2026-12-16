@@ -113,6 +113,31 @@ def check_existing_data():
     
     return data_status
 
+def write_archive_index(archives_dir="public/data/archives"):
+    """List the archived seasons in archives/index.json, which the app reads."""
+    seasons = []
+    for name in sorted(os.listdir(archives_dir)):
+        folder = os.path.join(archives_dir, name)
+        match = name.split("_")
+        if not os.path.isdir(folder) or len(match) != 2 or not match[1].isdigit():
+            continue
+        has_matches = os.path.exists(os.path.join(folder, "all_matches_FINAL.json"))
+        has_stats = os.path.exists(os.path.join(folder, "player_stats_FINAL.json"))
+        if has_matches or has_stats:
+            seasons.append({
+                "key": name,
+                "name": match[0],
+                "year": int(match[1]),
+                "hasMatches": has_matches,
+                "hasStats": has_stats,
+            })
+    order = {"spring": 1, "summer": 2, "fall": 3}
+    seasons.sort(key=lambda x: (x["year"], order.get(x["name"], 0)))
+    with open(os.path.join(archives_dir, "index.json"), "w") as f:
+        json.dump(seasons, f, indent=2)
+    print(f"Archive index written: {len(seasons)} seasons")
+
+
 def find_script_path(script_name):
     """Find the correct path for a script file"""
     # Try different possible locations
@@ -166,6 +191,9 @@ def main():
     print("STEPS 1-2: Running scraper")
     print("-" * 50, flush=True)
     subprocess.run([sys.executable, find_script_path("scraper.py")], check=True, timeout=1800)
+
+    # Keep the app's list of archived seasons current, even if the combiner fails
+    write_archive_index()
 
     # Step 3: Run data combiner (crucial for new seasons)
     print("\n" + "-" * 50)

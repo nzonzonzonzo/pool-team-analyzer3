@@ -1,4 +1,5 @@
 import { formatName } from './formatters';
+import { loadArchivedSeasons } from './seasonArchive';
 
 /**
  * Load all data files needed for the application with proper historical integration
@@ -101,40 +102,22 @@ async function loadArchiveDataDirectly(basePath) {
     playerSummary: {}
   };
   
-  // Known archive directories to check
-  const archivePaths = [
-    'spring_2024',
-    'summer_2024', 
-    'fall_2024',
-    'spring_2025'
-  ];
-  
   const allHistoricalStats = [];
   
-  for (const archivePath of archivePaths) {
-    try {
-      console.log(`Checking archive: ${archivePath}`);
-      
-      const statsResponse = await fetch(`${basePath}/data/archives/${archivePath}/player_stats_FINAL.json`);
-      
-      if (statsResponse.ok) {
-        const stats = await statsResponse.json();
-        console.log(`✓ Loaded ${stats.length} player stats from ${archivePath}`);
-        
-        // Add season info to each stat
-        stats.forEach(stat => {
-          stat.archiveSeason = archivePath;
-          stat.seasonYear = archivePath.includes('2024') ? 2024 : 2025;
-          stat.seasonName = archivePath.split('_')[0];
-        });
-        
-        allHistoricalStats.push(...stats);
-      } else {
-        console.log(`✗ Could not load ${archivePath}: ${statsResponse.status}`);
-      }
-    } catch (error) {
-      console.log(`✗ Error loading ${archivePath}: ${error.message}`);
-    }
+  // Oldest first, so the most recent season is last
+  const seasons = [...(await loadArchivedSeasons(basePath))].reverse();
+  for (const season of seasons) {
+    console.log(`✓ Loaded ${season.players.length} player stats from ${season.seasonKey}`);
+    
+    // Add season info to each stat (copies, since the loaded data is shared)
+    season.players.forEach(stat => {
+      allHistoricalStats.push({
+        ...stat,
+        archiveSeason: season.seasonKey,
+        seasonYear: season.year,
+        seasonName: season.season
+      });
+    });
   }
   
   if (allHistoricalStats.length > 0) {

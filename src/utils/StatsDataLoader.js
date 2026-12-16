@@ -1,3 +1,5 @@
+import { loadArchivedSeasons } from './seasonArchive';
+
 /**
  * StatsDataLoader.js
  * Clean, focused data loader for statistics page
@@ -61,74 +63,24 @@ async function loadCurrentSeasonData(basePath) {
 }
 
 /**
- * Load historical data from archives
+ * Load every archived season (newest first). Seasons without a player stats
+ * file get their stats rebuilt from match results.
  */
 async function loadHistoricalData(basePath) {
-  const historicalSeasons = [];
-  let totalPlayers = 0;
-  
-  // Known historical seasons to try loading
-  const seasonsToLoad = [
-    { name: 'summer', year: 2025 },
-    { name: 'spring', year: 2025 }
-  ];
-  
-  for (const season of seasonsToLoad) {
-    try {
-      const seasonData = await loadHistoricalSeason(basePath, season.name, season.year);
-      if (seasonData) {
-        historicalSeasons.push(seasonData);
-        totalPlayers += seasonData.players.length;
-        console.log(`✓ Loaded ${season.name} ${season.year}: ${seasonData.players.length} players, ${seasonData.matches.length} matches`);
-      }
-    } catch (error) {
-      console.log(`✗ Could not load ${season.name} ${season.year}: ${error.message}`);
-    }
-  }
-  
+  const archived = await loadArchivedSeasons(basePath);
+
+  // Each season: season (lowercase name, e.g. 'summer'), year, players, matches
+  const historicalSeasons = archived;
+
+  historicalSeasons.forEach(seasonData => {
+    const note = seasonData.statsDerived ? ' (stats rebuilt from matches)' : '';
+    console.log(`✓ Loaded ${seasonData.seasonKey}: ${seasonData.players.length} players, ${seasonData.matches.length} matches${note}`);
+  });
+
   return {
     seasons: historicalSeasons,
-    totalPlayers
+    totalPlayers: historicalSeasons.reduce((sum, seasonData) => sum + seasonData.players.length, 0)
   };
-}
-
-/**
- * Load a specific historical season
- */
-async function loadHistoricalSeason(basePath, seasonName, seasonYear) {
-  const seasonKey = `${seasonName}_${seasonYear}`;
-  
-  try {
-    // Try loading from archives directory
-    const playersResponse = await fetch(`${basePath}/data/archives/${seasonKey}/player_stats_FINAL.json`);
-    const matchesResponse = await fetch(`${basePath}/data/archives/${seasonKey}/all_matches_FINAL.json`);
-    
-    if (!playersResponse.ok || !matchesResponse.ok) {
-      return null;
-    }
-    
-    const players = await playersResponse.json();
-    const matches = await matchesResponse.json();
-    
-    // Keep all matches including forfeits (they count for match win/loss)
-    // Add season metadata
-    const enhancedPlayers = players.map(player => ({
-      ...player,
-      season_name: player.season_name || seasonName,
-      season_year: player.season_year || seasonYear
-    }));
-    
-    return {
-      players: enhancedPlayers,
-      matches, // Keep all matches including forfeits
-      season: seasonName,
-      year: seasonYear,
-      seasonKey
-    };
-    
-  } catch (error) {
-    throw new Error(`Failed to load ${seasonKey}: ${error.message}`);
-  }
 }
 
 /**
@@ -229,6 +181,7 @@ function processCurrentIndividuals(currentData) {
  * @returns {Object} Team win/loss statistics keyed by team name
  */
 function calculateTeamWinLoss(seasonDataArray) {
+  // Dates have no year, so group by season too or similar dates would merge
   const teamWinLoss = {};
   const teamGamesByDate = {};
   
@@ -246,7 +199,7 @@ function calculateTeamWinLoss(seasonDataArray) {
       }
       
       // Create date key for grouping
-      const dateKey = date;
+      const dateKey = `${seasonData.season}_${seasonData.year}|${date}`;
       
       if (!teamGamesByDate[dateKey]) {
         teamGamesByDate[dateKey] = {};
@@ -347,7 +300,8 @@ function calculatePlayerMatchStats(seasonDataArray) {
       
       // Create unique match identifier
       const players = [homePlayer, awayPlayer].sort();
-      const matchId = `${match.date}-${players[0]}-${players[1]}-${match.seasonId || 'unknown'}`;
+      // (seasonId is left out: in older archives the two copies of a match can carry different ids)
+      const matchId = `${seasonData.season}_${seasonData.year}-${match.date}-${players[0]}-${players[1]}`;
       
       if (processedMatches.has(matchId)) {
         return;

@@ -125,8 +125,8 @@ class SeasonDataCombiner:
                     match['forfeit'] = match.get('forfeit', False)
                     
                     # Ensure handicap fields are integers
-                    match['homeHCP'] = int(match.get('homeHCP', 0))
-                    match['awayHCP'] = int(match.get('awayHCP', 0))
+                    match['homeHCP'] = int(match.get('homeHCP') or 0)
+                    match['awayHCP'] = int(match.get('awayHCP') or 0)
                     
                 all_matches.extend(matches)
         
