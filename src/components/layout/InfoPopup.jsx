@@ -121,82 +121,51 @@ const InfoPopup = ({ isOpen, onClose }) => {
           <AccordionSection id="probabilities" title="How Win Probabilities Are Calculated">
             <div className="space-y-4">
               <p>
-                The system combines multiple performance factors using dynamic weighting - components with more reliable data get higher influence in the final calculation.
+                Each player-vs-player probability comes from two things: how strong each player has been, and how the handicap gap between them has actually played out in past matches.
               </p>
-              
-              <h4 className="font-medium text-neutral-200 mb-2">Primary Calculation Components:</h4>
+
+              <h4 className="font-medium text-neutral-200 mb-2">What goes into it:</h4>
               <div className="space-y-3 text-sm">
                 <div>
-                  <span className="font-medium">1. Smoothed Base Probability (60-70% weight)</span>
+                  <span className="font-medium">1. Player strength</span>
                   <ul className="list-disc list-inside pl-4 mt-1 space-y-1">
-                    <li>Uses current season win-loss records and historical career data when available</li>
-                    <li>Applies logistic smoothing to prevent extreme predictions from small sample sizes</li>
-                    <li>Players with fewer than 10 matches have stats blended toward 50% baseline</li>
+                    <li>Each player's rack win rate, using their career record when available and this season otherwise</li>
+                    <li>Players with few racks played are pulled toward 50%, so a hot start doesn't produce an extreme prediction</li>
+                    <li>The two players are compared as odds rather than simply divided, so a real gap in ability shows up in full</li>
                   </ul>
                 </div>
-                
+
                 <div>
-                  <span className="font-medium">2. Head-to-Head Analysis (up to 30% weight)</span>
+                  <span className="font-medium">2. Handicap gap</span>
                   <ul className="list-disc list-inside pl-4 mt-1 space-y-1">
-                    <li>Direct matchup history between specific players</li>
-                    <li>Requires minimum 3 head-to-head games to activate</li>
-                    <li>More games = higher confidence and weight in calculation</li>
-                  </ul>
-                </div>
-                
-                <div>
-                  <span className="font-medium">3. Handicap Performance Analysis (up to 40% weight)</span>
-                  <ul className="list-disc list-inside pl-4 mt-1 space-y-1">
-                    <li>Analyzes how players perform against higher, equal, and lower handicapped opponents</li>
-                    <li>Requires minimum 5 relevant handicap matchups to activate</li>
-                    <li>Identifies players who consistently over/under-perform against certain skill levels</li>
-                  </ul>
-                </div>
-                
-                <div>
-                  <span className="font-medium">4. Recent Form Analysis (up to 5% weight)</span>
-                  <ul className="list-disc list-inside pl-4 mt-1 space-y-1">
-                    <li>Examines last 8 games for trend detection</li>
-                    <li>Both players must have 8+ recent games to activate</li>
-                    <li>Deliberately limited weight to avoid overreacting to short-term variance</li>
-                  </ul>
-                </div>
-                
-                <div>
-                  <span className="font-medium">5. Experience Adjustments (up to 5% weight)</span>
-                  <ul className="list-disc list-inside pl-4 mt-1 space-y-1">
-                    <li>Veteran players (4+ seasons, 60+ matches): +1.5% bonus</li>
-                    <li>Experienced players (3+ seasons or 40+ matches): +0.8% bonus</li>
-                    <li>Novice players: -0.5% penalty</li>
-                    <li>Recent handicap changes trigger temporary adaptation factors</li>
+                    <li>Past results show the handicaps don't fully even things out</li>
+                    <li>At equal strength, the player with the lower handicap wins about 62% of the time when the gap is 1 point, and about 56% when it is 2</li>
+                    <li>At a gap of 3 or more, the higher handicap is favored (about 58-61% at equal strength)</li>
                   </ul>
                 </div>
               </div>
 
-              <h4 className="font-medium text-neutral-200 mb-2 mt-4">Data Quality Safeguards:</h4>
+              <h4 className="font-medium text-neutral-200 mb-2 mt-4">Good to know:</h4>
               <div className="space-y-2 text-sm">
                 <div>
-                  <span className="font-medium">Logistic Smoothing:</span> Confidence in player data follows a curve where 50% confidence occurs at 10 total matches. Example: A player with 5 matches at 80% win rate gets smoothed to ~65% effective rate.
+                  <span className="font-medium">How accurate is it?</span> Tested on more than 5,400 past matches, using only earlier results for each prediction, it picked the winner about 60% of the time. Pool matches are noisy, so treat the percentages as a guide, not a guarantee.
                 </div>
                 <div>
-                  <span className="font-medium">Sample Size Protection:</span> Components with confidence below 10% are excluded from calculation. Progressive weighting gives more influence to larger data samples.
+                  <span className="font-medium">Probability Bounds:</span> Final probabilities are kept between 10% and 90%.
                 </div>
                 <div>
-                  <span className="font-medium">Probability Bounds:</span> Final probabilities constrained between 20% and 80% to prevent extreme predictions while maintaining realistic uncertainty.
+                  <span className="font-medium">What isn't used:</span> Head-to-head history and recent form were tested and did not improve predictions (two players usually meet only once a season), so they are left out. Home or away is not factored in either.
                 </div>
               </div>
 
               <h4 className="font-medium text-neutral-200 mb-2 mt-4">Example Calculation:</h4>
               <div className="bg-neutral-200 p-4 rounded text-xs">
-                <div className="font-medium mb-2">Player A (7 HCP, 75% win rate, 25 matches) vs Player B (5 HCP, 60% win rate, 40 matches)</div>
+                <div className="font-medium mb-2">Player A (HCP 5, 58% over 120 racks) vs Player B (HCP 4, 52% over 90 racks)</div>
                 <ol className="list-decimal list-inside space-y-1">
-                  <li><span className="font-medium">Base Probability:</span> A's smoothed rate (73%) vs B's smoothed rate (59%) = 55% for Player A</li>
-                  <li><span className="font-medium">Handicap Analysis:</span> A performs 65% vs lower handicaps; B performs 45% vs higher = 57% for Player A</li>
-                  <li><span className="font-medium">Head-to-Head:</span> Only 2 previous games (below minimum) = No adjustment</li>
-                  <li><span className="font-medium">Recent Form:</span> A won 6/8 recent, B won 4/8 recent = Boost to 58% for Player A</li>
-                  <li><span className="font-medium">Experience:</span> Both intermediate players = No adjustment</li>
+                  <li><span className="font-medium">Strength:</span> A has the better record, worth about +6 points for Player A on its own</li>
+                  <li><span className="font-medium">Handicap gap:</span> A's handicap is 1 higher, which historically costs the higher handicap about 12 points at equal strength</li>
                 </ol>
-                <div className="font-medium mt-2">Final Probability: 58% chance Player A wins</div>
+                <div className="font-medium mt-2">Final Probability: 44% chance Player A wins (swap the handicaps and it becomes 67%)</div>
               </div>
             </div>
           </AccordionSection>
