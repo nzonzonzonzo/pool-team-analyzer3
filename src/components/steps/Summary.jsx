@@ -3,6 +3,7 @@ import { useGame } from '../../context/GameContext';
 import FloatingInfoButton from '../layout/FloatingInfoButton';
 import InfoPopup from '../layout/InfoPopup';
 import { calculateWinProbability } from '../../utils/probability';
+import { calculateTeamWinProbability } from '../../utils/algorithms';
 
 const Summary = ({ showInfoPopup, setShowInfoPopup }) => {
   const { state, actions } = useGame();
@@ -47,18 +48,14 @@ const Summary = ({ showInfoPopup, setShowInfoPopup }) => {
       ),
     }));
   
+  // Chance of winning the night: 3+ of 4 matches, or a 2-2 split won on total racks
+  const teamResult = calculateTeamWinProbability(
+    matchupsWithProbability.map((m) => m.winProbability)
+  );
   const overallWinPercentage =
-    matchupsWithProbability.length > 0
-      ? Math.round(
-          (matchupsWithProbability.reduce(
-            (sum, m) => sum + m.winProbability,
-            0,
-          ) /
-            matchupsWithProbability.length) *
-            100,
-        )
-      : 0;
-
+    matchupsWithProbability.length > 0 ? Math.round(teamResult.teamWinProb * 100) : 0;
+  const expectedMatchWins = teamResult.expectedMatchWins.toFixed(1);
+  
   return (
     <div className="container mx-auto p-4">
       <FloatingInfoButton onClick={() => setShowInfoPopup(true)} />
@@ -133,6 +130,9 @@ const Summary = ({ showInfoPopup, setShowInfoPopup }) => {
         <div className="mt-6 p-4 bg-gray-50 rounded">
           <h3 className="font-medium mb-2">Overall Team Win Probability</h3>
           <div className="text-lg font-bold">{overallWinPercentage}%</div>
+          <p className="text-sm mt-1 text-gray-600">
+            Expected to win {expectedMatchWins} of {matchupsWithProbability.length} matches. A 2-2 split is decided by total racks.
+          </p>
           <p className="text-sm mt-2">
             {overallWinPercentage > 50
               ? "Your team has a favorable advantage!"

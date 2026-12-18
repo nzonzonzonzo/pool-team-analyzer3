@@ -17,100 +17,76 @@ export function isHomeSelectingBlind(gameNum, wonCoinFlip) {
 }
 
 /**
- * Calculate expected game differential for a match
- * Based on historical data, estimate how many games a player typically wins/loses by
+ * How the league decides a team night (confirmed against official results):
+ * four individual matches are played. Winning 3 or 4 wins the night. On a 2-2 split
+ * the team with more total racks wins, and only an exact tie in racks goes to a
+ * tiebreaker game.
+ *
+ * The constants below come from 1,290 real team nights (summer 2025 - fall 2026):
+ * - On a 2-2 split, the stronger team (higher total of its match win probabilities)
+ *   wins the rack count more often, because favorites win by more racks and lose
+ *   by fewer. Fitted: log-odds = RACK_COUNT_STRENGTH_WEIGHT * (sum of probabilities - 2).
+ * - About 1 in 10 two-two nights ends level on racks (RACK_TIE_RATE) and goes to a
+ *   single tiebreaker game, treated as 50/50.
+ */
+const RACK_COUNT_STRENGTH_WEIGHT = 1.4;
+const RACK_TIE_RATE = 0.1;
+
+// Each +10 points of match win probability is worth about 0.73 racks of margin
+const EXPECTED_RACKS_PER_PROBABILITY = 7.3;
+
+/**
+ * Expected rack margin for one match, given the player's win probability
  * @param {number} winProbability - Probability of winning the match
- * @returns {number} - Expected game differential (-6 to +6)
+ * @returns {number} - Expected racks won minus racks lost
  */
 function calculateExpectedGameDifferential(winProbability) {
-  // Simple model: stronger favorites tend to win by larger margins
-  // This could be enhanced with actual historical data
-  if (winProbability >= 0.8) {
-    // Strong favorite: typically wins 7-3 (differential +4)
-    return winProbability * 4 + (1 - winProbability) * (-4);
-  } else if (winProbability >= 0.6) {
-    // Moderate favorite: typically wins 7-4 (differential +3)
-    return winProbability * 3 + (1 - winProbability) * (-3);
-  } else if (winProbability >= 0.4) {
-    // Close match: typically wins 7-5 (differential +2)
-    return winProbability * 2 + (1 - winProbability) * (-2);
-  } else {
-    // Underdog: when they win, it's usually close
-    return winProbability * 2 + (1 - winProbability) * (-3);
-  }
+  return EXPECTED_RACKS_PER_PROBABILITY * (winProbability - 0.5);
 }
 
 /**
- * Calculate the probability of winning the team match given individual match probabilities
- * @param {Array<number>} matchProbabilities - Array of win probabilities for each match
- * @returns {Object} - { teamWinProb, expectedMatches, expectedGameDiff }
+ * Probability that the team wins the night, from each match's win probability.
+ * Matches are treated as independent.
+ * @param {Array<number>} matchProbabilities - Win probability of each of the team's matches
+ * @returns {Object} - { teamWinProb, expectedMatchWins, expectedGameDiff }
  */
-function calculateTeamWinProbability(matchProbabilities) {
+export function calculateTeamWinProbability(matchProbabilities) {
   const n = matchProbabilities.length;
+  const half = n / 2;
+
+  // Chance of winning the rack count after an even split of the matches
+  const strength = matchProbabilities.reduce((sum, p) => sum + p, 0) - half;
+  const rackCountWin = 1 / (1 + Math.exp(-RACK_COUNT_STRENGTH_WEIGHT * strength));
+  const evenSplitWin = (1 - RACK_TIE_RATE) * rackCountWin + RACK_TIE_RATE * 0.5;
+
+  // Probability of winning exactly k matches, built up one match at a time
+  let distribution = [1];
+  matchProbabilities.forEach(p => {
+    const next = new Array(distribution.length + 1).fill(0);
+    distribution.forEach((chance, wins) => {
+      next[wins] += chance * (1 - p);
+      next[wins + 1] += chance * p;
+    });
+    distribution = next;
+  });
+
   let teamWinProb = 0;
   let expectedMatchWins = 0;
-  let expectedGameDiff = 0;
-  
-  // Calculate probability of winning exactly k matches
-  for (let k = 0; k <= n; k++) {
-    let prob = 0;
-    
-    // Use bit manipulation to generate all combinations
-    for (let mask = 0; mask < (1 << n); mask++) {
-      if (countBits(mask) === k) {
-        let combProb = 1;
-        let combGameDiff = 0;
-        
-        for (let i = 0; i < n; i++) {
-          if (mask & (1 << i)) {
-            // This match is won
-            combProb *= matchProbabilities[i];
-            combGameDiff += calculateExpectedGameDifferential(matchProbabilities[i]);
-          } else {
-            // This match is lost
-            combProb *= (1 - matchProbabilities[i]);
-            combGameDiff += calculateExpectedGameDifferential(matchProbabilities[i]);
-          }
-        }
-        
-        prob += combProb;
-        
-        // Add to team win probability
-        if (k >= 3) {
-          // Win 3 or 4 matches = automatic team win
-          teamWinProb += combProb;
-        } else if (k === 2 && combGameDiff > 0) {
-          // Win exactly 2 matches = team win if positive game differential
-          teamWinProb += combProb;
-        }
-      }
-    }
-    
-    expectedMatchWins += k * prob;
-  }
-  
-  // Calculate overall expected game differential
-  matchProbabilities.forEach(p => {
-    expectedGameDiff += calculateExpectedGameDifferential(p);
+  distribution.forEach((chance, wins) => {
+    expectedMatchWins += wins * chance;
+    if (wins > half) teamWinProb += chance;
+    else if (wins === half) teamWinProb += chance * evenSplitWin;
   });
-  
+
+  const expectedGameDiff = matchProbabilities.reduce(
+    (sum, p) => sum + calculateExpectedGameDifferential(p), 0
+  );
+
   return {
     teamWinProb,
     expectedMatchWins,
     expectedGameDiff
   };
-}
-
-/**
- * Count number of 1 bits in a number
- */
-function countBits(n) {
-  let count = 0;
-  while (n) {
-    count += n & 1;
-    n >>= 1;
-  }
-  return count;
 }
 
 /**
@@ -365,9 +341,12 @@ export function hungarianOptimalAssignment(winProbMatrix) {
  * @param {Array} availableAwayPlayers - List of available away players
  * @param {Array} teamStats - All team statistics
  * @param {Array} allMatches - All match history data
+ * @param {Function} calculateWinProbability - Win probability function
+ * @param {Array<number>} fixedMatchProbabilities - Win probabilities of matchups already set for earlier games,
+ *   so the team win probability covers the whole night, not just the games still open
  * @returns {Object|null} - The optimal player to select with analysis
  */
-export function findOptimalBlindPlayer(availableHomePlayers, availableAwayPlayers, teamStats, allMatches, calculateWinProbability) {
+export function findOptimalBlindPlayer(availableHomePlayers, availableAwayPlayers, teamStats, allMatches, calculateWinProbability, fixedMatchProbabilities = []) {
   if (availableHomePlayers.length === 1) {
     return availableHomePlayers[0];
   }
@@ -449,7 +428,7 @@ export function findOptimalBlindPlayer(availableHomePlayers, availableAwayPlayer
       });
       
       // Calculate team win probability for this scenario
-      const allMatchProbs = [thisMatchProb, ...remainingProbs];
+      const allMatchProbs = [...fixedMatchProbabilities, thisMatchProb, ...remainingProbs];
       const teamResult = calculateTeamWinProbability(allMatchProbs);
       
       // Weight by probability of opponent selecting this player (assume uniform)

@@ -13,6 +13,7 @@ const GameSelection = ({ gameNumber, showInfoPopup, setShowInfoPopup }) => {
     availableAwayPlayers,
     teamStats,
     allMatches,
+    selectedPlayers,
     lastAutoSelectedPlayer
   } = state;
   
@@ -30,12 +31,23 @@ const GameSelection = ({ gameNumber, showInfoPopup, setShowInfoPopup }) => {
       
       setTimeout(() => {
         try {
+          // Matchups already set for earlier games count toward the night's result
+          const fixedMatchProbabilities = Object.entries(selectedPlayers || {})
+            .filter(([key, matchup]) => key !== game && matchup?.home && matchup?.away)
+            .map(([, matchup]) => calculateWinProbability(
+              matchup.home.name,
+              matchup.away.name,
+              teamStats,
+              allMatches
+            ));
+
           const calculated = findOptimalBlindPlayer(
             availableHomePlayers,
             availableAwayPlayers,
             teamStats,
             allMatches,
-            calculateWinProbability
+            calculateWinProbability,
+            fixedMatchProbabilities
           );
           
           console.log("Calculated optimal player locally:", calculated?.name);
